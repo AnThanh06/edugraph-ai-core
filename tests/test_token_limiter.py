@@ -29,7 +29,7 @@ async def test_token_limiter_concurrency():
     
     async def time_advancer():
         while True:
-            await asyncio.sleep(0.001) 
+            await real_sleep(0.001) 
             if clock.sleepers:
                 target_time = clock.sleepers[0][0]
                 clock.now = target_time

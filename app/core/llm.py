@@ -12,6 +12,8 @@ from app.core.cache import cache, generate_cache_key
 
 logger = logging.getLogger(__name__)
 
+llm_telemetry = []
+
 class LLMClient:
     def __init__(self):
         self.groq_client = AsyncOpenAI(
@@ -31,6 +33,8 @@ class LLMClient:
         reraise=True
     )
     async def _call_provider(self, client: AsyncOpenAI, model: str, prompt: str, json_mode: bool) -> tuple[str, str]:
+        import time
+        t_call_start = time.perf_counter()
         kwargs = {
             "model": model,
             "messages": [{"role": "user", "content": prompt}],
@@ -40,13 +44,13 @@ class LLMClient:
             kwargs["response_format"] = {"type": "json_object"}
             
         from app.core.rate_limiter import token_limiter
-        # (b) Max tokens Explicit (e.g. max output based on max concept count, e.g. 15 concepts * ~60 tokens = ~900 tokens)
         estimated_output = getattr(settings, 'MAX_CONCEPTS_PER_GROUP', 15) * 60
         estimated_tokens = (len(prompt) // 4) + estimated_output
         kwargs["max_tokens"] = estimated_output
         
         await token_limiter.wait_and_deduct(estimated_tokens)
             
+        rate_limit_429 = 0
         try:
             raw_response = await client.chat.completions.with_raw_response.create(**kwargs)
             headers = raw_response.headers
@@ -55,6 +59,7 @@ class LLMClient:
             if hasattr(e, "response") and e.response:
                 retry_after = e.response.headers.get("retry-after")
                 if retry_after:
+                    rate_limit_429 += 1
                     print(f"[RateLimit] 429 Too Many Requests. Retry-After: {retry_after}s. Đợi...")
                     await asyncio.sleep(float(retry_after))
                     return await self._call_provider(client, model, prompt, json_mode)
@@ -62,22 +67,39 @@ class LLMClient:
             raise e
             
         parsed = raw_response.parse()
-        content = parsed.choices[0].message.content
+        choice = parsed.choices[0]
+        content = choice.message.content
+        finish_reason = getattr(choice, 'finish_reason', 'unknown')
         usage = getattr(parsed, 'usage', None)
         
+        actual_total = estimated_tokens
+        prompt_tokens = 0
+        completion_tokens = 0
         if usage:
-            actual = getattr(usage, 'total_tokens', estimated_tokens)
-            diff = estimated_tokens - actual
-            print(f"[TokenLog] Est: {estimated_tokens} | Actual: {actual} (P: {getattr(usage, 'prompt_tokens', 0)}, C: {getattr(usage, 'completion_tokens', 0)}) | Diff: {diff}")
+            actual_total = getattr(usage, 'total_tokens', estimated_tokens)
+            prompt_tokens = getattr(usage, 'prompt_tokens', 0)
+            completion_tokens = getattr(usage, 'completion_tokens', 0)
+            diff = estimated_tokens - actual_total
+            print(f"[TokenLog] Est: {estimated_tokens} | Actual: {actual_total} (P: {prompt_tokens}, C: {completion_tokens}) | Diff: {diff}")
             if diff > 0:
                 await token_limiter.refund(diff)
+        
+        call_duration = time.perf_counter() - t_call_start
+        llm_telemetry.append({
+            "model": model,
+            "prompt_tokens": prompt_tokens,
+            "completion_tokens": completion_tokens,
+            "total_tokens": actual_total,
+            "finish_reason": finish_reason,
+            "duration_s": call_duration,
+            "is_429": rate_limit_429 > 0
+        })
         
         # Strip Qwen <think>
         if json_mode and "<think>" in content:
             import re
             content = re.sub(r'<think>.*?</think>', '', content, flags=re.DOTALL)
             content = content.strip()
-            # Bắt object ngoài cùng
             start = content.find('{')
             end = content.rfind('}')
             if start != -1 and end != -1 and end >= start:
@@ -132,7 +154,12 @@ class LLMClient:
             cache.set(cache_key, content)
             return content
 
-    async def generate_stream(self, prompt: str) -> AsyncGenerator[str, None]:
+    async def generate_stream(self, prompt: str, priority: bool = True) -> AsyncGenerator[str, None]:
+        from app.core.rate_limiter import token_limiter
+        estimated_output = 600
+        estimated_tokens = (len(prompt) // 4) + estimated_output
+        await token_limiter.wait_and_deduct(estimated_tokens, priority=priority)
+        
         # Khởi tạo hai luồng client
         # Fallback chỉ thực hiện trước token đầu tiên (Timeout 8s)
         try:
@@ -161,7 +188,7 @@ class LLMClient:
                     temperature=0.0
                 )
                 async for chunk in stream:
-                    if chunk.choices[0].delta.content:
+                    if chunk.choices and chunk.choices[0].delta and chunk.choices[0].delta.content:
                         yield chunk.choices[0].delta.content
                 return
             except Exception as e2:
@@ -171,11 +198,11 @@ class LLMClient:
 
         # Nếu đã có token đầu thì tiếp tục stream, nếu lỗi giữa chừng thì báo lỗi chứ không fallback
         try:
-            if first_chunk.choices[0].delta.content:
+            if first_chunk.choices and first_chunk.choices[0].delta and first_chunk.choices[0].delta.content:
                 yield first_chunk.choices[0].delta.content
                 
             async for chunk in stream:
-                if chunk.choices[0].delta.content:
+                if chunk.choices and chunk.choices[0].delta and chunk.choices[0].delta.content:
                     yield chunk.choices[0].delta.content
         except Exception as e:
             logger.error(f"Groq stream interrupted mid-stream: {e}")

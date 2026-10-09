@@ -3,6 +3,8 @@ from typing import Literal
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
+    PIPELINE_TPM_SHARE: float = 0.8
+
     # Neo4j Aura
     NEO4J_URI: str = "neo4j://localhost:7687"
     NEO4J_USERNAME: str = "neo4j"
