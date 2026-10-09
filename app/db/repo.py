@@ -13,7 +13,7 @@ async def get_course_concepts(course_id: str) -> List[Dict[str, Any]]:
     RETURN 
         c.id AS id,
         c.key AS key,
-        c.name AS canonical,
+        c.name AS name,
         c.aliases AS aliases,
         c.language AS language,
         c.embedding AS embedding,
@@ -130,7 +130,7 @@ async def save_ingestion_transaction(
             "course_id": course_id,
             "key": c["key"],
             "course_key": f"{course_id}|{c['key']}",
-            "name": c["canonical"],
+            "name": c["name"],
             "aliases": c["aliases"],
             "language": c["language"],
             "order": c["order"],

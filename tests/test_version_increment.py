@@ -1,4 +1,14 @@
 import pytest
+
+async def _secure_cleanup(session, course_id: str):
+    if course_id != "__test__":
+        raise RuntimeError("SECURITY VULNERABILITY: Attempted to delete a non-test course!")
+    await session.run("MATCH (n) WHERE n.course_id = $course_id OR n.id = $course_id DETACH DELETE n", course_id=course_id)
+
+pytestmark = pytest.mark.integration
+
+
+
 import asyncio
 from app.db.neo4j_client import neo4j_client
 from app.db.repo import save_ingestion_transaction
@@ -7,11 +17,11 @@ from scripts.run_pipeline import delete_document
 @pytest.mark.asyncio
 async def test_version_increments():
     await neo4j_client.connect()
-    course_id = "__test_ver__"
+    course_id = "__test__"
     
     try:
         async with neo4j_client.driver.session() as session:
-            await session.run("MATCH (n {course_id: '__test_ver__'}) DETACH DELETE n")
+            await session.run("MATCH (n {course_id: '__test__'}) DETACH DELETE n")
 
         # 1. ingest
         chunks = [{"id": "c1", "doc_id": "d1", "course_id": course_id, "index": 0, "page": 1, "heading_path": "H1", "char_start": 0, "char_end": 10, "text": "text", "text_unaccent": "text", "embedding": [0.1]*1024, "embedding_model": "test"}]
@@ -40,4 +50,4 @@ async def test_version_increments():
             rec = await session.run("MATCH (c:Course {id: $course_id}) RETURN c.version AS v", course_id=course_id)
             assert (await rec.single())["v"] == 3
     finally:
-        await neo4j_client.close()
+        pass
