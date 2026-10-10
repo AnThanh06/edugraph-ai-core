@@ -122,16 +122,21 @@ async def recover_processing_documents():
 @router.post("/courses/{course_id}/prerequisites")
 async def generate_course_prerequisites(
     course_id: str,
-    background_tasks: BackgroundTasks,
+    user_id: str = Query(..., description="ID người dùng sở hữu khóa học"),
+    background_tasks: BackgroundTasks = BackgroundTasks(),
     x_internal_key: str = Header(...)
 ):
     verify_internal_key(x_internal_key)
     
-    query_course = "MATCH (c:Course {id: $course_id}) RETURN c.id AS id"
+    # Kiểm tra Course & Quyền sở hữu
+    query_course = "MATCH (c:Course {id: $course_id}) RETURN c.owner_id AS owner_id"
     async with neo4j_client.driver.session() as session:
         result = await session.run(query_course, course_id=course_id)
-        if not await result.single():
+        single = await result.single()
+        if not single:
             raise HTTPException(status_code=404, detail="Course not found")
+        if single["owner_id"] != user_id:
+            raise HTTPException(status_code=403, detail="Permission denied: user is not course owner")
             
     async def _bg_prereq():
         try:

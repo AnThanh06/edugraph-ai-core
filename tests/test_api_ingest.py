@@ -57,5 +57,45 @@ async def test_recover_processing_on_startup(mock_neo4j):
     assert "SET d.status = 'FAILED'" in query_called
     assert "error = 'interrupted by restart'" in query_called
 
+def test_prerequisites_auth_403():
+    response = client.post("/courses/c1/prerequisites?user_id=u1", headers={"X-Internal-Key": "wrong"})
+    assert response.status_code == 403
+
+@patch("app.api.ingest.neo4j_client")
+def test_prerequisites_course_404(mock_neo4j):
+    mock_session = AsyncMock()
+    mock_neo4j.driver.session.return_value.__aenter__.return_value = mock_session
+    mock_rec = AsyncMock()
+    mock_rec.single.return_value = None
+    mock_session.run.return_value = mock_rec
+
+    response = client.post("/courses/c_none/prerequisites?user_id=u1", headers={"X-Internal-Key": "correct"})
+    assert response.status_code == 404
+
+@patch("app.api.ingest.neo4j_client")
+def test_prerequisites_owner_403(mock_neo4j):
+    mock_session = AsyncMock()
+    mock_neo4j.driver.session.return_value.__aenter__.return_value = mock_session
+    mock_rec = AsyncMock()
+    mock_rec.single.return_value = {"owner_id": "real_owner"}
+    mock_session.run.return_value = mock_rec
+
+    response = client.post("/courses/c1/prerequisites?user_id=imposter", headers={"X-Internal-Key": "correct"})
+    assert response.status_code == 403
+    assert "Permission denied" in response.json()["detail"]
+
+@patch("app.api.ingest.run_prerequisite_pipeline")
+@patch("app.api.ingest.neo4j_client")
+def test_prerequisites_success_200(mock_neo4j, mock_run_prereq):
+    mock_session = AsyncMock()
+    mock_neo4j.driver.session.return_value.__aenter__.return_value = mock_session
+    mock_rec = AsyncMock()
+    mock_rec.single.return_value = {"owner_id": "real_owner"}
+    mock_session.run.return_value = mock_rec
+
+    response = client.post("/courses/c1/prerequisites?user_id=real_owner", headers={"X-Internal-Key": "correct"})
+    assert response.status_code == 200
+    assert response.json()["status"] == "processing prerequisites"
+
 
 
