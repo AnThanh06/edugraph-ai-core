@@ -207,6 +207,9 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
             # Cuối cùng, Ghi 1 transaction
             print(f"[{doc_id}] Saving transaction: {len(chunks)} chunks, {len(merged_new)} new concepts, {len(mentions)} mentions.")
             t_save = time.perf_counter()
+            for c in merged_new:
+                if "canonical" in c:
+                    c["name"] = c["canonical"]
             record = await save_ingestion_transaction(
                 doc_id=doc_id,
                 course_id=course_id,

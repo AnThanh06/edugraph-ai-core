@@ -29,6 +29,11 @@ async def _background_ingest(doc_id: str, course_id: str, filename: str):
             
         from app.concept_extraction.pipeline import process_document_pipeline
         await process_document_pipeline(doc_id, course_id, filename)
+        from app.prerequisite.pipeline import run_prerequisite_pipeline
+        await run_prerequisite_pipeline(course_id)
+        query = "MATCH (d:Document {id: $doc_id, course_id: $course_id}) SET d.status = 'DONE', d.updated_at = timestamp()"
+        async with neo4j_client.driver.session() as session:
+            await session.run(query, doc_id=doc_id, course_id=course_id)
     except Exception as e:
         print(f"Error in background ingest: {e}")
         query = """
@@ -107,3 +112,28 @@ async def recover_processing_documents():
     timeout_ms = settings.STALE_PROCESSING_MINUTES * 60 * 1000
     async with neo4j_client.driver.session() as session:
         await session.run(query, timeout=timeout_ms)
+
+@router.post("/courses/{course_id}/prerequisites")
+async def generate_course_prerequisites(
+    course_id: str,
+    background_tasks: BackgroundTasks,
+    x_internal_key: str = Header(...)
+):
+    verify_internal_key(x_internal_key)
+    
+    query_course = "MATCH (c:Course {id: $course_id}) RETURN c.id AS id"
+    async with neo4j_client.driver.session() as session:
+        result = await session.run(query_course, course_id=course_id)
+        if not await result.single():
+            raise HTTPException(status_code=404, detail="Course not found")
+            
+    from app.prerequisite.pipeline import run_prerequisite_pipeline
+    
+    async def _bg_prereq():
+        try:
+            await run_prerequisite_pipeline(course_id)
+        except Exception as e:
+            print(f"Error in background prerequisites: {e}")
+            
+    background_tasks.add_task(_bg_prereq)
+    return {"status": "processing prerequisites"}
