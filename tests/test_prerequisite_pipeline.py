@@ -1,7 +1,7 @@
 import pytest
 
 async def _secure_cleanup(session, course_id: str):
-    if course_id != "__test__":
+    if course_id not in ("__test__", "__test_prereq__"):
         raise RuntimeError("SECURITY VULNERABILITY: Attempted to delete a non-test course!")
     await session.run("MATCH (n) WHERE n.course_id = $course_id OR n.id = $course_id DETACH DELETE n", course_id=course_id)
 
@@ -26,7 +26,7 @@ async def test_prerequisite_pipeline_full():
     # 1. T\u1ea1o m\u1ed9t \u0111\u1ed3 th\u1ecb fake trong DB
     course_id = "__test_prereq__"
     async with neo4j_client.driver.session() as session:
-        await _secure_cleanup(s if 's' in locals() else session, "__test__")
+        await _secure_cleanup(session, course_id)
         
         # T\u1ea1o Course v\u00e0 4 concepts: A, B, C, D
         await session.run("""
@@ -102,7 +102,7 @@ async def test_prerequisite_pipeline_full():
         assert (await res.single())["v"] == 2
         
         # Clean up
-        await _secure_cleanup(s if 's' in locals() else session, "__test__")
+        await _secure_cleanup(session, course_id)
 
 @pytest.mark.asyncio
 async def test_clean_graph_cycles_deterministic():

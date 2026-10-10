@@ -45,7 +45,10 @@ async def test_save_prereq_edges_no_cartesian():
 
     UNWIND $edges AS edge
     MATCH (src:Concept {id: edge.source_id, course_id: $course_id})
-    MATCH (tgt:Concept {id: edge.target_id, course_id: $course_id})
+    CALL (edge) {
+        MATCH (tgt:Concept {id: edge.target_id, course_id: $course_id})
+        RETURN tgt
+    }
     MERGE (src)-[r:PREREQUISITE_OF]->(tgt)
     ON CREATE SET r.status = 'AUTO'
     WITH count(src) AS updated
