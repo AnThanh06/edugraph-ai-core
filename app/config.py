@@ -60,6 +60,9 @@ class Settings(BaseSettings):
     MIN_CHARS_PER_PAGE: int = 100
     ALIAS_FUZZY_MIN_LEN: int = 4
 
+    # Learning Paths Constants
+    ISOLATED_CONCEPTS_WARNING_THRESHOLD: float = 0.2
+
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
 settings = Settings()

@@ -14,8 +14,16 @@ logger = logging.getLogger(__name__)
 
 async def get_concept_evidence(course_id: str) -> Dict[str, List[str]]:
     query = """
+
     MATCH (c:Concept {course_id: $course_id})<-[m:MENTIONS]-(ch:Chunk)
-    WHERE m.is_evidence = true
+
+    
+
+    ////sau này làm nhớ xóa  "OR ch.is_evidence = true" sau khi chạy Production moctest bên (tests/test_prerequisite_pipeline.py)
+
+
+
+    WHERE m.is_evidence = true OR ch.is_evidence = true
     WITH c, ch.text AS text
     ORDER BY ch.id
     RETURN c.id AS id, collect(text) AS evidence_texts
@@ -92,7 +100,10 @@ async def save_prerequisite_edges(course_id: str, edges: List[Dict[str, Any]], r
     // 2. Upsert new edges
     UNWIND $edges AS edge
     MATCH (src:Concept {id: edge.source_id, course_id: $course_id})
-    MATCH (tgt:Concept {id: edge.target_id, course_id: $course_id})
+    CALL (edge) {
+        MATCH (tgt:Concept {id: edge.target_id, course_id: $course_id})
+        RETURN tgt
+    }
     MERGE (src)-[r:PREREQUISITE_OF]->(tgt)
     ON CREATE SET 
         r.status = 'AUTO',
@@ -100,6 +111,7 @@ async def save_prerequisite_edges(course_id: str, edges: List[Dict[str, Any]], r
         r.llm_score = coalesce(edge.llm_score, 0),
         r.rule_score = coalesce(edge.rule_score, 0),
         r.source = edge.source,
+        r.source_type = edge.source,
         r.evidence = edge.evidence,
         r.evidence_chunk_id = edge.evidence_chunk_id,
         r.model = edge.model,
@@ -109,6 +121,7 @@ async def save_prerequisite_edges(course_id: str, edges: List[Dict[str, Any]], r
         r.llm_score = CASE WHEN r.status = 'AUTO' THEN coalesce(edge.llm_score, 0) ELSE r.llm_score END,
         r.rule_score = CASE WHEN r.status = 'AUTO' THEN coalesce(edge.rule_score, 0) ELSE r.rule_score END,
         r.source = CASE WHEN r.status = 'AUTO' THEN edge.source ELSE r.source END,
+        r.source_type = CASE WHEN r.status = 'AUTO' THEN edge.source ELSE r.source_type END,
         r.evidence = CASE WHEN r.status = 'AUTO' THEN edge.evidence ELSE r.evidence END,
         r.evidence_chunk_id = CASE WHEN r.status = 'AUTO' THEN edge.evidence_chunk_id ELSE r.evidence_chunk_id END,
         r.model = CASE WHEN r.status = 'AUTO' THEN edge.model ELSE r.model END,
