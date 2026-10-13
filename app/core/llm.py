@@ -2,6 +2,7 @@ import asyncio
 import json
 import logging
 from typing import Any, AsyncGenerator
+import openai
 from openai import AsyncOpenAI
 import httpx
 from tenacity import retry, wait_exponential, stop_after_attempt, retry_if_exception_type
@@ -13,6 +14,29 @@ from app.core.cache import cache, generate_cache_key
 logger = logging.getLogger(__name__)
 
 llm_telemetry = []
+
+# Lỗi tạm thời (transient) nên retry với exponential backoff trước khi fallback.
+# QUAN TRỌNG: openai SDK KHÔNG ném httpx.* — nó wrap lại thành openai.* exception.
+#   - APIConnectionError: lỗi mạng/timeout (APITimeoutError là subclass của nó)
+#   - InternalServerError: 5xx, vd Groq "503 over capacity"
+#   - RateLimitError: 429
+# Giữ httpx.* trong tuple chỉ là phòng hờ (vd caller khác raise trực tiếp).
+TRANSIENT_LLM_ERRORS = (
+    httpx.RequestError,
+    httpx.HTTPStatusError,
+    openai.APIConnectionError,
+    openai.InternalServerError,
+    openai.RateLimitError,
+)
+
+
+def _is_placeholder_key(key: str | None) -> bool:
+    """True nếu API key là rỗng hoặc giá trị placeholder mặc định (chưa cấu hình)."""
+    if not key:
+        return True
+    normalized = key.strip().lower()
+    return normalized in {"", "dummy", "dummy_key", "changeme"} or normalized.startswith("dummy")
+
 
 class LLMClient:
     def __init__(self):
@@ -27,9 +51,9 @@ class LLMClient:
         self.semaphore = asyncio.Semaphore(settings.LLM_CONCURRENCY)
 
     @retry(
-        wait=wait_exponential(multiplier=1, min=2, max=10),
-        stop=stop_after_attempt(3),
-        retry=retry_if_exception_type((httpx.RequestError, httpx.HTTPStatusError)),
+        wait=wait_exponential(multiplier=1, min=2, max=30),
+        stop=stop_after_attempt(4),
+        retry=retry_if_exception_type(TRANSIENT_LLM_ERRORS),
         reraise=True
     )
     async def _call_provider(self, client: AsyncOpenAI, model: str, prompt: str, json_mode: bool) -> tuple[str, str]:
@@ -126,14 +150,28 @@ class LLMClient:
                     self.groq_client, settings.MODEL_MAIN, prompt, json_mode
                 )
             except Exception as e:
-                logger.warning(f"Groq failed: {e}. Falling back to Gemini.")
+                logger.warning(f"Groq failed: {e}.")
+                if _is_placeholder_key(settings.GEMINI_API_KEY):
+                    # Không gọi Gemini khi key chưa cấu hình — tránh400 "invalid API key"
+                    # làm lu mờ lỗi gốc từ primary.
+                    logger.error(
+                        "Gemini fallback bị bỏ qua vì GEMINI_API_KEY chưa được cấu hình "
+                        "(đang là placeholder). Hãy set key thật trong .env."
+                    )
+                    raise LLMUnavailableError(
+                        f"Primary LLM ({settings.MODEL_MAIN}) failed và GEMINI_API_KEY "
+                        f"chưa được cấu hình nên không có fallback. Lỗi gốc: {e}"
+                    ) from e
                 try:
                     content, used_model = await self._call_provider(
                         self.gemini_client, settings.MODEL_FALLBACK, prompt, json_mode
                     )
                 except Exception as e2:
                     logger.error(f"Gemini also failed: {e2}")
-                    raise LLMUnavailableError("Both primary and fallback LLMs failed.") from e2
+                    raise LLMUnavailableError(
+                        f"Cả primary ({settings.MODEL_MAIN}) và fallback "
+                        f"({settings.MODEL_FALLBACK}) đều thất bại. Primary: {e}. Fallback: {e2}"
+                    ) from e2
 
             # Parse JSON safely if json_mode
             if json_mode:
@@ -177,8 +215,19 @@ class LLMClient:
         except (asyncio.TimeoutError, Exception) as e:
             if isinstance(e, StopAsyncIteration):
                 return
-            logger.warning(f"Groq stream failed before first token: {e}. Falling back to Gemini.")
-            
+            logger.warning(f"Groq stream failed before first token: {e}.")
+
+            if _is_placeholder_key(settings.GEMINI_API_KEY):
+                logger.error(
+                    "Gemini stream fallback bị bỏ qua vì GEMINI_API_KEY chưa được cấu hình."
+                )
+                yield (
+                    "\n\n[ERROR: LLM không khả dụng — lỗi từ "
+                    f"{settings.MODEL_MAIN}: {str(e)}. "
+                    "GEMINI_API_KEY chưa được cấu hình nên không có fallback.]"
+                )
+                return
+
             # Fallback
             try:
                 stream = await self.gemini_client.chat.completions.create(

@@ -1,4 +1,5 @@
 import asyncio
+import logging
 import time
 from datetime import datetime, timezone
 from typing import Dict, Any, List
@@ -7,6 +8,8 @@ from app.core.embedding import embed_model
 from app.core.text_utils import normalize_text_unaccent
 from app.config import settings
 from app.db.neo4j_client import neo4j_client
+
+logger = logging.getLogger(__name__)
 
 # Global semaphore: max 1 document at a time
 document_semaphore = asyncio.Semaphore(1)
@@ -38,6 +41,7 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
     """
     async with document_semaphore:
         course_lock = get_course_lock(course_id)
+        logger.info(f"[{doc_id}] ▶ BẮT ĐẦU trích xuất (course={course_id}, file={filename})")
         
         # Lấy file
         from app.ingestion.loaders import load_document
@@ -61,13 +65,16 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
             for c in chunks:
                 c["text_unaccent"] = normalize_text_unaccent(c["text"])
                 
-            return chunks
+            return chunks, len(pages)
             
         t_io = time.perf_counter()
-        chunks = await asyncio.to_thread(_cpu_bound_text_prep)
-        print(f'[{doc_id}] Load, Clean & Chunk time: {time.perf_counter() - t_io:.2f}s')
+        chunks, num_pages = await asyncio.to_thread(_cpu_bound_text_prep)
+        logger.info(
+            f"[{doc_id}] ✔ Load/Clean/Chunk xong: {num_pages} trang → {len(chunks)} chunks "
+            f"({time.perf_counter() - t_io:.2f}s)"
+        )
         if not chunks:
-            print("Tài liệu trống hoặc không hợp lệ.")
+            logger.warning(f"[{doc_id}] ✖ Tài liệu trống hoặc không hợp lệ — dừng pipeline.")
             return
             
         await update_heartbeat(doc_id)
@@ -77,7 +84,9 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
         chunk_texts = [c["text"] for c in chunks]
         t_embed = time.perf_counter()
         embeddings = await embed_model.embed_batch(chunk_texts)
-        print(f'[{doc_id}] Embed chunks time: {time.perf_counter() - t_embed:.2f}s')
+        logger.info(
+            f"[{doc_id}] ✔ Embed {len(chunk_texts)} chunks xong ({time.perf_counter() - t_embed:.2f}s)"
+        )
         for i, c in enumerate(chunks):
             c["embedding"] = embeddings[i]
             c["embedding_model"] = "BAAI/bge-m3"
@@ -87,7 +96,10 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
         # KeyBERT Candidates (to_thread)
         t_cand = time.perf_counter()
         candidates = await asyncio.to_thread(extract_candidates, chunks, embeddings)
-        print(f'[{doc_id}] KeyBERT candidates time: {time.perf_counter() - t_cand:.2f}s')
+        logger.info(
+            f"[{doc_id}] ✔ KeyBERT candidates xong: {sum(len(c) for c in candidates)} ứng viên "
+            f"({time.perf_counter() - t_cand:.2f}s)"
+        )
         
         await update_heartbeat(doc_id)
         
@@ -95,11 +107,16 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
         # Ghép nhóm chunks (CHUNKS_PER_LLM_CALL)
         total_groups = max(1, len(range(0, len(chunks), settings.CHUNKS_PER_LLM_CALL)))
         completed_groups = 0
+        logger.info(
+            f"[{doc_id}] ▶ LLM filter: {len(chunks)} chunks → {total_groups} nhóm "
+            f"(CHUNKS_PER_LLM_CALL={settings.CHUNKS_PER_LLM_CALL})"
+        )
         
         async def process_and_report(idx, g_chunks, g_cands):
             nonlocal completed_groups
             res = await process_chunk_group(idx, g_chunks, g_cands)
             completed_groups += 1
+            logger.info(f"[{doc_id}]   • Nhóm {completed_groups}/{total_groups} xong")
             await update_heartbeat(doc_id, progress=f"{completed_groups}/{total_groups}")
             return res
             
@@ -113,7 +130,9 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
             
         t_llm = time.perf_counter()
         group_results = await asyncio.gather(*tasks)
-        print(f'[{doc_id}] LLM time: {time.perf_counter() - t_llm:.2f}s')
+        logger.info(
+            f"[{doc_id}] ✔ LLM filter xong ({time.perf_counter() - t_llm:.2f}s)"
+        )
         
         # Gộp kết quả LLM
         new_concepts = []
@@ -129,7 +148,11 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
             total_dropped_fmt += stats["dropped_format"]
             dropped_concepts.extend(stats.get("dropped_list", []))
             
-            print(f"[{doc_id}] LLM returned: {total_returned} | Dropped (no evidence): {total_dropped_no_ev} | Dropped (format): {total_dropped_fmt}")
+        logger.info(
+            f"[{doc_id}] ✔ LLM trả về: {total_returned} concept | "
+            f"loại evidence: {total_dropped_no_ev} | loại format: {total_dropped_fmt} | "
+            f"còn lại: {len(new_concepts)}"
+        )
         
         await update_heartbeat(doc_id)
         
@@ -137,11 +160,17 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
         async with course_lock:
             # Lấy concept hiện tại của course
             db_concepts = await get_course_concepts(course_id)
+            logger.info(
+                f"[{doc_id}] ✔ Đã nạp {len(db_concepts)} concept hiện có của course để merge"
+            )
             
             # Gộp và xử lý
             t_merge = time.perf_counter()
             merged_new, merge_cands = await asyncio.to_thread(merge_concepts, new_concepts, db_concepts)
-            print(f'[{doc_id}] Merge logic time: {time.perf_counter() - t_merge:.2f}s')
+            logger.info(
+                f"[{doc_id}] ✔ Merge xong: {len(new_concepts)} → {len(merged_new)} concept mới "
+                f"({time.perf_counter() - t_merge:.2f}s)"
+            )
             
             # Tính order và embedding cho các concept mới
             concept_texts_to_embed = []
@@ -165,7 +194,10 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
                 for i, nc in enumerate(merged_new):
                     nc["embedding"] = c_embs[i]
                     nc["embedding_model"] = "BAAI/bge-m3"
-                    
+                logger.info(
+                    f"[{doc_id}] ✔ Embed {len(concept_texts_to_embed)} concept mới xong"
+                )
+                
             # Sinh Mentions: từ LLM và từ Scanner
             mentions = []
             
@@ -187,6 +219,9 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
             all_concepts = db_concepts + merged_new
             final_mentions = {}
             scanned_mentions = await asyncio.to_thread(scan_mentions, chunks, all_concepts)
+            logger.info(
+                f"[{doc_id}] ✔ Scan mentions: {len(scanned_mentions)} từ scanner + {len(mentions)} từ LLM"
+            )
             for m in scanned_mentions:
                 pair = (m['chunk_id'], m['concept_key'])
                 final_mentions[pair] = m
@@ -205,7 +240,10 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
             await update_heartbeat(doc_id)
 
             # Cuối cùng, Ghi 1 transaction
-            print(f"[{doc_id}] Saving transaction: {len(chunks)} chunks, {len(merged_new)} new concepts, {len(mentions)} mentions.")
+            logger.info(
+                f"[{doc_id}] ▶ Ghi DB: {len(chunks)} chunks, {len(merged_new)} concepts, "
+                f"{len(mentions)} mentions"
+            )
             t_save = time.perf_counter()
             for c in merged_new:
                 if "canonical" in c:
@@ -218,10 +256,16 @@ async def process_document_pipeline(doc_id: str, course_id: str, filename: str):
                 mentions=mentions
             )
 
-            print(f"[{doc_id}] Save DB time: {time.perf_counter() - t_save:.2f}s")
+            logger.info(
+                f"[{doc_id}] ✔ Ghi DB xong ({time.perf_counter() - t_save:.2f}s)"
+            )
             if record:
-                print(f"[{doc_id}] Saved: {len(chunks)} chunks, {len(merged_new)} concepts, {len(mentions)} mentions. Version: {record['version']}")
-                print(f"[{doc_id}] Deleted orphans: {record.get("deleted_orphans", 0)}")
+                logger.info(
+                    f"[{doc_id}] ✔ Đã lưu: {len(chunks)} chunks, {len(merged_new)} concepts, "
+                    f"{len(mentions)} mentions | Course version: {record['version']} | "
+                    f"Orphans xóa: {record.get('deleted_orphans', 0)}"
+                )
+            logger.info(f"[{doc_id}] ✔ HOÀN TẤT trích xuất ({time.perf_counter() - t_start:.2f}s)")
 
             return {
                 "valid_concepts": merged_new,

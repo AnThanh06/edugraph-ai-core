@@ -1,6 +1,7 @@
 import os
 import pymupdf as fitz  # PyMuPDF
 import docx
+from pptx import Presentation
 import re
 from typing import List, Tuple
 from app.config import settings
@@ -56,6 +57,33 @@ def load_docx(path: str) -> List[Tuple[int, str]]:
     # Gộp lại và vờ như nó ở trang 1
     return [(1, "\n".join(text_blocks))]
 
+def load_pptx(path: str) -> List[Tuple[int, str]]:
+    """Đọc PPTX — mỗi slide là một "trang", lấy text từ shapes (title, body, bảng)."""
+    prs = Presentation(path)
+    num_slides = len(prs.slides)
+    if num_slides == 0:
+        raise ScannedPDFError("Tài liệu PPTX trống.")
+
+    pages = []
+    for i, slide in enumerate(prs.slides, start=1):
+        blocks = []
+        for shape in slide.shapes:
+            # Bảng (GraphicFrame không có text_frame)
+            if getattr(shape, "has_table", False):
+                for row in shape.table.rows:
+                    row_text = [cell.text.strip() for cell in row.cells if cell.text.strip()]
+                    if row_text:
+                        blocks.append(" | ".join(row_text))
+                continue
+            # Shape có text frame (title, placeholder, textbox...)
+            if getattr(shape, "has_text_frame", False):
+                text = shape.text_frame.text
+                if text.strip():
+                    blocks.append(text)
+        pages.append((i, "\n".join(blocks)))
+
+    return pages
+
 def load_text(path: str) -> List[Tuple[int, str]]:
     """Đọc TXT / MD"""
     with open(path, "r", encoding="utf-8") as f:
@@ -72,6 +100,8 @@ def load_document(doc_id: str, filename: str) -> List[Tuple[int, str]]:
         return load_pdf(path)
     elif ext == 'docx':
         return load_docx(path)
+    elif ext == 'pptx':
+        return load_pptx(path)
     elif ext == 'doc':
         raise UnsupportedFormatError("Định dạng .doc cũ không được hỗ trợ. Vui lòng chuyển sang .docx.")
     elif ext in ['md', 'txt']:

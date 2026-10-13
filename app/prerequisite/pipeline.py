@@ -1,5 +1,6 @@
 import logging
 import asyncio
+import time
 from typing import Dict, Any, List
 from app.db.neo4j_client import neo4j_client
 from app.config import settings
@@ -36,9 +37,24 @@ async def get_concept_evidence(course_id: str) -> Dict[str, List[str]]:
 async def run_prerequisite_pipeline(course_id: str):
     logger.info(f"B\u1eaft \u0111\u1ea7u pipeline ti\u00ean quy\u1ebft cho {course_id}...")
     
+    t_start = time.perf_counter()
+
     # 1. candidate_pairs
+    t0 = time.perf_counter()
     candidates_dict = await build_candidate_pairs(course_id)
+    num_with_cands = sum(1 for c in candidates_dict.values() if c)
+    total_cands = sum(len(c) for c in candidates_dict.values())
+    logger.info(
+        f"[{course_id}] Ung vien: {len(candidates_dict)} target "
+        f"({num_with_cands} co ung vien, tong {total_cands} cap) ({time.perf_counter() - t0:.2f}s)"
+    )
+
+    t0 = time.perf_counter()
     evidence_dict = await get_concept_evidence(course_id)
+    logger.info(
+        f"[{course_id}] Evidence: {len(evidence_dict)} concept co evidence "
+        f"({time.perf_counter() - t0:.2f}s)"
+    )
     
     # Map \u0111\u1ec3 tra c\u1ee9u target info nhanh
     query = "MATCH (c:Concept {course_id: $course_id}) RETURN c.id AS id, c.name AS name, c.aliases AS aliases"
@@ -77,14 +93,30 @@ async def run_prerequisite_pipeline(course_id: str):
     
     for edges in results:
         all_proposed_edges.extend(edges)
+
+    logger.info(
+        f"[{course_id}] Judge + Fusion xong: {len(all_proposed_edges)} canh de xuat"
+    )
         
     # 5. graph_cleaner
+    t_clean = time.perf_counter()
     surviving_edges, conflicts, cut_edges = await clean_graph_cycles(course_id, all_proposed_edges)
+    logger.info(
+        f"[{course_id}] Don chu trinh: {len(all_proposed_edges)} de xuat → "
+        f"{len(surviving_edges)} song sot | cat {len(cut_edges)} canh | "
+        f"{len(conflicts)} xung dong cung ({time.perf_counter() - t_clean:.2f}s)"
+    )
     
     # 6. Ghi c\u1ea1nh
     rescored_ids = list(candidates_dict.keys())
     cut_edge_dicts = [{"source_id": u, "target_id": v} for u, v in cut_edges]
+    t_save = time.perf_counter()
     await save_prerequisite_edges(course_id, surviving_edges, rescored_ids, cut_edge_dicts)
+    logger.info(
+        f"[{course_id}] Ghi {len(surviving_edges)} canh PREREQUISITE_OF xong "
+        f"({time.perf_counter() - t_save:.2f}s) | tong thoi gian tien quyet "
+        f"{time.perf_counter() - t_start:.2f}s"
+    )
     
     logger.info(f"Ho\u00e0n t\u1ea5t ti\u00ean quy\u1ebft cho {course_id}. \u0110\u1ec1 xu\u1ea5t: {len(all_proposed_edges)}, Ghi l\u1ea1i: {len(surviving_edges)}, Xung \u0111\u1ed9t c\u1ee9ng: {len(conflicts)}")
 

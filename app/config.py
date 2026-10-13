@@ -18,6 +18,9 @@ class Settings(BaseSettings):
     # Path
     RAW_DATA_DIR: str = "/data/raw"
 
+    # Upload limit cho endpoint nhận file từ Java core-service (đồng bộ với max-file-size 40MB của Spring)
+    MAX_UPLOAD_MB: int = 40
+
     # LLM Config
     MODEL_MAIN: str = "qwen/qwen3.8-27b"
     MODEL_FALLBACK: str = "gemini-2.5-flash"

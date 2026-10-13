@@ -89,6 +89,11 @@ def check_alias_match(nc: Dict[str, Any], db_c: Dict[str, Any]) -> bool:
 def merge_concepts(new_concepts: List[Dict[str, Any]], db_concepts: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], List[Tuple[str, str, str]]]:
     merged_list = []
     merge_candidates = []
+    # DB records từ get_course_concepts dùng key 'name', còn logic merger expects 'canonical'.
+    # Chuẩn hóa tại entrypoint để tránh KeyError: 'canonical'.
+    for c in db_concepts:
+        if "canonical" not in c:
+            c["canonical"] = c.get("name") or ""
     db_map = {c["key"]: c for c in db_concepts}
     
     # Sort new_concepts by length of canonical name so that shorter ones (singular/no head noun) are processed first
