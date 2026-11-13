@@ -1,12 +1,51 @@
 import asyncio
+import re
 import time
 import logging
+from app.config import settings
 from app.core.context import heartbeat_cb_var
 
 logger = logging.getLogger(__name__)
 
+
+def _parse_reset_seconds(val: str) -> float:
+    """Parse duration header like '6.5s', '120ms', '1m2.5s' into seconds."""
+    if not val:
+        return 1.0
+    s = val.strip().lower()
+    if s.endswith("ms"):
+        try:
+            return float(s[:-2]) / 1000.0
+        except ValueError:
+            return 0.5
+    total = 0.0
+    matched = False
+    for num, unit in re.findall(r"(\d+(?:\.\d+)?)(ms|h|m|s)", s):
+        matched = True
+        v = float(num)
+        if unit == "ms":
+            total += v / 1000.0
+        elif unit == "s":
+            total += v
+        elif unit == "m":
+            total += v * 60.0
+        elif unit == "h":
+            total += v * 3600.0
+    if matched:
+        return total
+    try:
+        return float(s.replace("s", ""))
+    except ValueError:
+        return 1.0
+
+
 class TokenLimiter:
-    def __init__(self, tpm_limit=6000, heartbeat_callback=None, heartbeat_interval=30.0):
+    def __init__(self, tpm_limit=None, heartbeat_callback=None, heartbeat_interval=30.0):
+        if tpm_limit is None:
+            is_openai = bool(settings.OPENAI_API_KEY and settings.OPENAI_API_KEY.strip()) or (
+                settings.MODEL_MAIN.lower().startswith(("gpt-", "o1", "o3", "o4", "chatgpt-"))
+            )
+            tpm_limit = 200000 if is_openai else 6000
         self.tpm_limit = tpm_limit
         self.remaining_tokens = tpm_limit
         self.reset_time = time.time()
@@ -83,10 +122,15 @@ class TokenLimiter:
         reset_req = headers.get("x-ratelimit-reset-requests")
         
         async with self.lock:
+            if limit_tok:
+                try:
+                    self.tpm_limit = max(6000, int(limit_tok))
+                except Exception:
+                    pass
             if rem_tok and reset_tok:
                 try:
                     self.remaining_tokens = int(rem_tok)
-                    rt = float(reset_tok.replace("s", ""))
+                    rt = _parse_reset_seconds(reset_tok)
                     self.reset_time = time.time() + rt
                     print(f"[{time.strftime('%H:%M:%S')}] [RateLimit Headers] Limit: {limit_req} req, {limit_tok} tok | Remaining: {rem_req} req, {rem_tok} tok | Reset: {reset_req} req, {reset_tok} tok")
                 except Exception:

@@ -11,6 +11,8 @@ class Settings(BaseSettings):
     NEO4J_PASSWORD: str = "password"
 
     # LLM Keys
+    OPENAI_API_KEY: str = ""
+    OPENAI_BASE_URL: str = "https://api.openai.com/v1"
     GROQ_API_KEY: str = "dummy_key"
     GEMINI_API_KEY: str = ""
     INTERNAL_API_KEY: str = "dummy_key"
@@ -19,9 +21,9 @@ class Settings(BaseSettings):
     RAW_DATA_DIR: str = "/data/raw"
 
     # LLM Config
-    MODEL_MAIN: str = "qwen/qwen3.8-27b"
+    MODEL_MAIN: str = "gpt-5.4-mini"
     MODEL_FALLBACK: str = "gemini-2.5-flash"
-    LLM_CONCURRENCY: int = 3
+    LLM_CONCURRENCY: int = 10
     STREAM_FIRST_TOKEN_TIMEOUT: float = 8.0
 
     # Embedding Config

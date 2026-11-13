@@ -1,0 +1,3071 @@
+﻿chunk_id,video_ID,candidate,keybert_score,rank_in_chunk
+__rq1_kb_stanford__:0,1,is machine learning,0.688,1
+__rq1_kb_stanford__:0,1,computer has learned,0.6572,2
+__rq1_kb_stanford__:0,1,about machine learning,0.6568,3
+__rq1_kb_stanford__:0,1,learn about machine,0.6393,4
+__rq1_kb_stanford__:0,1,computers to learn,0.606,5
+__rq1_kb_stanford__:1,2,is machine learning,0.686,1
+__rq1_kb_stanford__:1,2,machine learning is,0.6705,2
+__rq1_kb_stanford__:1,2,have machine learn,0.6579,3
+__rq1_kb_stanford__:1,2,so machine learning,0.6514,4
+__rq1_kb_stanford__:1,2,use learning algorithm,0.6255,5
+__rq1_kb_stanford__:2,2,so machine learning,0.6471,1
+__rq1_kb_stanford__:2,2,have machine learn,0.6413,2
+__rq1_kb_stanford__:2,2,machine learning is,0.6365,3
+__rq1_kb_stanford__:2,2,use machine learning,0.613,4
+__rq1_kb_stanford__:2,2,that machine learning,0.613,5
+__rq1_kb_stanford__:3,2,learning algorithms are,0.6306,1
+__rq1_kb_stanford__:3,2,human learning,0.6247,2
+__rq1_kb_stanford__:3,2,having computer learn,0.6243,3
+__rq1_kb_stanford__:3,2,learning algorithm,0.6193,4
+__rq1_kb_stanford__:3,2,algorithms are,0.6165,5
+__rq1_kb_stanford__:4,2,learning about machine,0.6789,1
+__rq1_kb_stanford__:4,2,about machine learning,0.6609,2
+__rq1_kb_stanford__:4,2,machine learning terminology,0.6239,3
+__rq1_kb_stanford__:4,2,is machine learning,0.6107,4
+__rq1_kb_stanford__:4,2,machine learning problems,0.6062,5
+__rq1_kb_stanford__:5,3,supervised learning algorithm,0.6762,1
+__rq1_kb_stanford__:5,3,supervised learning,0.6623,2
+__rq1_kb_stanford__:5,3,define supervised learning,0.6516,3
+__rq1_kb_stanford__:5,3,is supervised learning,0.6392,4
+__rq1_kb_stanford__:5,3,the learning algorithm,0.6329,5
+__rq1_kb_stanford__:6,3,called regression problem,0.6274,1
+__rq1_kb_stanford__:6,3,regression,0.6222,2
+__rq1_kb_stanford__:6,3,called regression,0.6214,3
+__rq1_kb_stanford__:6,3,the term regression,0.6096,4
+__rq1_kb_stanford__:6,3,regression problem,0.596,5
+__rq1_kb_stanford__:7,3,tumor is malignant,0.6163,1
+__rq1_kb_stanford__:7,3,to predict malignancy,0.601,2
+__rq1_kb_stanford__:7,3,chance that tumor,0.598,3
+__rq1_kb_stanford__:7,3,predict malignancy or,0.5979,4
+__rq1_kb_stanford__:7,3,so if tumor,0.5952,5
+__rq1_kb_stanford__:8,3,tumor is malignant,0.6298,1
+__rq1_kb_stanford__:8,3,my malignant tumors,0.6263,2
+__rq1_kb_stanford__:8,3,malignant tumors okay,0.6101,3
+__rq1_kb_stanford__:8,3,malignant tumors,0.6089,4
+__rq1_kb_stanford__:8,3,knowing the tumor,0.5956,5
+__rq1_kb_stanford__:9,3,learning algorithm,0.6422,1
+__rq1_kb_stanford__:9,3,your learning algorithm,0.6342,2
+__rq1_kb_stanford__:9,3,supervised learning,0.6245,3
+__rq1_kb_stanford__:9,3,learning algorithms,0.624,4
+__rq1_kb_stanford__:9,3,about an algorithm,0.6231,5
+__rq1_kb_stanford__:10,3,the classification problem,0.6586,1
+__rq1_kb_stanford__:10,3,classification problem,0.6563,2
+__rq1_kb_stanford__:10,3,regression problem,0.6328,3
+__rq1_kb_stanford__:10,3,classification problem or,0.6193,4
+__rq1_kb_stanford__:10,3,classification problem so,0.6178,5
+__rq1_kb_stanford__:11,3,about unsupervised learning,0.691,1
+__rq1_kb_stanford__:11,3,unsupervised learning,0.6718,2
+__rq1_kb_stanford__:11,3,learning algorithms,0.6508,3
+__rq1_kb_stanford__:11,3,unsupervised learning which,0.6368,4
+__rq1_kb_stanford__:11,3,of learning algorithms,0.6309,5
+__rq1_kb_stanford__:12,4,about supervised learning,0.6561,1
+__rq1_kb_stanford__:12,4,unsupervised learning algorithm,0.65,2
+__rq1_kb_stanford__:12,4,unsupervised learning,0.6499,3
+__rq1_kb_stanford__:12,4,supervised learning,0.6487,4
+__rq1_kb_stanford__:12,4,learning problem called,0.6444,5
+__rq1_kb_stanford__:13,4,clustering is used,0.6763,1
+__rq1_kb_stanford__:13,4,learning or clustering,0.6658,2
+__rq1_kb_stanford__:13,4,clustering,0.6559,3
+__rq1_kb_stanford__:13,4,clustering algorithms,0.6497,4
+__rq1_kb_stanford__:13,4,clustering is,0.639,5
+__rq1_kb_stanford__:14,4,clustering,0.6006,1
+__rq1_kb_stanford__:14,4,clustering algorithms,0.5949,2
+__rq1_kb_stanford__:14,4,of clustering,0.5779,3
+__rq1_kb_stanford__:14,4,market segmentation,0.568,4
+__rq1_kb_stanford__:14,4,these clustering algorithms,0.5644,5
+__rq1_kb_stanford__:15,4,speaker two,0.6351,1
+__rq1_kb_stanford__:15,4,speaker one,0.6345,2
+__rq1_kb_stanford__:15,4,two speaker,0.6345,3
+__rq1_kb_stanford__:15,4,voices maybe speaker,0.631,4
+__rq1_kb_stanford__:15,4,maybe speaker one,0.6301,5
+__rq1_kb_stanford__:16,4,this audio processing,0.6334,1
+__rq1_kb_stanford__:16,4,octave programming,0.6295,2
+__rq1_kb_stanford__:16,4,audio processing,0.6294,3
+__rq1_kb_stanford__:16,4,audio processing you,0.6197,4
+__rq1_kb_stanford__:16,4,programming environment octave,0.6124,5
+__rq1_kb_stanford__:17,4,programming environment octave,0.692,1
+__rq1_kb_stanford__:17,4,octave programming,0.6905,2
+__rq1_kb_stanford__:17,4,octave programming environment,0.6864,3
+__rq1_kb_stanford__:17,4,algorithm like octave,0.6659,4
+__rq1_kb_stanford__:17,4,octave type programming,0.6628,5
+__rq1_kb_stanford__:18,4,unsupervised learning algorithm,0.675,1
+__rq1_kb_stanford__:18,4,about unsupervised learning,0.671,2
+__rq1_kb_stanford__:18,4,unsupervised learning problem,0.6529,3
+__rq1_kb_stanford__:18,4,unsupervised learning,0.6468,4
+__rq1_kb_stanford__:18,4,think unsupervised learning,0.6451,5
+__rq1_kb_stanford__:19,4,as supervised learning,0.679,1
+__rq1_kb_stanford__:19,4,supervised learning,0.6755,2
+__rq1_kb_stanford__:19,4,for unsupervised learning,0.6604,3
+__rq1_kb_stanford__:19,4,supervised learning problem,0.6552,4
+__rq1_kb_stanford__:19,4,unsupervised learning,0.6551,5
+__rq1_kb_stanford__:20,5,supervised learning algorithm,0.6578,1
+__rq1_kb_stanford__:20,5,supervised learning,0.6514,2
+__rq1_kb_stanford__:20,5,predicting housing prices,0.6349,3
+__rq1_kb_stanford__:20,5,supervised learning problem,0.6317,4
+__rq1_kb_stanford__:20,5,learning algorithm,0.6261,5
+__rq1_kb_stanford__:21,5,of training examples,0.5586,1
+__rq1_kb_stanford__:21,5,training examples so,0.5566,2
+__rq1_kb_stanford__:21,5,notation so gonna,0.5534,3
+__rq1_kb_stanford__:21,5,this notation,0.5509,4
+__rq1_kb_stanford__:21,5,the input variables,0.55,5
+__rq1_kb_stanford__:22,5,function called hypothesis,0.6467,1
+__rq1_kb_stanford__:22,5,learning algorithm works,0.5998,2
+__rq1_kb_stanford__:22,5,our learning algorithm,0.5925,3
+__rq1_kb_stanford__:22,5,learning algorithm is,0.5923,4
+__rq1_kb_stanford__:22,5,learning algorithm,0.5899,5
+__rq1_kb_stanford__:23,5,called linear regression,0.6344,1
+__rq1_kb_stanford__:23,5,fitting linear functions,0.62,2
+__rq1_kb_stanford__:23,5,why linear function,0.6114,3
+__rq1_kb_stanford__:23,5,linear regression,0.608,4
+__rq1_kb_stanford__:23,5,is linear function,0.6019,5
+__rq1_kb_stanford__:24,6,the cost function,0.6295,1
+__rq1_kb_stanford__:24,6,the parameters theta,0.596,2
+__rq1_kb_stanford__:24,6,the parameter theta,0.588,3
+__rq1_kb_stanford__:24,6,the hypothesis function,0.5818,4
+__rq1_kb_stanford__:24,6,linear regression,0.5707,5
+__rq1_kb_stanford__:25,6,linear regression,0.6232,1
+__rq1_kb_stanford__:25,6,linear regression what,0.6063,2
+__rq1_kb_stanford__:25,6,so linear regression,0.6015,3
+__rq1_kb_stanford__:25,6,in linear regression,0.591,4
+__rq1_kb_stanford__:25,6,regression,0.5887,5
+__rq1_kb_stanford__:26,6,squared error function,0.6024,1
+__rq1_kb_stanford__:26,6,my cost function,0.5865,2
+__rq1_kb_stanford__:26,6,square errors,0.5845,3
+__rq1_kb_stanford__:26,6,the squared error,0.5837,4
+__rq1_kb_stanford__:26,6,of square errors,0.5744,5
+__rq1_kb_stanford__:27,6,the cost function,0.6545,1
+__rq1_kb_stanford__:27,6,error cost function,0.6278,2
+__rq1_kb_stanford__:27,6,cost functions,0.6245,3
+__rq1_kb_stanford__:27,6,cost function is,0.6199,4
+__rq1_kb_stanford__:27,6,cost function in,0.6105,5
+__rq1_kb_stanford__:28,7,the cost function,0.6829,1
+__rq1_kb_stanford__:28,7,hypothesizing cost function,0.6661,2
+__rq1_kb_stanford__:28,7,cost function is,0.6434,3
+__rq1_kb_stanford__:28,7,cost function,0.637,4
+__rq1_kb_stanford__:28,7,cost function in,0.6338,5
+__rq1_kb_stanford__:29,7,the cost function,0.6402,1
+__rq1_kb_stanford__:29,7,my cost function,0.6083,2
+__rq1_kb_stanford__:29,7,plot these functions,0.5938,3
+__rq1_kb_stanford__:29,7,plotting my hypothesis,0.5896,4
+__rq1_kb_stanford__:29,7,plot my cost,0.5894,5
+__rq1_kb_stanford__:30,7,the cost function,0.6254,1
+__rq1_kb_stanford__:30,7,plot my cost,0.6188,2
+__rq1_kb_stanford__:30,7,my cost function,0.6076,3
+__rq1_kb_stanford__:30,7,cost function the,0.5816,4
+__rq1_kb_stanford__:30,7,cost function,0.5747,5
+__rq1_kb_stanford__:31,7,theta one corresponds,0.5869,1
+__rq1_kb_stanford__:31,7,value of theta,0.5833,2
+__rq1_kb_stanford__:31,7,if theta one,0.5803,3
+__rq1_kb_stanford__:31,7,theta one zero,0.5765,4
+__rq1_kb_stanford__:31,7,values of theta,0.5759,5
+__rq1_kb_stanford__:32,7,the linear regression,0.6042,1
+__rq1_kb_stanford__:32,7,one parameter theta,0.6019,2
+__rq1_kb_stanford__:32,7,parameter theta one,0.5901,3
+__rq1_kb_stanford__:32,7,the cost function,0.5838,4
+__rq1_kb_stanford__:32,7,linear regression,0.5831,5
+__rq1_kb_stanford__:33,8,the cost function,0.6965,1
+__rq1_kb_stanford__:33,8,cost function is,0.6481,2
+__rq1_kb_stanford__:33,8,cost function,0.6453,3
+__rq1_kb_stanford__:33,8,cost function and,0.6349,4
+__rq1_kb_stanford__:33,8,parameters cost function,0.632,5
+__rq1_kb_stanford__:34,8,cost function looks,0.6506,1
+__rq1_kb_stanford__:34,8,the cost function,0.6211,2
+__rq1_kb_stanford__:34,8,cost function theta,0.6149,3
+__rq1_kb_stanford__:34,8,function looks like,0.5978,4
+__rq1_kb_stanford__:34,8,cost function,0.5805,5
+__rq1_kb_stanford__:35,8,so the contour,0.6027,1
+__rq1_kb_stanford__:35,8,contour plots,0.5964,2
+__rq1_kb_stanford__:35,8,contour figures,0.5873,3
+__rq1_kb_stanford__:35,8,the contour figures,0.5872,4
+__rq1_kb_stanford__:35,8,the contour,0.5759,5
+__rq1_kb_stanford__:36,8,equals 360 theta,0.5902,1
+__rq1_kb_stanford__:36,8,value of theta,0.5709,2
+__rq1_kb_stanford__:36,8,zero equals 360,0.5701,3
+__rq1_kb_stanford__:36,8,theta zero equals,0.5684,4
+__rq1_kb_stanford__:36,8,the cost function,0.5681,5
+__rq1_kb_stanford__:37,8,software to plot,0.5896,1
+__rq1_kb_stanford__:37,8,about an algorithm,0.5825,2
+__rq1_kb_stanford__:37,8,an algorithm,0.5785,3
+__rq1_kb_stanford__:37,8,finding that value,0.5748,4
+__rq1_kb_stanford__:37,8,the cost function,0.5745,5
+__rq1_kb_stanford__:38,9,use gradient descent,0.6738,1
+__rq1_kb_stanford__:38,9,gradient descent,0.6696,2
+__rq1_kb_stanford__:38,9,about gradient descent,0.6665,3
+__rq1_kb_stanford__:38,9,algorithm called gradient,0.6592,4
+__rq1_kb_stanford__:38,9,gradient descent is,0.6468,5
+__rq1_kb_stanford__:39,9,gradient descent,0.6828,1
+__rq1_kb_stanford__:39,9,in gradient descent,0.6493,2
+__rq1_kb_stanford__:39,9,gradient descent is,0.6372,3
+__rq1_kb_stanford__:39,9,gradient descent does,0.6304,4
+__rq1_kb_stanford__:39,9,do in gradient,0.613,5
+__rq1_kb_stanford__:40,9,gradient descent algorithm,0.6778,1
+__rq1_kb_stanford__:40,9,gradient descent,0.6598,2
+__rq1_kb_stanford__:40,9,descent algorithm we,0.6479,3
+__rq1_kb_stanford__:40,9,the gradient descent,0.647,4
+__rq1_kb_stanford__:40,9,descent algorithm,0.6436,5
+__rq1_kb_stanford__:41,9,means in computer,0.5945,1
+__rq1_kb_stanford__:41,9,computer this means,0.5651,2
+__rq1_kb_stanford__:41,9,that means increment,0.5635,3
+__rq1_kb_stanford__:41,9,and write equals,0.5586,4
+__rq1_kb_stanford__:41,9,the computer operation,0.5569,5
+__rq1_kb_stanford__:42,9,you implement gradient,0.6063,1
+__rq1_kb_stanford__:42,9,implement gradient descent,0.5958,2
+__rq1_kb_stanford__:42,9,theta and update,0.5951,3
+__rq1_kb_stanford__:42,9,about gradient descent,0.5925,4
+__rq1_kb_stanford__:42,9,gradient descent,0.5896,5
+__rq1_kb_stanford__:43,9,update of gradient,0.6418,1
+__rq1_kb_stanford__:43,9,apply gradient descent,0.6287,2
+__rq1_kb_stanford__:43,9,gradient descent algorithm,0.622,3
+__rq1_kb_stanford__:43,9,gradient descent,0.6189,4
+__rq1_kb_stanford__:43,9,about gradient descent,0.6137,5
+__rq1_kb_stanford__:44,10,gradient descent algorithm,0.6615,1
+__rq1_kb_stanford__:44,10,the gradient descent,0.6485,2
+__rq1_kb_stanford__:44,10,gradient descent,0.6446,3
+__rq1_kb_stanford__:44,10,descent algorithm,0.6301,4
+__rq1_kb_stanford__:44,10,understand what gradient,0.6221,5
+__rq1_kb_stanford__:45,10,the derivative,0.646,1
+__rq1_kb_stanford__:45,10,the derivative is,0.6305,2
+__rq1_kb_stanford__:45,10,the derivative at,0.6163,3
+__rq1_kb_stanford__:45,10,derivative term,0.6146,4
+__rq1_kb_stanford__:45,10,derivative and so,0.6085,5
+__rq1_kb_stanford__:46,10,my gradient descent,0.6279,1
+__rq1_kb_stanford__:46,10,gradient descent,0.6156,2
+__rq1_kb_stanford__:46,10,alpha too small,0.6101,3
+__rq1_kb_stanford__:46,10,small gradient descent,0.6074,4
+__rq1_kb_stanford__:46,10,gradient descent update,0.5925,5
+__rq1_kb_stanford__:47,10,alpha too large,0.643,1
+__rq1_kb_stanford__:47,10,too small gradient,0.6334,2
+__rq1_kb_stanford__:47,10,gradient descent,0.6082,3
+__rq1_kb_stanford__:47,10,small gradient descent,0.607,4
+__rq1_kb_stanford__:47,10,so if alpha,0.594,5
+__rq1_kb_stanford__:48,10,gradient descent update,0.6541,1
+__rq1_kb_stanford__:48,10,gradient descent algorithm,0.6501,2
+__rq1_kb_stanford__:48,10,gradient descent,0.6466,3
+__rq1_kb_stanford__:48,10,gradient descent does,0.644,4
+__rq1_kb_stanford__:48,10,my gradient descent,0.6439,5
+__rq1_kb_stanford__:49,10,gradient descent algorithm,0.7042,1
+__rq1_kb_stanford__:49,10,gradient descent,0.6788,2
+__rq1_kb_stanford__:49,10,so gradient descent,0.6768,3
+__rq1_kb_stanford__:49,10,descent algorithm,0.6683,4
+__rq1_kb_stanford__:49,10,gradient descent now,0.6636,5
+__rq1_kb_stanford__:50,11,gradient descent algorithm,0.7076,1
+__rq1_kb_stanford__:50,11,gradient descent,0.66,2
+__rq1_kb_stanford__:50,11,descent algorithm,0.6494,3
+__rq1_kb_stanford__:50,11,gradient descent with,0.6399,4
+__rq1_kb_stanford__:50,11,apply gradient descent,0.6397,5
+__rq1_kb_stanford__:51,11,gradient descent algorithm,0.6616,1
+__rq1_kb_stanford__:51,11,gradient descent,0.6565,2
+__rq1_kb_stanford__:51,11,implementing gradient descent,0.6371,3
+__rq1_kb_stanford__:51,11,explained gradient descent,0.6269,4
+__rq1_kb_stanford__:51,11,how gradient descent,0.6252,5
+__rq1_kb_stanford__:52,11,the cost function,0.617,1
+__rq1_kb_stanford__:52,11,called convex function,0.6064,2
+__rq1_kb_stanford__:52,11,convex function means,0.5984,3
+__rq1_kb_stanford__:52,11,convex function,0.5973,4
+__rq1_kb_stanford__:52,11,gradient descent,0.5917,5
+__rq1_kb_stanford__:53,11,batch gradient descent,0.6831,1
+__rq1_kb_stanford__:53,11,gradient descent,0.6766,2
+__rq1_kb_stanford__:53,11,using batch gradient,0.6568,3
+__rq1_kb_stanford__:53,11,descent when computing,0.6542,4
+__rq1_kb_stanford__:53,11,gradient descent when,0.6455,5
+__rq1_kb_stanford__:54,11,gradient descent algorithm,0.6831,1
+__rq1_kb_stanford__:54,11,descent algorithm,0.6464,2
+__rq1_kb_stanford__:54,11,gradient descent,0.6455,3
+__rq1_kb_stanford__:54,11,about gradient descent,0.6386,4
+__rq1_kb_stanford__:54,11,algorithm like gradient,0.6267,5
+__rq1_kb_stanford__:55,12,matrix is an,0.6808,1
+__rq1_kb_stanford__:55,12,matrices and what,0.6662,2
+__rq1_kb_stanford__:55,12,matrix is,0.6651,3
+__rq1_kb_stanford__:55,12,what are matrices,0.6599,4
+__rq1_kb_stanford__:55,12,so matrix is,0.6595,5
+__rq1_kb_stanford__:56,12,referring to matrices,0.5936,1
+__rq1_kb_stanford__:56,12,so the matrix,0.584,2
+__rq1_kb_stanford__:56,12,matrix elements,0.5784,3
+__rq1_kb_stanford__:56,12,matrix here then,0.5758,4
+__rq1_kb_stanford__:56,12,matrix just mean,0.5728,5
+__rq1_kb_stanford__:57,12,vector is matrix,0.7047,1
+__rq1_kb_stanford__:57,12,we call vector,0.6744,2
+__rq1_kb_stanford__:57,12,matrix vector is,0.6688,3
+__rq1_kb_stanford__:57,12,vector just means,0.6604,4
+__rq1_kb_stanford__:57,12,vector is,0.6409,5
+__rq1_kb_stanford__:58,12,index into vector,0.6503,1
+__rq1_kb_stanford__:58,12,referring to vector,0.6218,2
+__rq1_kb_stanford__:58,12,index vectors in,0.5995,3
+__rq1_kb_stanford__:58,12,index vectors as,0.5987,4
+__rq1_kb_stanford__:58,12,into vector,0.5983,5
+__rq1_kb_stanford__:59,12,numbers or scalars,0.6168,1
+__rq1_kb_stanford__:59,12,matrices and vectors,0.6092,2
+__rq1_kb_stanford__:59,12,referring to vector,0.5903,3
+__rq1_kb_stanford__:59,12,what are matrices,0.584,4
+__rq1_kb_stanford__:59,12,are matrices,0.5833,5
+__rq1_kb_stanford__:60,13,about multiplying matrices,0.7188,1
+__rq1_kb_stanford__:60,13,about matrix addition,0.7092,2
+__rq1_kb_stanford__:60,13,to multiply matrix,0.6968,3
+__rq1_kb_stanford__:60,13,multiplying matrices by,0.6928,4
+__rq1_kb_stanford__:60,13,adding two matrices,0.6877,5
+__rq1_kb_stanford__:61,13,matrix times three,0.6901,1
+__rq1_kb_stanford__:61,13,times the matrix,0.6474,2
+__rq1_kb_stanford__:61,13,multiplying that matrix,0.6352,3
+__rq1_kb_stanford__:61,13,result is matrix,0.6348,4
+__rq1_kb_stanford__:61,13,times this matrix,0.6338,5
+__rq1_kb_stanford__:62,13,three times vector,0.6601,1
+__rq1_kb_stanford__:62,13,vector is three,0.6543,2
+__rq1_kb_stanford__:62,13,vectors and multiply,0.6376,3
+__rq1_kb_stanford__:62,13,vector addition,0.6309,4
+__rq1_kb_stanford__:62,13,vectors by scalars,0.628,5
+__rq1_kb_stanford__:63,13,to multiply matrices,0.6996,1
+__rq1_kb_stanford__:63,13,matrices and multiplying,0.6928,2
+__rq1_kb_stanford__:63,13,multiply matrices and,0.6878,3
+__rq1_kb_stanford__:63,13,multiplying matrices,0.6849,4
+__rq1_kb_stanford__:63,13,and multiplying matrices,0.6782,5
+__rq1_kb_stanford__:64,14,multiplying matrix together,0.7172,1
+__rq1_kb_stanford__:64,14,matrix vector multiplication,0.6926,2
+__rq1_kb_stanford__:64,14,multiplying matrix by,0.692,3
+__rq1_kb_stanford__:64,14,to multiply matrix,0.6846,4
+__rq1_kb_stanford__:64,14,multiplying matrix,0.6781,5
+__rq1_kb_stanford__:65,14,multiplying matrix by,0.6827,1
+__rq1_kb_stanford__:65,14,matrix by vector,0.6744,2
+__rq1_kb_stanford__:65,14,to multiply matrix,0.6683,3
+__rq1_kb_stanford__:65,14,multiplying matrix,0.6654,4
+__rq1_kb_stanford__:65,14,multiply matrix by,0.6496,5
+__rq1_kb_stanford__:66,14,multiply it elements,0.5935,1
+__rq1_kb_stanford__:66,14,the vector sum,0.5905,2
+__rq1_kb_stanford__:66,14,multiply element,0.5893,3
+__rq1_kb_stanford__:66,14,with the vector,0.5869,4
+__rq1_kb_stanford__:66,14,three dimensional vector,0.5852,5
+__rq1_kb_stanford__:67,14,vector and multiply,0.6596,1
+__rq1_kb_stanford__:67,14,matrix and vector,0.6548,2
+__rq1_kb_stanford__:67,14,matrix vector multiplication,0.65,3
+__rq1_kb_stanford__:67,14,you multiply matrix,0.6474,4
+__rq1_kb_stanford__:67,14,this vector fourteen,0.6344,5
+__rq1_kb_stanford__:68,14,by one vector,0.6265,1
+__rq1_kb_stanford__:68,14,one vector,0.6191,2
+__rq1_kb_stanford__:68,14,by my vector,0.618,3
+__rq1_kb_stanford__:68,14,this vector,0.611,4
+__rq1_kb_stanford__:68,14,by one matrix,0.6094,5
+__rq1_kb_stanford__:69,14,you write prediction,0.6025,1
+__rq1_kb_stanford__:69,14,variable prediction,0.5926,2
+__rq1_kb_stanford__:69,14,writing code,0.5899,3
+__rq1_kb_stanford__:69,14,to write prediction,0.5808,4
+__rq1_kb_stanford__:69,14,predict the price,0.5779,5
+__rq1_kb_stanford__:70,14,matrix vector multiplication,0.6386,1
+__rq1_kb_stanford__:70,14,matrix multiplication,0.631,2
+__rq1_kb_stanford__:70,14,vector multiplication,0.6253,3
+__rq1_kb_stanford__:70,14,matrix matrix multiplication,0.6245,4
+__rq1_kb_stanford__:70,14,multiplication,0.5869,5
+__rq1_kb_stanford__:71,15,matrix multiplication,0.7068,1
+__rq1_kb_stanford__:71,15,matrix vector multiplication,0.7026,2
+__rq1_kb_stanford__:71,15,matrix matrix multiplication,0.6984,3
+__rq1_kb_stanford__:71,15,multiply two matrices,0.6817,4
+__rq1_kb_stanford__:71,15,matrix multiplication is,0.6696,5
+__rq1_kb_stanford__:72,15,to multiply matrix,0.6741,1
+__rq1_kb_stanford__:72,15,multiply matrix by,0.6656,2
+__rq1_kb_stanford__:72,15,matrix by another,0.6625,3
+__rq1_kb_stanford__:72,15,multiply matrix,0.6424,4
+__rq1_kb_stanford__:72,15,the second matrix,0.6397,5
+__rq1_kb_stanford__:73,15,taking the matrix,0.6313,1
+__rq1_kb_stanford__:73,15,column the matrix,0.6252,2
+__rq1_kb_stanford__:73,15,multiplying the matrix,0.6225,3
+__rq1_kb_stanford__:73,15,matrix is obtained,0.618,4
+__rq1_kb_stanford__:73,15,matrix get dimensional,0.6099,5
+__rq1_kb_stanford__:74,15,multiplying 2x2 matrix,0.6624,1
+__rq1_kb_stanford__:74,15,matrix multiplication,0.6508,2
+__rq1_kb_stanford__:74,15,matrix matrix multiplication,0.6449,3
+__rq1_kb_stanford__:74,15,matrix times this,0.6219,4
+__rq1_kb_stanford__:74,15,2x2 matrix,0.6176,5
+__rq1_kb_stanford__:75,15,matrix multiplication,0.6073,1
+__rq1_kb_stanford__:75,15,predicted housing prices,0.5928,2
+__rq1_kb_stanford__:75,15,matrix matrix multiplication,0.5872,3
+__rq1_kb_stanford__:75,15,this second column,0.5869,4
+__rq1_kb_stanford__:75,15,matrix multiplication there,0.5859,5
+__rq1_kb_stanford__:76,16,matrix multiplication when,0.6882,1
+__rq1_kb_stanford__:76,16,matrix multiplication,0.6812,2
+__rq1_kb_stanford__:76,16,you multiply matrices,0.6789,3
+__rq1_kb_stanford__:76,16,matrices matrix multiplication,0.6748,4
+__rq1_kb_stanford__:76,16,matrix multiplication is,0.6623,5
+__rq1_kb_stanford__:77,16,matrix multiplication,0.6544,1
+__rq1_kb_stanford__:77,16,matrix multiplication is,0.6471,2
+__rq1_kb_stanford__:77,16,so matrix multiplication,0.638,3
+__rq1_kb_stanford__:77,16,multiplication is associative,0.6307,4
+__rq1_kb_stanford__:77,16,that matrix multiplication,0.5978,5
+__rq1_kb_stanford__:78,16,an identity matrix,0.6793,1
+__rq1_kb_stanford__:78,16,the identity matrix,0.6549,2
+__rq1_kb_stanford__:78,16,interesting identity matrix,0.6481,3
+__rq1_kb_stanford__:78,16,identity matrix,0.6441,4
+__rq1_kb_stanford__:78,16,identity matrix here,0.6374,5
+__rq1_kb_stanford__:79,16,matrix times identity,0.633,1
+__rq1_kb_stanford__:79,16,identity matrix here,0.6285,2
+__rq1_kb_stanford__:79,16,the identity matrix,0.6214,3
+__rq1_kb_stanford__:79,16,identity matrix does,0.6212,4
+__rq1_kb_stanford__:79,16,identity matrix,0.6193,5
+__rq1_kb_stanford__:80,16,about linear algebra,0.6339,1
+__rq1_kb_stanford__:80,16,and special matrices,0.6249,2
+__rq1_kb_stanford__:80,16,special matrices like,0.6201,3
+__rq1_kb_stanford__:80,16,properties of matrix,0.6161,4
+__rq1_kb_stanford__:80,16,special matrices,0.5996,5
+__rq1_kb_stanford__:81,17,about matrix inverse,0.7177,1
+__rq1_kb_stanford__:81,17,the matrix inverse,0.6805,2
+__rq1_kb_stanford__:81,17,matrix inverse,0.6679,3
+__rq1_kb_stanford__:81,17,inverse of matrix,0.6544,4
+__rq1_kb_stanford__:81,17,matrices have inverses,0.6522,5
+__rq1_kb_stanford__:82,17,matrices have inverses,0.6842,1
+__rq1_kb_stanford__:82,17,matrix inverse,0.6462,2
+__rq1_kb_stanford__:82,17,you compute inverse,0.6455,3
+__rq1_kb_stanford__:82,17,the matrix inverse,0.645,4
+__rq1_kb_stanford__:82,17,inverses of matrices,0.6367,5
+__rq1_kb_stanford__:83,17,inverse of matrix,0.6793,1
+__rq1_kb_stanford__:83,17,inverse matrix,0.6545,2
+__rq1_kb_stanford__:83,17,an inverse is,0.6443,3
+__rq1_kb_stanford__:83,17,inverse matrix so,0.6434,4
+__rq1_kb_stanford__:83,17,inverse is,0.6251,5
+__rq1_kb_stanford__:84,17,an inverse matrix,0.7001,1
+__rq1_kb_stanford__:84,17,inverse matrix,0.6667,2
+__rq1_kb_stanford__:84,17,inverse matrix appears,0.6497,3
+__rq1_kb_stanford__:84,17,transpose of matrix,0.6442,4
+__rq1_kb_stanford__:84,17,do matrix transpose,0.6371,5
+__rq1_kb_stanford__:85,17,transpose of matrix,0.6585,1
+__rq1_kb_stanford__:85,17,transposes of matrix,0.6522,2
+__rq1_kb_stanford__:85,17,matrix multiplications transposes,0.6296,3
+__rq1_kb_stanford__:85,17,inverses and transposes,0.6165,4
+__rq1_kb_stanford__:85,17,about linear algebra,0.5922,5
+__rq1_kb_stanford__:86,17,linear algebra tools,0.6179,1
+__rq1_kb_stanford__:86,17,learning algorithims,0.6112,2
+__rq1_kb_stanford__:86,17,more powerful learning,0.6065,3
+__rq1_kb_stanford__:86,17,algebra by yourself,0.6033,4
+__rq1_kb_stanford__:86,17,algebra tools,0.5935,5
+__rq1_kb_stanford__:87,18,linear regression,0.6226,1
+__rq1_kb_stanford__:87,18,of linear regression,0.5925,2
+__rq1_kb_stanford__:87,18,with multiple variables,0.5921,3
+__rq1_kb_stanford__:87,18,regression,0.589,4
+__rq1_kb_stanford__:87,18,regression that more,0.5889,5
+__rq1_kb_stanford__:88,18,this notation x2,0.6005,1
+__rq1_kb_stanford__:88,18,x2 subscript,0.5913,2
+__rq1_kb_stanford__:88,18,so x2 subscript,0.5889,3
+__rq1_kb_stanford__:88,18,notation x2,0.5798,4
+__rq1_kb_stanford__:88,18,x2 subscript is,0.576,5
+__rq1_kb_stanford__:89,18,feature vector becomes,0.573,1
+__rq1_kb_stanford__:89,18,0x0 plus theta,0.5574,2
+__rq1_kb_stanford__:89,18,vector becomes,0.554,3
+__rq1_kb_stanford__:89,18,an additional zero,0.5509,4
+__rq1_kb_stanford__:89,18,hypothesis rewritten,0.5472,5
+__rq1_kb_stanford__:90,18,called row vector,0.6216,1
+__rq1_kb_stanford__:90,18,our theta vector,0.6026,2
+__rq1_kb_stanford__:90,18,theta transpose,0.5868,3
+__rq1_kb_stanford__:90,18,theta vector,0.5863,4
+__rq1_kb_stanford__:90,18,theta transpose and,0.5793,5
+__rq1_kb_stanford__:91,19,gradient descent,0.6375,1
+__rq1_kb_stanford__:91,19,use gradient descent,0.6195,2
+__rq1_kb_stanford__:91,19,for gradient descent,0.6127,3
+__rq1_kb_stanford__:91,19,gradient descent and,0.6098,4
+__rq1_kb_stanford__:91,19,implement gradient descent,0.6095,5
+__rq1_kb_stanford__:92,19,the new algorithm,0.6036,1
+__rq1_kb_stanford__:92,19,gradient descent algorithms,0.5944,2
+__rq1_kb_stanford__:92,19,parameters theta0 theta1,0.5908,3
+__rq1_kb_stanford__:92,19,the parameter theta1,0.5857,4
+__rq1_kb_stanford__:92,19,parameter theta1 there,0.5824,5
+__rq1_kb_stanford__:93,19,regression with multiple,0.6095,1
+__rq1_kb_stanford__:93,19,parameters like theta2,0.5994,2
+__rq1_kb_stanford__:93,19,linear regression with,0.5955,3
+__rq1_kb_stanford__:93,19,with multiple features,0.5914,4
+__rq1_kb_stanford__:93,19,regression,0.591,5
+__rq1_kb_stanford__:94,20,making gradient descent,0.6767,1
+__rq1_kb_stanford__:94,20,gradient descent,0.6436,2
+__rq1_kb_stanford__:94,20,gradient descents,0.6325,3
+__rq1_kb_stanford__:94,20,gradient descent work,0.6233,4
+__rq1_kb_stanford__:94,20,scale the features,0.6188,5
+__rq1_kb_stanford__:95,20,scaling the features,0.6808,1
+__rq1_kb_stanford__:95,20,feature scaling,0.6766,2
+__rq1_kb_stanford__:95,20,performing feature scaling,0.6435,3
+__rq1_kb_stanford__:95,20,scale the features,0.6425,4
+__rq1_kb_stanford__:95,20,scaling,0.6352,5
+__rq1_kb_stanford__:96,20,feature scaling sometimes,0.6482,1
+__rq1_kb_stanford__:96,20,feature scaling,0.6384,2
+__rq1_kb_stanford__:96,20,performing feature scaling,0.5988,3
+__rq1_kb_stanford__:96,20,scaling sometimes,0.5953,4
+__rq1_kb_stanford__:96,20,scaling,0.5875,5
+__rq1_kb_stanford__:97,20,feature scaling,0.6886,1
+__rq1_kb_stanford__:97,20,the feature scaling,0.6837,2
+__rq1_kb_stanford__:97,20,about feature scaling,0.681,3
+__rq1_kb_stanford__:97,20,feature scaling in,0.672,4
+__rq1_kb_stanford__:97,20,feature scaling and,0.6553,5
+__rq1_kb_stanford__:98,20,make gradient descent,0.6793,1
+__rq1_kb_stanford__:98,20,gradient descent,0.6662,2
+__rq1_kb_stanford__:98,20,feature scaling,0.6622,3
+__rq1_kb_stanford__:98,20,feature scaling in,0.6429,4
+__rq1_kb_stanford__:98,20,descent work well,0.6414,5
+__rq1_kb_stanford__:99,21,getting gradient descent,0.7032,1
+__rq1_kb_stanford__:99,21,gradient descent,0.6753,2
+__rq1_kb_stanford__:99,21,the gradient descent,0.6614,3
+__rq1_kb_stanford__:99,21,getting gradient,0.6599,4
+__rq1_kb_stanford__:99,21,gradient descent update,0.6503,5
+__rq1_kb_stanford__:100,21,iterations gradient descent,0.671,1
+__rq1_kb_stanford__:100,21,gradient descent,0.6636,2
+__rq1_kb_stanford__:100,21,gradient descent converge,0.6515,3
+__rq1_kb_stanford__:100,21,the gradient descent,0.6448,4
+__rq1_kb_stanford__:100,21,your gradient descent,0.6439,5
+__rq1_kb_stanford__:101,21,gradient descent,0.661,1
+__rq1_kb_stanford__:101,21,your gradient descent,0.6528,2
+__rq1_kb_stanford__:101,21,check your gradient,0.6312,3
+__rq1_kb_stanford__:101,21,maybe gradient descent,0.6307,4
+__rq1_kb_stanford__:101,21,gradient descent converge,0.6292,5
+__rq1_kb_stanford__:102,21,learning rate alpha,0.6391,1
+__rq1_kb_stanford__:102,21,gradient descent,0.62,2
+__rq1_kb_stanford__:102,21,alpha is small,0.6165,3
+__rq1_kb_stanford__:102,21,too small gradient,0.6104,4
+__rq1_kb_stanford__:102,21,the gradient descent,0.6072,5
+__rq1_kb_stanford__:103,21,trying out gradient,0.6363,1
+__rq1_kb_stanford__:103,21,learning rate for,0.6086,2
+__rq1_kb_stanford__:103,21,the learning rate,0.602,3
+__rq1_kb_stanford__:103,21,learning rate,0.5936,4
+__rq1_kb_stanford__:103,21,learning rate threefold,0.5915,5
+__rq1_kb_stanford__:104,22,about polynomial regression,0.6675,1
+__rq1_kb_stanford__:104,22,about linear regression,0.633,2
+__rq1_kb_stanford__:104,22,applying linear regression,0.6207,3
+__rq1_kb_stanford__:104,22,called polynomial regression,0.6195,4
+__rq1_kb_stanford__:104,22,choosing your features,0.6128,5
+__rq1_kb_stanford__:105,22,fit quadratic model,0.6307,1
+__rq1_kb_stanford__:105,22,your quadratic model,0.6229,2
+__rq1_kb_stanford__:105,22,to fit quadratic,0.6126,3
+__rq1_kb_stanford__:105,22,price is quadratic,0.5896,4
+__rq1_kb_stanford__:105,22,quadratic model like,0.5866,5
+__rq1_kb_stanford__:106,22,feature scaling,0.6531,1
+__rq1_kb_stanford__:106,22,apply feature scaling,0.6134,2
+__rq1_kb_stanford__:106,22,maybe quadratic model,0.6102,3
+__rq1_kb_stanford__:106,22,then feature scaling,0.6047,4
+__rq1_kb_stanford__:106,22,feature scaling becomes,0.6018,5
+__rq1_kb_stanford__:107,22,choosing different features,0.6514,1
+__rq1_kb_stanford__:107,22,about polynomial regression,0.6276,2
+__rq1_kb_stanford__:107,22,different feature choices,0.6226,3
+__rq1_kb_stanford__:107,22,choosing what features,0.6215,4
+__rq1_kb_stanford__:107,22,feature choices,0.612,5
+__rq1_kb_stanford__:108,23,the normal equation,0.627,1
+__rq1_kb_stanford__:108,23,normal equation,0.5966,2
+__rq1_kb_stanford__:108,23,regression,0.5603,3
+__rq1_kb_stanford__:108,23,normal equation would,0.553,4
+__rq1_kb_stanford__:108,23,normal equation which,0.5526,5
+__rq1_kb_stanford__:109,23,the cost function,0.6501,1
+__rq1_kb_stanford__:109,23,theta and cost,0.6362,2
+__rq1_kb_stanford__:109,23,cost function calculus,0.623,3
+__rq1_kb_stanford__:109,23,cost function is,0.6105,4
+__rq1_kb_stanford__:109,23,theta to minimize,0.6105,5
+__rq1_kb_stanford__:110,23,the training example,0.5815,1
+__rq1_kb_stanford__:110,23,take your vector,0.581,2
+__rq1_kb_stanford__:110,23,to construct matrix,0.5808,3
+__rq1_kb_stanford__:110,23,my training data,0.574,4
+__rq1_kb_stanford__:110,23,have training examples,0.5703,5
+__rq1_kb_stanford__:111,23,my design matrix,0.6363,1
+__rq1_kb_stanford__:111,23,the design matrix,0.6211,2
+__rq1_kb_stanford__:111,23,design matrix then,0.6014,3
+__rq1_kb_stanford__:111,23,design matrix,0.5984,4
+__rq1_kb_stanford__:111,23,feature vector like,0.5972,5
+__rq1_kb_stanford__:112,23,computing the inverse,0.6313,1
+__rq1_kb_stanford__:112,23,computes transpose inverse,0.6095,2
+__rq1_kb_stanford__:112,23,compute theta,0.585,3
+__rq1_kb_stanford__:112,23,compute its inverse,0.5798,4
+__rq1_kb_stanford__:112,23,just compute theta,0.5782,5
+__rq1_kb_stanford__:113,23,feature scaling,0.6133,1
+__rq1_kb_stanford__:113,23,features scaling,0.6027,2
+__rq1_kb_stanford__:113,23,using gradient descent,0.5946,3
+__rq1_kb_stanford__:113,23,gradient descent,0.5874,4
+__rq1_kb_stanford__:113,23,do features scaling,0.5858,5
+__rq1_kb_stanford__:114,23,usually use gradient,0.5691,1
+__rq1_kb_stanford__:114,23,advantages of gradient,0.5679,2
+__rq1_kb_stanford__:114,23,gradient descent,0.5595,3
+__rq1_kb_stanford__:114,23,the normal equation,0.5594,4
+__rq1_kb_stanford__:114,23,inverting the matrix,0.5531,5
+__rq1_kb_stanford__:115,23,algorithms so gradient,0.6183,1
+__rq1_kb_stanford__:115,23,inverting thousand by,0.6173,2
+__rq1_kb_stanford__:115,23,ten thousand matrix,0.6016,3
+__rq1_kb_stanford__:115,23,inverting ten thousand,0.6007,4
+__rq1_kb_stanford__:115,23,inverting thousand,0.5927,5
+__rq1_kb_stanford__:116,23,regression the normal,0.6073,1
+__rq1_kb_stanford__:116,23,gradient descent,0.6035,2
+__rq1_kb_stanford__:116,23,than gradient descent,0.5805,3
+__rq1_kb_stanford__:116,23,normal equation method,0.5798,4
+__rq1_kb_stanford__:116,23,the other algorithms,0.5756,5
+__rq1_kb_stanford__:117,24,the matrix transpose,0.6149,1
+__rq1_kb_stanford__:117,24,matrices are invertible,0.6083,2
+__rq1_kb_stanford__:117,24,matrix transpose is,0.6014,3
+__rq1_kb_stanford__:117,24,matrix transpose,0.6012,4
+__rq1_kb_stanford__:117,24,transpose inverse transpose,0.5907,5
+__rq1_kb_stanford__:118,24,matrix transpose,0.585,1
+__rq1_kb_stanford__:118,24,then matrix transpose,0.5584,2
+__rq1_kb_stanford__:118,24,matrix transpose would,0.5541,3
+__rq1_kb_stanford__:118,24,transpose is non,0.5434,4
+__rq1_kb_stanford__:118,24,explaining the algebra,0.5327,5
+__rq1_kb_stanford__:119,24,matrix transpose,0.5962,1
+__rq1_kb_stanford__:119,24,matrix transpose is,0.5902,2
+__rq1_kb_stanford__:119,24,if transpose is,0.5886,3
+__rq1_kb_stanford__:119,24,the matrix transpose,0.5855,4
+__rq1_kb_stanford__:119,24,if transpose,0.5703,5
+__rq1_kb_stanford__:120,24,implementations of linear,0.8578,1
+__rq1_kb_stanford__:120,24,implementations of,0.7755,2
+__rq1_kb_stanford__:120,24,implementations,0.77,3
+__rq1_kb_stanford__:120,24,of linear regression,0.7686,4
+__rq1_kb_stanford__:120,24,linear regression,0.7376,5
+__rq1_kb_stanford__:121,25,my submission password,0.648,1
+__rq1_kb_stanford__:121,25,homework going,0.6348,2
+__rq1_kb_stanford__:121,25,submission password and,0.631,3
+__rq1_kb_stanford__:121,25,this homework going,0.6291,4
+__rq1_kb_stanford__:121,25,submission password,0.6284,5
+__rq1_kb_stanford__:122,25,my submission password,0.6935,1
+__rq1_kb_stanford__:122,25,submission password is,0.6863,2
+__rq1_kb_stanford__:122,25,submission password,0.6797,3
+__rq1_kb_stanford__:122,25,submission password and,0.678,4
+__rq1_kb_stanford__:122,25,submission password in,0.677,5
+__rq1_kb_stanford__:123,26,programing language octave,0.6639,1
+__rq1_kb_stanford__:123,26,algorithms in octave,0.6302,2
+__rq1_kb_stanford__:123,26,prototyping language,0.6277,3
+__rq1_kb_stanford__:123,26,learning using,0.6253,4
+__rq1_kb_stanford__:123,26,to teach machine,0.6204,5
+__rq1_kb_stanford__:124,26,octave syntax,0.6288,1
+__rq1_kb_stanford__:124,26,code in octave,0.6246,2
+__rq1_kb_stanford__:124,26,octave syntax and,0.6126,3
+__rq1_kb_stanford__:124,26,the octave syntax,0.6085,4
+__rq1_kb_stanford__:124,26,do in octave,0.6077,5
+__rq1_kb_stanford__:125,26,my octave prompt,0.591,1
+__rq1_kb_stanford__:125,26,or display variable,0.5901,2
+__rq1_kb_stanford__:125,26,octave prompt to,0.5842,3
+__rq1_kb_stanford__:125,26,default octave prompt,0.5805,4
+__rq1_kb_stanford__:125,26,octave prompt it,0.5792,5
+__rq1_kb_stanford__:126,26,display strings,0.5961,1
+__rq1_kb_stanford__:126,26,displays the string,0.5914,2
+__rq1_kb_stanford__:126,26,prints out,0.5911,3
+__rq1_kb_stanford__:126,26,display strings so,0.5885,4
+__rq1_kb_stanford__:126,26,printing small number,0.5865,5
+__rq1_kb_stanford__:127,26,to generate matrices,0.6412,1
+__rq1_kb_stanford__:127,26,generates matrix one,0.6267,2
+__rq1_kb_stanford__:127,26,this generates matrix,0.6203,3
+__rq1_kb_stanford__:127,26,generates matrix,0.6189,4
+__rq1_kb_stanford__:127,26,vector or row,0.6115,5
+__rq1_kb_stanford__:128,26,my random variable,0.5854,1
+__rq1_kb_stanford__:128,26,this gaussian random,0.5849,2
+__rq1_kb_stanford__:128,26,normal random variable,0.5765,3
+__rq1_kb_stanford__:128,26,gaussian random variable,0.5643,4
+__rq1_kb_stanford__:128,26,gaussian random,0.5609,5
+__rq1_kb_stanford__:129,26,identity matrix,0.5953,1
+__rq1_kb_stanford__:129,26,identity matrix i3,0.5939,2
+__rq1_kb_stanford__:129,26,the help command,0.5865,3
+__rq1_kb_stanford__:129,26,the identity matrix,0.5863,4
+__rq1_kb_stanford__:129,26,operations in octave,0.5738,5
+__rq1_kb_stanford__:130,27,data in octave,0.6393,1
+__rq1_kb_stanford__:130,27,move data around,0.6358,2
+__rq1_kb_stanford__:130,27,you move data,0.6262,3
+__rq1_kb_stanford__:130,27,to move data,0.6194,4
+__rq1_kb_stanford__:130,27,data around in,0.5905,5
+__rq1_kb_stanford__:131,27,data into octave,0.6141,1
+__rq1_kb_stanford__:131,27,load data and,0.5991,2
+__rq1_kb_stanford__:131,27,my desktop and,0.5919,3
+__rq1_kb_stanford__:131,27,on my desktop,0.5894,4
+__rq1_kb_stanford__:131,27,in my desktop,0.5875,5
+__rq1_kb_stanford__:132,27,the who variable,0.6285,1
+__rq1_kb_stanford__:132,27,the features variable,0.6012,2
+__rq1_kb_stanford__:132,27,variables that octave,0.5987,3
+__rq1_kb_stanford__:132,27,lists my variables,0.5855,4
+__rq1_kb_stanford__:132,27,my variables,0.5792,5
+__rq1_kb_stanford__:133,27,to save hello,0.6539,1
+__rq1_kb_stanford__:133,27,save hello mat,0.6431,2
+__rq1_kb_stanford__:133,27,save the variable,0.6282,3
+__rq1_kb_stanford__:133,27,save the data,0.6277,4
+__rq1_kb_stanford__:133,27,type save hello,0.6271,5
+__rq1_kb_stanford__:134,27,second column so,0.6377,1
+__rq1_kb_stanford__:134,27,the second column,0.6232,2
+__rq1_kb_stanford__:134,27,my second column,0.6136,3
+__rq1_kb_stanford__:134,27,second column,0.6115,4
+__rq1_kb_stanford__:134,27,second column of,0.6102,5
+__rq1_kb_stanford__:135,27,that column vector,0.634,1
+__rq1_kb_stanford__:135,27,column vector 10,0.6298,2
+__rq1_kb_stanford__:135,27,this column vector,0.6291,3
+__rq1_kb_stanford__:135,27,another column vector,0.6224,4
+__rq1_kb_stanford__:135,27,column vector,0.622,5
+__rq1_kb_stanford__:136,27,to construct matrices,0.6247,1
+__rq1_kb_stanford__:136,27,put together matrices,0.6228,2
+__rq1_kb_stanford__:136,27,the semicolon thing,0.6139,3
+__rq1_kb_stanford__:136,27,take matrices and,0.6129,4
+__rq1_kb_stanford__:136,27,puts the matrices,0.6129,5
+__rq1_kb_stanford__:137,27,commands into octave,0.6813,1
+__rq1_kb_stanford__:137,27,moving data around,0.6054,2
+__rq1_kb_stanford__:137,27,commands into,0.6051,3
+__rq1_kb_stanford__:137,27,learning algorithms yourself,0.604,4
+__rq1_kb_stanford__:137,27,to implement learning,0.5953,5
+__rq1_kb_stanford__:138,28,data in octave,0.6711,1
+__rq1_kb_stanford__:138,28,data into matrices,0.6627,2
+__rq1_kb_stanford__:138,28,operations on data,0.6593,3
+__rq1_kb_stanford__:138,28,computational operations on,0.6502,4
+__rq1_kb_stanford__:138,28,do computational operations,0.6456,5
+__rq1_kb_stanford__:139,28,element wise inverse,0.6256,1
+__rq1_kb_stanford__:139,28,element wise logarithm,0.622,2
+__rq1_kb_stanford__:139,28,one element wise,0.6173,3
+__rq1_kb_stanford__:139,28,element wise operation,0.6122,4
+__rq1_kb_stanford__:139,28,an element wise,0.5958,5
+__rq1_kb_stanford__:140,28,my matrix some,0.603,1
+__rq1_kb_stanford__:140,28,my matrix,0.5823,2
+__rq1_kb_stanford__:140,28,back my matrix,0.581,3
+__rq1_kb_stanford__:140,28,my matrix and,0.5796,4
+__rq1_kb_stanford__:140,28,matrix some more,0.5712,5
+__rq1_kb_stanford__:141,28,this magic function,0.6026,1
+__rq1_kb_stanford__:141,28,magic function,0.5871,2
+__rq1_kb_stanford__:141,28,the find function,0.5843,3
+__rq1_kb_stanford__:141,28,thematical property,0.5834,4
+__rq1_kb_stanford__:141,28,thematical property that,0.5729,5
+__rq1_kb_stanford__:142,28,column is max,0.6099,1
+__rq1_kb_stanford__:142,28,per row maximum,0.59,2
+__rq1_kb_stanford__:142,28,column wise maximum,0.5893,3
+__rq1_kb_stanford__:142,28,maximum element in,0.5874,4
+__rq1_kb_stanford__:142,28,max element of,0.5872,5
+__rq1_kb_stanford__:143,28,matrix flipup,0.6337,1
+__rq1_kb_stanford__:143,28,this matrix flipup,0.6253,2
+__rq1_kb_stanford__:143,28,matrix flipup eye,0.6233,3
+__rq1_kb_stanford__:143,28,to invert matrix,0.5986,4
+__rq1_kb_stanford__:143,28,sum the diagonal,0.5917,5
+__rq1_kb_stanford__:144,28,data and matrices,0.6287,1
+__rq1_kb_stanford__:144,28,learning algorithms are,0.6131,2
+__rq1_kb_stanford__:144,28,learning algorithms,0.6126,3
+__rq1_kb_stanford__:144,28,learning algorithm,0.6117,4
+__rq1_kb_stanford__:144,28,different computational operations,0.6105,5
+__rq1_kb_stanford__:145,29,plotting the learning,0.6895,1
+__rq1_kb_stanford__:145,29,plotting the data,0.6808,2
+__rq1_kb_stanford__:145,29,data plotting,0.67,3
+__rq1_kb_stanford__:145,29,how plotting,0.6613,4
+__rq1_kb_stanford__:145,29,data plotting the,0.6561,5
+__rq1_kb_stanford__:146,29,can save figures,0.61,1
+__rq1_kb_stanford__:146,29,function hold on,0.607,2
+__rq1_kb_stanford__:146,29,save figures in,0.5896,3
+__rq1_kb_stanford__:146,29,my desktop octave,0.5859,4
+__rq1_kb_stanford__:146,29,save figures,0.5834,5
+__rq1_kb_stanford__:147,29,want second figure,0.6137,1
+__rq1_kb_stanford__:147,29,figure thus plotting,0.6097,2
+__rq1_kb_stanford__:147,29,figure plots,0.6073,3
+__rq1_kb_stanford__:147,29,figure plots y1,0.606,4
+__rq1_kb_stanford__:147,29,you type figure,0.5976,5
+__rq1_kb_stanford__:148,29,five matrix five,0.6027,1
+__rq1_kb_stanford__:148,29,my color bar,0.5966,2
+__rq1_kb_stanford__:148,29,color bar then,0.5941,3
+__rq1_kb_stanford__:148,29,by five matrix,0.5919,4
+__rq1_kb_stanford__:148,29,visualize the matrix,0.5847,5
+__rq1_kb_stanford__:149,29,chaining of commands,0.6275,1
+__rq1_kb_stanford__:149,29,commands or comma,0.6256,2
+__rq1_kb_stanford__:149,29,call comma chaining,0.6137,3
+__rq1_kb_stanford__:149,29,comma chaining,0.6069,4
+__rq1_kb_stanford__:149,29,multiple commands like,0.6054,5
+__rq1_kb_stanford__:150,30,write for loop,0.6691,1
+__rq1_kb_stanford__:150,30,while loop,0.6427,2
+__rq1_kb_stanford__:150,30,how while loop,0.6397,3
+__rq1_kb_stanford__:150,30,use for loop,0.6347,4
+__rq1_kb_stanford__:150,30,for loop for,0.6336,5
+__rq1_kb_stanford__:151,30,use break statement,0.6618,1
+__rq1_kb_stanford__:151,30,if equals break,0.6289,2
+__rq1_kb_stanford__:151,30,to use break,0.6176,3
+__rq1_kb_stanford__:151,30,an if statement,0.6166,4
+__rq1_kb_stanford__:151,30,while loop,0.6119,5
+__rq1_kb_stanford__:152,30,function in octave,0.6239,1
+__rq1_kb_stanford__:152,30,functions in octave,0.6185,2
+__rq1_kb_stanford__:152,30,your functions,0.5883,3
+__rq1_kb_stanford__:152,30,editing your functions,0.5851,4
+__rq1_kb_stanford__:152,30,the function squarethisnumber,0.5847,5
+__rq1_kb_stanford__:153,30,function called square,0.6386,1
+__rq1_kb_stanford__:153,30,octave says square,0.6102,2
+__rq1_kb_stanford__:153,30,this function square,0.6062,3
+__rq1_kb_stanford__:153,30,function square,0.6017,4
+__rq1_kb_stanford__:153,30,octave search path,0.5929,5
+__rq1_kb_stanford__:154,30,an octave function,0.6394,1
+__rq1_kb_stanford__:154,30,function and octave,0.6268,2
+__rq1_kb_stanford__:154,30,octave function,0.6167,3
+__rq1_kb_stanford__:154,30,data into octave,0.6104,4
+__rq1_kb_stanford__:154,30,returns multiple values,0.601,5
+__rq1_kb_stanford__:155,30,function and octave,0.625,1
+__rq1_kb_stanford__:155,30,correct cost function,0.6245,2
+__rq1_kb_stanford__:155,30,the cost function,0.6232,3
+__rq1_kb_stanford__:155,30,computing the cost,0.612,4
+__rq1_kb_stanford__:155,30,cost function theta,0.6047,5
+__rq1_kb_stanford__:156,30,about vectorization,0.6753,1
+__rq1_kb_stanford__:156,30,octave tutorial video,0.6636,2
+__rq1_kb_stanford__:156,30,you about vectorization,0.6587,3
+__rq1_kb_stanford__:156,30,octave tutorial,0.6586,4
+__rq1_kb_stanford__:156,30,final octave tutorial,0.6513,5
+__rq1_kb_stanford__:157,31,vectorization,0.6673,1
+__rq1_kb_stanford__:157,31,vectorization implementations you,0.6572,2
+__rq1_kb_stanford__:157,31,vectorization implementations,0.6523,3
+__rq1_kb_stanford__:157,31,of vectorization,0.6467,4
+__rq1_kb_stanford__:157,31,idea of vectorization,0.6333,5
+__rq1_kb_stanford__:158,31,an unvectorized implementation,0.6641,1
+__rq1_kb_stanford__:158,31,unvectorized implementation,0.661,2
+__rq1_kb_stanford__:158,31,unvectorized implementation in,0.655,3
+__rq1_kb_stanford__:158,31,the vectorized implementation,0.6483,4
+__rq1_kb_stanford__:158,31,unvectorized implementation for,0.6415,5
+__rq1_kb_stanford__:159,31,the vectorized implementation,0.6466,1
+__rq1_kb_stanford__:159,31,vectorized implementation,0.6412,2
+__rq1_kb_stanford__:159,31,vectorizing,0.6392,3
+__rq1_kb_stanford__:159,31,vectorization,0.6368,4
+__rq1_kb_stanford__:159,31,an unvectorized implementation,0.6346,5
+__rq1_kb_stanford__:160,31,delta is vector,0.6829,1
+__rq1_kb_stanford__:160,31,the vector delta,0.6795,2
+__rq1_kb_stanford__:160,31,vector delta,0.6722,3
+__rq1_kb_stanford__:160,31,this vector delta,0.6703,4
+__rq1_kb_stanford__:160,31,vector delta is,0.6661,5
+__rq1_kb_stanford__:161,31,about how delta,0.6119,1
+__rq1_kb_stanford__:161,31,delta is this,0.6055,2
+__rq1_kb_stanford__:161,31,delta is,0.6046,3
+__rq1_kb_stanford__:161,31,how delta really,0.5895,4
+__rq1_kb_stanford__:161,31,how delta,0.5892,5
+__rq1_kb_stanford__:162,31,vector delta,0.6249,1
+__rq1_kb_stanford__:162,31,this vector delta,0.6208,2
+__rq1_kb_stanford__:162,31,delta correspond,0.5911,3
+__rq1_kb_stanford__:162,31,implementing linear regression,0.5792,4
+__rq1_kb_stanford__:162,31,of delta correspond,0.575,5
+__rq1_kb_stanford__:163,31,using vectorized implementation,0.6458,1
+__rq1_kb_stanford__:163,31,use linear regression,0.6417,2
+__rq1_kb_stanford__:163,31,vectorized implementation,0.6268,3
+__rq1_kb_stanford__:163,31,the vectorized implementation,0.6262,4
+__rq1_kb_stanford__:163,31,so using vectorized,0.6171,5
+__rq1_kb_stanford__:164,32,about classification problems,0.6563,1
+__rq1_kb_stanford__:164,32,classification problems,0.6335,2
+__rq1_kb_stanford__:164,32,classification problem,0.6229,3
+__rq1_kb_stanford__:164,32,talk about classification,0.6128,4
+__rq1_kb_stanford__:164,32,binary classification problem,0.6049,5
+__rq1_kb_stanford__:165,32,develop classification algorithm,0.641,1
+__rq1_kb_stanford__:165,32,binary classification problem,0.6409,2
+__rq1_kb_stanford__:165,32,classification algorithm,0.6357,3
+__rq1_kb_stanford__:165,32,the binary classification,0.6327,4
+__rq1_kb_stanford__:165,32,we develop classification,0.6315,5
+__rq1_kb_stanford__:166,32,applying linear regression,0.659,1
+__rq1_kb_stanford__:166,32,using linear regression,0.6319,2
+__rq1_kb_stanford__:166,32,use linear regression,0.6271,3
+__rq1_kb_stanford__:166,32,regression for classification,0.6235,4
+__rq1_kb_stanford__:166,32,linear regression,0.6149,5
+__rq1_kb_stanford__:167,32,logistic regression are,0.659,1
+__rq1_kb_stanford__:167,32,logistic regression is,0.6545,2
+__rq1_kb_stanford__:167,32,logistic regression algorithm,0.6431,3
+__rq1_kb_stanford__:167,32,logistic regression,0.6372,4
+__rq1_kb_stanford__:167,32,called logistic regression,0.6295,5
+__rq1_kb_stanford__:168,33,the logistic function,0.6712,1
+__rq1_kb_stanford__:168,33,about logistic regression,0.6494,2
+__rq1_kb_stanford__:168,33,logistic function are,0.6279,3
+__rq1_kb_stanford__:168,33,logistic regression,0.6247,4
+__rq1_kb_stanford__:168,33,logistic regression in,0.6153,5
+__rq1_kb_stanford__:169,33,hypothesis is,0.5812,1
+__rq1_kb_stanford__:169,33,hypothesis is telling,0.581,2
+__rq1_kb_stanford__:169,33,the parameters theta,0.5797,3
+__rq1_kb_stanford__:169,33,hypothesis outputs the,0.579,4
+__rq1_kb_stanford__:169,33,hypothesis representation,0.5764,5
+__rq1_kb_stanford__:170,33,probability is,0.6256,1
+__rq1_kb_stanford__:170,33,probability is parameterized,0.6002,2
+__rq1_kb_stanford__:170,33,saying that probability,0.5957,3
+__rq1_kb_stanford__:170,33,probability,0.5928,4
+__rq1_kb_stanford__:170,33,that says probability,0.5902,5
+__rq1_kb_stanford__:171,33,hypothesis for logistic,0.6225,1
+__rq1_kb_stanford__:171,33,logistic regression,0.6013,2
+__rq1_kb_stanford__:171,33,logistic regression in,0.5922,3
+__rq1_kb_stanford__:171,33,hypothesis representation is,0.5889,4
+__rq1_kb_stanford__:171,33,of logistic regression,0.5839,5
+__rq1_kb_stanford__:172,34,the hypothesis representation,0.64,1
+__rq1_kb_stanford__:172,34,hypothesis representation,0.6281,2
+__rq1_kb_stanford__:172,34,hypothesis function is,0.6219,3
+__rq1_kb_stanford__:172,34,hypothesis function looks,0.6157,4
+__rq1_kb_stanford__:172,34,regressions hypothesis function,0.6099,5
+__rq1_kb_stanford__:173,34,hypothesis for logistic,0.6185,1
+__rq1_kb_stanford__:173,34,logistic regression is,0.612,2
+__rq1_kb_stanford__:173,34,hypothesis of logistic,0.6043,3
+__rq1_kb_stanford__:173,34,logistic regression,0.5995,4
+__rq1_kb_stanford__:173,34,hypothesis will predict,0.5937,5
+__rq1_kb_stanford__:174,34,hypothesis parameters,0.6493,1
+__rq1_kb_stanford__:174,34,my hypothesis parameters,0.6337,2
+__rq1_kb_stanford__:174,34,hypothesis would predict,0.6173,3
+__rq1_kb_stanford__:174,34,hypothesis parameters let,0.6145,4
+__rq1_kb_stanford__:174,34,predicting equals one,0.585,5
+__rq1_kb_stanford__:175,34,the decision boundary,0.6301,1
+__rq1_kb_stanford__:175,34,decision boundary,0.6131,2
+__rq1_kb_stanford__:175,34,region where x1,0.5985,3
+__rq1_kb_stanford__:175,34,decision boundary and,0.5949,4
+__rq1_kb_stanford__:175,34,decision boundary is,0.5925,5
+__rq1_kb_stanford__:176,34,logistic regression,0.6203,1
+__rq1_kb_stanford__:176,34,get logistic regression,0.5952,2
+__rq1_kb_stanford__:176,34,hypothesis will predict,0.588,3
+__rq1_kb_stanford__:176,34,the parameters theta,0.5872,4
+__rq1_kb_stanford__:176,34,parameters theta0 theta1,0.5857,5
+__rq1_kb_stanford__:177,34,the decision boundary,0.6502,1
+__rq1_kb_stanford__:177,34,example decision boundary,0.649,2
+__rq1_kb_stanford__:177,34,decision boundary,0.6459,3
+__rq1_kb_stanford__:177,34,the decisions boundary,0.6409,4
+__rq1_kb_stanford__:177,34,decisions boundary,0.6325,5
+__rq1_kb_stanford__:178,34,higher autopolynomial features,0.6324,1
+__rq1_kb_stanford__:178,34,higher autopolynomial,0.6044,2
+__rq1_kb_stanford__:178,34,higher polynomials then,0.6031,3
+__rq1_kb_stanford__:178,34,higher polynomials,0.5995,4
+__rq1_kb_stanford__:178,34,this higher autopolynomial,0.5944,5
+__rq1_kb_stanford__:179,35,the cost function,0.6148,1
+__rq1_kb_stanford__:179,35,regression the cost,0.6118,2
+__rq1_kb_stanford__:179,35,fitting logistic regression,0.6088,3
+__rq1_kb_stanford__:179,35,fit the parameter,0.5869,4
+__rq1_kb_stanford__:179,35,fit the parameters,0.5765,5
+__rq1_kb_stanford__:180,35,regression the cost,0.6424,1
+__rq1_kb_stanford__:180,35,the cost function,0.6392,2
+__rq1_kb_stanford__:180,35,have cost function,0.6042,3
+__rq1_kb_stanford__:180,35,cost function is,0.6028,4
+__rq1_kb_stanford__:180,35,non convex function,0.5976,5
+__rq1_kb_stanford__:181,35,the cost function,0.6416,1
+__rq1_kb_stanford__:181,35,cost function looks,0.6218,2
+__rq1_kb_stanford__:181,35,cost function is,0.6095,3
+__rq1_kb_stanford__:181,35,cost function has,0.604,4
+__rq1_kb_stanford__:181,35,the log function,0.6033,5
+__rq1_kb_stanford__:182,35,hypothesis predicts,0.5725,1
+__rq1_kb_stanford__:182,35,hypothesis exactly predicts,0.5572,2
+__rq1_kb_stanford__:182,35,the cost function,0.5568,3
+__rq1_kb_stanford__:182,35,that hypothesis predicts,0.5488,4
+__rq1_kb_stanford__:182,35,cost function looks,0.5448,5
+__rq1_kb_stanford__:183,35,cost function looks,0.6549,1
+__rq1_kb_stanford__:183,35,the cost function,0.644,2
+__rq1_kb_stanford__:183,35,cost function is,0.6241,3
+__rq1_kb_stanford__:183,35,of cost function,0.6172,4
+__rq1_kb_stanford__:183,35,cost function actually,0.6139,5
+__rq1_kb_stanford__:184,35,convex optimization,0.6209,1
+__rq1_kb_stanford__:184,35,the cost function,0.6103,2
+__rq1_kb_stanford__:184,35,give convex optimization,0.5936,3
+__rq1_kb_stanford__:184,35,convex optimization problem,0.5894,4
+__rq1_kb_stanford__:184,35,of cost function,0.5794,5
+__rq1_kb_stanford__:185,36,the cost function,0.6174,1
+__rq1_kb_stanford__:185,36,logistic regression here,0.6069,2
+__rq1_kb_stanford__:185,36,cost function is,0.6024,3
+__rq1_kb_stanford__:185,36,cost function as,0.5944,4
+__rq1_kb_stanford__:185,36,our cost function,0.5942,5
+__rq1_kb_stanford__:186,36,the cost function,0.6228,1
+__rq1_kb_stanford__:186,36,this cost function,0.6001,2
+__rq1_kb_stanford__:186,36,cost function simplifies,0.594,3
+__rq1_kb_stanford__:186,36,cost functions,0.5898,4
+__rq1_kb_stanford__:186,36,cost functions and,0.5858,5
+__rq1_kb_stanford__:187,36,the cost function,0.6101,1
+__rq1_kb_stanford__:187,36,maximum likelihood estimation,0.6085,2
+__rq1_kb_stanford__:187,36,estimating the probability,0.6009,3
+__rq1_kb_stanford__:187,36,likelihood estimation,0.587,4
+__rq1_kb_stanford__:187,36,fitting logistic regression,0.5735,5
+__rq1_kb_stanford__:188,36,gradient descent algorithm,0.671,1
+__rq1_kb_stanford__:188,36,about gradient descent,0.6454,2
+__rq1_kb_stanford__:188,36,gradient descent,0.6405,3
+__rq1_kb_stanford__:188,36,logistic regression different,0.6309,4
+__rq1_kb_stanford__:188,36,gradient descent rule,0.6257,5
+__rq1_kb_stanford__:189,36,implementing logistic regression,0.6819,1
+__rq1_kb_stanford__:189,36,implement logistic regression,0.6592,2
+__rq1_kb_stanford__:189,36,descent for logistic,0.6289,3
+__rq1_kb_stanford__:189,36,logistic regression there,0.6287,4
+__rq1_kb_stanford__:189,36,logistic regression,0.6232,5
+__rq1_kb_stanford__:190,37,about gradient descent,0.6636,1
+__rq1_kb_stanford__:190,37,gradient descent,0.6585,2
+__rq1_kb_stanford__:190,37,gradient descents,0.6396,3
+__rq1_kb_stanford__:190,37,for gradient descent,0.6331,4
+__rq1_kb_stanford__:190,37,gradient descent and,0.6326,5
+__rq1_kb_stanford__:191,37,sophisticated optimization algorithms,0.6316,1
+__rq1_kb_stanford__:191,37,optimization algorithms,0.6309,2
+__rq1_kb_stanford__:191,37,more sophisticated optimization,0.6276,3
+__rq1_kb_stanford__:191,37,conjugate gradient bfgs,0.6258,4
+__rq1_kb_stanford__:191,37,sophisticated optimization,0.6203,5
+__rq1_kb_stanford__:192,37,algorithms conjugate gradient,0.6743,1
+__rq1_kb_stanford__:192,37,algorithms conjugate,0.6294,2
+__rq1_kb_stanford__:192,37,conjugate gradient bfgs,0.6278,3
+__rq1_kb_stanford__:192,37,these algorithms conjugate,0.6088,4
+__rq1_kb_stanford__:192,37,implementing these algorithms,0.6064,5
+__rq1_kb_stanford__:193,37,minimize cost function,0.6354,1
+__rq1_kb_stanford__:193,37,optimization function,0.6297,2
+__rq1_kb_stanford__:193,37,cost function theta,0.6161,3
+__rq1_kb_stanford__:193,37,optimization function called,0.6127,4
+__rq1_kb_stanford__:193,37,algorithms to minimize,0.6097,5
+__rq1_kb_stanford__:194,37,algorithm grant option,0.6686,1
+__rq1_kb_stanford__:194,37,optimization algorithm grant,0.6686,2
+__rq1_kb_stanford__:194,37,algorithms like gradient,0.6574,3
+__rq1_kb_stanford__:194,37,the gradient objective,0.6332,4
+__rq1_kb_stanford__:194,37,my optimization algorithm,0.6314,5
+__rq1_kb_stanford__:195,37,the optimization algorithm,0.6369,1
+__rq1_kb_stanford__:195,37,optimization algorithm,0.6211,2
+__rq1_kb_stanford__:195,37,algorithms in octave,0.6096,3
+__rq1_kb_stanford__:195,37,optimization,0.5952,4
+__rq1_kb_stanford__:195,37,how we optimize,0.5949,5
+__rq1_kb_stanford__:196,37,logistic regression algorithm,0.6533,1
+__rq1_kb_stanford__:196,37,on logistic regression,0.6382,2
+__rq1_kb_stanford__:196,37,logistic regression,0.633,3
+__rq1_kb_stanford__:196,37,the logistic regression,0.6315,4
+__rq1_kb_stanford__:196,37,regression algorithm,0.6052,5
+__rq1_kb_stanford__:197,37,on logistic regression,0.6619,1
+__rq1_kb_stanford__:197,37,video on logistic,0.6517,2
+__rq1_kb_stanford__:197,37,advanced optimization concepts,0.6392,3
+__rq1_kb_stanford__:197,37,advanced optimization,0.6372,4
+__rq1_kb_stanford__:197,37,for advanced optimization,0.6344,5
+__rq1_kb_stanford__:198,38,learning to classify,0.654,1
+__rq1_kb_stanford__:198,38,multiclass classification problems,0.6455,2
+__rq1_kb_stanford__:198,38,multiclass classification problem,0.641,3
+__rq1_kb_stanford__:198,38,learning algorithm,0.6388,4
+__rq1_kb_stanford__:198,38,classification using regression,0.632,5
+__rq1_kb_stanford__:199,38,classification using regression,0.6328,1
+__rq1_kb_stanford__:199,38,learning algorithm,0.6109,2
+__rq1_kb_stanford__:199,38,binary classification using,0.6008,3
+__rq1_kb_stanford__:199,38,binary classification,0.6006,4
+__rq1_kb_stanford__:199,38,do binary classification,0.5985,5
+__rq1_kb_stanford__:200,38,have three classifiers,0.6275,1
+__rq1_kb_stanford__:200,38,three classifiers,0.6252,2
+__rq1_kb_stanford__:200,38,regression classifier superscript,0.625,3
+__rq1_kb_stanford__:200,38,the classifier think,0.6233,4
+__rq1_kb_stanford__:200,38,regression classifier,0.6229,5
+__rq1_kb_stanford__:201,38,multi class classification,0.6109,1
+__rq1_kb_stanford__:201,38,on multi class,0.6014,2
+__rq1_kb_stanford__:201,38,for multi class,0.5843,3
+__rq1_kb_stanford__:201,38,class classification,0.5712,4
+__rq1_kb_stanford__:201,38,confident and so,0.5618,5
+__rq1_kb_stanford__:202,39,problem called overfitting,0.71,1
+__rq1_kb_stanford__:202,39,overfitting problem and,0.6655,2
+__rq1_kb_stanford__:202,39,overfitting problem,0.6632,3
+__rq1_kb_stanford__:202,39,called overfitting,0.6631,4
+__rq1_kb_stanford__:202,39,this overfitting problem,0.6559,5
+__rq1_kb_stanford__:203,39,over fitting comes,0.6305,1
+__rq1_kb_stanford__:203,39,called overfitting,0.6276,2
+__rq1_kb_stanford__:203,39,we call overfitting,0.6253,3
+__rq1_kb_stanford__:203,39,overfitting,0.6156,4
+__rq1_kb_stanford__:203,39,over fitting,0.6127,5
+__rq1_kb_stanford__:204,39,when overfitting,0.6289,1
+__rq1_kb_stanford__:204,39,recognize when overfitting,0.6208,2
+__rq1_kb_stanford__:204,39,overfitting,0.6181,3
+__rq1_kb_stanford__:204,39,fit logistic regression,0.6179,4
+__rq1_kb_stanford__:204,39,when overfitting and,0.614,5
+__rq1_kb_stanford__:205,39,when overfitting,0.6558,1
+__rq1_kb_stanford__:205,39,recognize when overfitting,0.6543,2
+__rq1_kb_stanford__:205,39,when overfitting and,0.6375,3
+__rq1_kb_stanford__:205,39,overfitting,0.6306,4
+__rq1_kb_stanford__:205,39,think overfitting is,0.6299,5
+__rq1_kb_stanford__:206,39,deciding which features,0.6121,1
+__rq1_kb_stanford__:206,39,how learning algorithms,0.5873,2
+__rq1_kb_stanford__:206,39,learning algorithms,0.5748,3
+__rq1_kb_stanford__:206,39,about model selection,0.5728,4
+__rq1_kb_stanford__:206,39,model selection algorithms,0.5662,5
+__rq1_kb_stanford__:207,40,how regularization works,0.6702,1
+__rq1_kb_stanford__:207,40,using regularization,0.6546,2
+__rq1_kb_stanford__:207,40,yourself how regularization,0.6529,3
+__rq1_kb_stanford__:207,40,regularization works and,0.6422,4
+__rq1_kb_stanford__:207,40,behind how regularization,0.6409,5
+__rq1_kb_stanford__:208,40,parameters be small,0.6183,1
+__rq1_kb_stanford__:208,40,having simpler hypothesis,0.5876,2
+__rq1_kb_stanford__:208,40,having smaller values,0.5769,3
+__rq1_kb_stanford__:208,40,parameters usually that,0.5744,4
+__rq1_kb_stanford__:208,40,the parameters usually,0.5738,5
+__rq1_kb_stanford__:209,40,the regularization parameter,0.6718,1
+__rq1_kb_stanford__:209,40,our regularized optimization,0.648,2
+__rq1_kb_stanford__:209,40,regularization parameter,0.634,3
+__rq1_kb_stanford__:209,40,regularized optimization,0.6266,4
+__rq1_kb_stanford__:209,40,usually we regularize,0.6188,5
+__rq1_kb_stanford__:210,40,the regularization parameter,0.6703,1
+__rq1_kb_stanford__:210,40,regularization parameter does,0.6588,2
+__rq1_kb_stanford__:210,40,lambda the regularization,0.6568,3
+__rq1_kb_stanford__:210,40,the regularization objective,0.6277,4
+__rq1_kb_stanford__:210,40,regularization parameter,0.6243,5
+__rq1_kb_stanford__:211,40,the regularization parameter,0.6037,1
+__rq1_kb_stanford__:211,40,regularization parameter lambda,0.5879,2
+__rq1_kb_stanford__:211,40,choosing the regularization,0.5835,3
+__rq1_kb_stanford__:211,40,the high regularization,0.5754,4
+__rq1_kb_stanford__:211,40,regularization and the,0.5722,5
+__rq1_kb_stanford__:212,41,regularized linear regression,0.6522,1
+__rq1_kb_stanford__:212,41,regular linear regression,0.6466,2
+__rq1_kb_stanford__:212,41,regression without regularization,0.6309,3
+__rq1_kb_stanford__:212,41,algorithm for regularized,0.6214,4
+__rq1_kb_stanford__:212,41,linear regression,0.6178,5
+__rq1_kb_stanford__:213,41,theta minus alpha,0.5954,1
+__rq1_kb_stanford__:213,41,theta little bit,0.5927,2
+__rq1_kb_stanford__:213,41,makes theta bit,0.5836,3
+__rq1_kb_stanford__:213,41,theta minus,0.5821,4
+__rq1_kb_stanford__:213,41,theta bit smaller,0.5813,5
+__rq1_kb_stanford__:214,41,gradient descent update,0.6121,1
+__rq1_kb_stanford__:214,41,regularization term gradient,0.612,2
+__rq1_kb_stanford__:214,41,gradient descent,0.6099,3
+__rq1_kb_stanford__:214,41,term gradient descent,0.6081,4
+__rq1_kb_stanford__:214,41,regression,0.5904,5
+__rq1_kb_stanford__:215,41,derive the minimum,0.6205,1
+__rq1_kb_stanford__:215,41,using regularization then,0.6111,2
+__rq1_kb_stanford__:215,41,using regularization,0.6088,3
+__rq1_kb_stanford__:215,41,using regularization now,0.5869,4
+__rq1_kb_stanford__:215,41,regularization then,0.5859,5
+__rq1_kb_stanford__:216,41,so using regularization,0.6055,1
+__rq1_kb_stanford__:216,41,matrix transpose,0.6001,2
+__rq1_kb_stanford__:216,41,using regularization,0.5999,3
+__rq1_kb_stanford__:216,41,the regular inverse,0.5799,4
+__rq1_kb_stanford__:216,41,the transpose matrix,0.5777,5
+__rq1_kb_stanford__:217,41,logistic regression,0.6294,1
+__rq1_kb_stanford__:217,41,get logistic regression,0.6235,2
+__rq1_kb_stanford__:217,41,regression to work,0.6204,3
+__rq1_kb_stanford__:217,41,this regularization idea,0.6172,4
+__rq1_kb_stanford__:217,41,logistic regression so,0.6133,5
+__rq1_kb_stanford__:218,42,regularized logistic regression,0.6439,1
+__rq1_kb_stanford__:218,42,logistic regression,0.6279,2
+__rq1_kb_stanford__:218,42,have logistic regression,0.6169,3
+__rq1_kb_stanford__:218,42,using regularization,0.6106,4
+__rq1_kb_stanford__:218,42,to use regularization,0.6074,5
+__rq1_kb_stanford__:219,42,using regularization,0.6083,1
+__rq1_kb_stanford__:219,42,gradient descent algorithm,0.6069,2
+__rq1_kb_stanford__:219,42,algorithm as regularized,0.5987,3
+__rq1_kb_stanford__:219,42,use regularized cos,0.5981,4
+__rq1_kb_stanford__:219,42,regularization can help,0.5931,5
+__rq1_kb_stanford__:220,42,the cost function,0.6195,1
+__rq1_kb_stanford__:220,42,cost function needed,0.6038,2
+__rq1_kb_stanford__:220,42,function called cost,0.6021,3
+__rq1_kb_stanford__:220,42,cost function,0.5721,4
+__rq1_kb_stanford__:220,42,called cost function,0.5721,5
+__rq1_kb_stanford__:221,42,regression with regularization,0.6318,1
+__rq1_kb_stanford__:221,42,regularized logistic regression,0.6312,2
+__rq1_kb_stanford__:221,42,understand linear regression,0.6288,3
+__rq1_kb_stanford__:221,42,logistic regression,0.6196,4
+__rq1_kb_stanford__:221,42,algorithms and regularization,0.6027,5
+__rq1_kb_stanford__:222,42,learning algorithms,0.6548,1
+__rq1_kb_stanford__:222,42,powerful learning algorithms,0.6526,2
+__rq1_kb_stanford__:222,42,polynomial regression,0.6273,3
+__rq1_kb_stanford__:222,42,learning algorithms than,0.6263,4
+__rq1_kb_stanford__:222,42,of polynomial regression,0.6245,5
+__rq1_kb_stanford__:223,43,about learning algorithms,0.6894,1
+__rq1_kb_stanford__:223,43,about learning algorithm,0.6847,2
+__rq1_kb_stanford__:223,43,learning algorithm,0.6722,3
+__rq1_kb_stanford__:223,43,algorithm called neural,0.6704,4
+__rq1_kb_stanford__:223,43,learning algorithm called,0.6641,5
+__rq1_kb_stanford__:224,43,quadratic features,0.6342,1
+__rq1_kb_stanford__:224,43,of quadratic features,0.6319,2
+__rq1_kb_stanford__:224,43,the quadratic features,0.63,3
+__rq1_kb_stanford__:224,43,maybe x100 squared,0.6267,4
+__rq1_kb_stanford__:224,43,quadratic features together,0.6172,5
+__rq1_kb_stanford__:225,43,machine learning problems,0.6377,1
+__rq1_kb_stanford__:225,43,why computer vision,0.6333,2
+__rq1_kb_stanford__:225,43,computer vision problem,0.6319,3
+__rq1_kb_stanford__:225,43,computer vision,0.6294,4
+__rq1_kb_stanford__:225,43,learning problems,0.6051,5
+__rq1_kb_stanford__:226,43,need nonlinear hypotheses,0.6229,1
+__rq1_kb_stanford__:226,43,to learn nonlinear,0.6174,2
+__rq1_kb_stanford__:226,43,learn nonlinear,0.6088,3
+__rq1_kb_stanford__:226,43,nonlinear hypotheses,0.6039,4
+__rq1_kb_stanford__:226,43,nonlinear hypotheses let,0.5988,5
+__rq1_kb_stanford__:227,43,learn complex nonlinear,0.6244,1
+__rq1_kb_stanford__:227,43,to learn nonlinear,0.603,2
+__rq1_kb_stanford__:227,43,learn nonlinear hypothesis,0.6007,3
+__rq1_kb_stanford__:227,43,complex nonlinear hypotheses,0.5976,4
+__rq1_kb_stanford__:227,43,learn complex hypotheses,0.5954,5
+__rq1_kb_stanford__:228,44,neural networks are,0.7115,1
+__rq1_kb_stanford__:228,44,neural networks came,0.7038,2
+__rq1_kb_stanford__:228,44,how neural networks,0.7025,3
+__rq1_kb_stanford__:228,44,neural networks today,0.6572,4
+__rq1_kb_stanford__:228,44,origins of neural,0.6244,5
+__rq1_kb_stanford__:229,44,the brain learning,0.6774,1
+__rq1_kb_stanford__:229,44,brain learning,0.6677,2
+__rq1_kb_stanford__:229,44,the brain learned,0.6657,3
+__rq1_kb_stanford__:229,44,the brain tell,0.6523,4
+__rq1_kb_stanford__:229,44,brain tell us,0.6465,5
+__rq1_kb_stanford__:230,44,the brain learning,0.6656,1
+__rq1_kb_stanford__:230,44,brain learning,0.6651,2
+__rq1_kb_stanford__:230,44,the brain learned,0.6495,3
+__rq1_kb_stanford__:230,44,brain will learn,0.6455,4
+__rq1_kb_stanford__:230,44,brain learned,0.642,5
+__rq1_kb_stanford__:231,44,brain learning,0.6615,1
+__rq1_kb_stanford__:231,44,the brain learning,0.6517,2
+__rq1_kb_stanford__:231,44,teaching neural networks,0.6396,3
+__rq1_kb_stanford__:231,44,reason teaching neural,0.6264,4
+__rq1_kb_stanford__:231,44,teaching neural,0.6214,5
+__rq1_kb_stanford__:232,45,simulating neurons,0.6973,1
+__rq1_kb_stanford__:232,45,neurons communicate,0.6954,2
+__rq1_kb_stanford__:232,45,neurons doing computations,0.684,3
+__rq1_kb_stanford__:232,45,neurons are,0.6823,4
+__rq1_kb_stanford__:232,45,neurons communicate with,0.682,5
+__rq1_kb_stanford__:233,45,an artificial neuron,0.6532,1
+__rq1_kb_stanford__:233,45,neuron does where,0.6491,2
+__rq1_kb_stanford__:233,45,your neuron,0.648,3
+__rq1_kb_stanford__:233,45,neuron does some,0.6468,4
+__rq1_kb_stanford__:233,45,neuron may send,0.6467,5
+__rq1_kb_stanford__:234,45,neural network is,0.6509,1
+__rq1_kb_stanford__:234,45,terminology in neural,0.6386,2
+__rq1_kb_stanford__:234,45,neural network terminology,0.636,3
+__rq1_kb_stanford__:234,45,layer has neuron,0.6131,4
+__rq1_kb_stanford__:234,45,about neural networks,0.6105,5
+__rq1_kb_stanford__:235,45,the hidden layer,0.6216,1
+__rq1_kb_stanford__:235,45,the computational steps,0.6187,2
+__rq1_kb_stanford__:235,45,neural network here,0.6173,3
+__rq1_kb_stanford__:235,45,there hidden layer,0.6161,4
+__rq1_kb_stanford__:235,45,an input layer,0.6119,5
+__rq1_kb_stanford__:236,45,hidden units theta,0.5997,1
+__rq1_kb_stanford__:236,45,hypothesis are parameterized,0.5888,2
+__rq1_kb_stanford__:236,45,unit is computed,0.5825,3
+__rq1_kb_stanford__:236,45,hidden units do,0.5726,4
+__rq1_kb_stanford__:236,45,the hidden units,0.5683,5
+__rq1_kb_stanford__:237,45,hypothesis representations,0.6366,1
+__rq1_kb_stanford__:237,45,hypothesis representations do,0.6145,2
+__rq1_kb_stanford__:237,45,we vary theta,0.6006,3
+__rq1_kb_stanford__:237,45,these hypothesis representations,0.5829,4
+__rq1_kb_stanford__:237,45,represent the hypothesis,0.5653,5
+__rq1_kb_stanford__:238,46,neural network representations,0.5883,1
+__rq1_kb_stanford__:238,46,network representations,0.5694,2
+__rq1_kb_stanford__:238,46,network representations might,0.5609,3
+__rq1_kb_stanford__:238,46,vectorize this computation,0.5562,4
+__rq1_kb_stanford__:238,46,the feature vector,0.5544,5
+__rq1_kb_stanford__:239,46,this vector z2,0.6578,1
+__rq1_kb_stanford__:239,46,vectorize the computation,0.6542,2
+__rq1_kb_stanford__:239,46,the feature vector,0.6534,3
+__rq1_kb_stanford__:239,46,vector and a2,0.6463,4
+__rq1_kb_stanford__:239,46,feature vector as,0.6419,5
+__rq1_kb_stanford__:240,46,forward propagation,0.591,1
+__rq1_kb_stanford__:240,46,the output layer,0.5746,2
+__rq1_kb_stanford__:240,46,computing the activations,0.5728,3
+__rq1_kb_stanford__:240,46,called forward propagation,0.572,4
+__rq1_kb_stanford__:240,46,forward propagation view,0.5695,5
+__rq1_kb_stanford__:241,46,logistic regression are,0.6464,1
+__rq1_kb_stanford__:241,46,logistic regression,0.6396,2
+__rq1_kb_stanford__:241,46,like logistic regression,0.637,3
+__rq1_kb_stanford__:241,46,the logistic regression,0.6352,4
+__rq1_kb_stanford__:241,46,into logistic regression,0.6042,5
+__rq1_kb_stanford__:242,46,neural network architecture,0.6575,1
+__rq1_kb_stanford__:242,46,how neural network,0.6342,2
+__rq1_kb_stanford__:242,46,computing some complex,0.6059,3
+__rq1_kb_stanford__:242,46,more complex features,0.6024,4
+__rq1_kb_stanford__:242,46,have neural networks,0.6005,5
+__rq1_kb_stanford__:243,46,layers are computing,0.6285,1
+__rq1_kb_stanford__:243,46,how neural network,0.6261,2
+__rq1_kb_stanford__:243,46,an output layer,0.6243,3
+__rq1_kb_stanford__:243,46,the output layer,0.6222,4
+__rq1_kb_stanford__:243,46,our output layer,0.6183,5
+__rq1_kb_stanford__:244,47,how neural network,0.6433,1
+__rq1_kb_stanford__:244,47,learn non linear,0.6319,2
+__rq1_kb_stanford__:244,47,can neural network,0.6171,3
+__rq1_kb_stanford__:244,47,neural networks can,0.6064,4
+__rq1_kb_stanford__:244,47,showing how neural,0.606,5
+__rq1_kb_stanford__:245,47,network will compute,0.6226,1
+__rq1_kb_stanford__:245,47,network to compute,0.6028,2
+__rq1_kb_stanford__:245,47,input x1 and,0.5797,3
+__rq1_kb_stanford__:245,47,single neuron network,0.568,4
+__rq1_kb_stanford__:245,47,and function,0.5569,5
+__rq1_kb_stanford__:246,47,the logical function,0.6191,1
+__rq1_kb_stanford__:246,47,compute logical functions,0.6043,2
+__rq1_kb_stanford__:246,47,logical functions like,0.6033,3
+__rq1_kb_stanford__:246,47,logical function,0.5982,4
+__rq1_kb_stanford__:246,47,logical functions,0.5955,5
+__rq1_kb_stanford__:247,47,more complex functions,0.644,1
+__rq1_kb_stanford__:247,47,complex functions like,0.6369,2
+__rq1_kb_stanford__:247,47,more complex example,0.6199,3
+__rq1_kb_stanford__:247,47,the xnor function,0.6171,4
+__rq1_kb_stanford__:247,47,complex functions,0.6158,5
+__rq1_kb_stanford__:248,48,to compute negation,0.6458,1
+__rq1_kb_stanford__:248,48,network can compute,0.6286,2
+__rq1_kb_stanford__:248,48,how neural network,0.6275,3
+__rq1_kb_stanford__:248,48,network to compute,0.6255,4
+__rq1_kb_stanford__:248,48,negating x1,0.6226,5
+__rq1_kb_stanford__:249,48,computing x1 and,0.6591,1
+__rq1_kb_stanford__:249,48,computing x1 or,0.647,2
+__rq1_kb_stanford__:249,48,for computing x1,0.6355,3
+__rq1_kb_stanford__:249,48,computing the x1,0.6318,4
+__rq1_kb_stanford__:249,48,computing x1,0.6317,5
+__rq1_kb_stanford__:250,48,layers computing,0.6194,1
+__rq1_kb_stanford__:250,48,layers computing more,0.6113,2
+__rq1_kb_stanford__:250,48,networks can compute,0.6057,3
+__rq1_kb_stanford__:250,48,the input layer,0.6022,4
+__rq1_kb_stanford__:250,48,deeper layers computing,0.5972,5
+__rq1_kb_stanford__:251,48,networks can learn,0.6356,1
+__rq1_kb_stanford__:251,48,using neural network,0.6346,2
+__rq1_kb_stanford__:251,48,handwritten digit recognition,0.6176,3
+__rq1_kb_stanford__:251,48,neural network thinks,0.6105,4
+__rq1_kb_stanford__:251,48,neural network,0.6083,5
+__rq1_kb_stanford__:252,48,logistic classifiers,0.636,1
+__rq1_kb_stanford__:252,48,more complex features,0.6229,2
+__rq1_kb_stanford__:252,48,the logistic classifiers,0.6124,3
+__rq1_kb_stanford__:252,48,complex features and,0.5971,4
+__rq1_kb_stanford__:252,48,features can then,0.5921,5
+__rq1_kb_stanford__:253,49,multiclass classification in,0.6328,1
+__rq1_kb_stanford__:253,49,to do multiclass,0.6319,2
+__rq1_kb_stanford__:253,49,multiclass classification problem,0.6295,3
+__rq1_kb_stanford__:253,49,neural network is,0.6273,4
+__rq1_kb_stanford__:253,49,multiclass classification,0.6258,5
+__rq1_kb_stanford__:254,49,our neural networks,0.6167,1
+__rq1_kb_stanford__:254,49,our neural network,0.6148,2
+__rq1_kb_stanford__:254,49,describing logistic regression,0.59,3
+__rq1_kb_stanford__:254,49,represent neural networks,0.587,4
+__rq1_kb_stanford__:254,49,get neural network,0.5834,5
+__rq1_kb_stanford__:255,50,networks to classification,0.6399,1
+__rq1_kb_stanford__:255,50,learning algorithm,0.6328,2
+__rq1_kb_stanford__:255,50,about learning algorithm,0.6326,3
+__rq1_kb_stanford__:255,50,algorithm for fitting,0.6279,4
+__rq1_kb_stanford__:255,50,learning algorithms,0.6254,5
+__rq1_kb_stanford__:256,50,the cost function,0.5975,1
+__rq1_kb_stanford__:256,50,my cost function,0.5747,2
+__rq1_kb_stanford__:256,50,our cost function,0.5634,3
+__rq1_kb_stanford__:256,50,my neural network,0.5626,4
+__rq1_kb_stanford__:256,50,this cost function,0.5574,5
+__rq1_kb_stanford__:257,50,basically sum over,0.5961,1
+__rq1_kb_stanford__:257,50,regression this summation,0.5873,2
+__rq1_kb_stanford__:257,50,summation term,0.5832,3
+__rq1_kb_stanford__:257,50,the logistic regression,0.5827,4
+__rq1_kb_stanford__:257,50,to sum over,0.5807,5
+__rq1_kb_stanford__:258,50,the cost function,0.6053,1
+__rq1_kb_stanford__:258,50,about an algorithm,0.5903,2
+__rq1_kb_stanford__:258,50,our neural network,0.5841,3
+__rq1_kb_stanford__:258,50,trying to optimize,0.5841,4
+__rq1_kb_stanford__:258,50,an algorithm,0.5785,5
+__rq1_kb_stanford__:259,51,back propagation algorithm,0.6506,1
+__rq1_kb_stanford__:259,51,the cost function,0.6225,2
+__rq1_kb_stanford__:259,51,propagation algorithm here,0.6195,3
+__rq1_kb_stanford__:259,51,propagation algorithm,0.6186,4
+__rq1_kb_stanford__:259,51,propagation to compute,0.6159,5
+__rq1_kb_stanford__:260,51,computing delta,0.6248,1
+__rq1_kb_stanford__:260,51,for computing delta,0.6176,2
+__rq1_kb_stanford__:260,51,back propagation algorithm,0.5971,3
+__rq1_kb_stanford__:260,51,computing delta is,0.5924,4
+__rq1_kb_stanford__:260,51,propagation to compute,0.5777,5
+__rq1_kb_stanford__:261,51,computing delta,0.6135,1
+__rq1_kb_stanford__:261,51,computing delta is,0.6081,2
+__rq1_kb_stanford__:261,51,computing the delta,0.6065,3
+__rq1_kb_stanford__:261,51,for computing delta,0.6004,4
+__rq1_kb_stanford__:261,51,matlab so delta,0.599,5
+__rq1_kb_stanford__:262,51,name back propagation,0.6674,1
+__rq1_kb_stanford__:262,51,performing back propagation,0.6401,2
+__rq1_kb_stanford__:262,51,implement back propagation,0.6366,3
+__rq1_kb_stanford__:262,51,back propagation comes,0.6117,4
+__rq1_kb_stanford__:262,51,back propagating,0.6097,5
+__rq1_kb_stanford__:263,51,to compute delta,0.6144,1
+__rq1_kb_stanford__:263,51,partial derivatives next,0.6041,2
+__rq1_kb_stanford__:263,51,compute delta,0.5911,3
+__rq1_kb_stanford__:263,51,partial derivatives,0.5868,4
+__rq1_kb_stanford__:263,51,partial derivative,0.5791,5
+__rq1_kb_stanford__:264,51,back propagation algorithm,0.6124,1
+__rq1_kb_stanford__:264,51,propagation algorithm,0.5699,2
+__rq1_kb_stanford__:264,51,implement back propagation,0.5663,3
+__rq1_kb_stanford__:264,51,propagation to compute,0.5618,4
+__rq1_kb_stanford__:264,51,back propagation,0.5586,5
+__rq1_kb_stanford__:265,52,the backpropagation algorithm,0.7053,1
+__rq1_kb_stanford__:265,52,about backpropagation,0.6828,2
+__rq1_kb_stanford__:265,52,better understand backpropagation,0.6827,3
+__rq1_kb_stanford__:265,52,backpropagation algorithm,0.6807,4
+__rq1_kb_stanford__:265,52,understand backpropagation,0.6727,5
+__rq1_kb_stanford__:266,52,performing forward propagation,0.5848,1
+__rq1_kb_stanford__:266,52,illustrate forward propagation,0.5774,2
+__rq1_kb_stanford__:266,52,my weight theta,0.5771,3
+__rq1_kb_stanford__:266,52,this neuro network,0.5709,4
+__rq1_kb_stanford__:266,52,weight theta,0.5668,5
+__rq1_kb_stanford__:267,52,the cost function,0.6232,1
+__rq1_kb_stanford__:267,52,backpropagation is,0.6195,2
+__rq1_kb_stanford__:267,52,backpropagation,0.6192,3
+__rq1_kb_stanford__:267,52,and backpropagation,0.6186,4
+__rq1_kb_stanford__:267,52,propagation and backpropagation,0.6177,5
+__rq1_kb_stanford__:268,52,delta terms actually,0.6173,1
+__rq1_kb_stanford__:268,52,the cost function,0.6026,2
+__rq1_kb_stanford__:268,52,partial derivative intuition,0.5988,3
+__rq1_kb_stanford__:268,52,backpropagation is computing,0.5924,4
+__rq1_kb_stanford__:268,52,about partial derivatives,0.5837,5
+__rq1_kb_stanford__:269,52,the backpropagation calculation,0.6649,1
+__rq1_kb_stanford__:269,52,delta is computed,0.652,2
+__rq1_kb_stanford__:269,52,computing the delta,0.6426,3
+__rq1_kb_stanford__:269,52,computing delta,0.6422,4
+__rq1_kb_stanford__:269,52,backpropagation calculation,0.6381,5
+__rq1_kb_stanford__:270,52,computes delta values,0.6514,1
+__rq1_kb_stanford__:270,52,computing these delta,0.6511,2
+__rq1_kb_stanford__:270,52,the backpropagation algorithm,0.6502,3
+__rq1_kb_stanford__:270,52,the delta values,0.6434,4
+__rq1_kb_stanford__:270,52,computes delta,0.6324,5
+__rq1_kb_stanford__:271,52,learning algorithm,0.6483,1
+__rq1_kb_stanford__:271,52,effective learning algorithm,0.6401,2
+__rq1_kb_stanford__:271,52,the algorithm,0.6064,3
+__rq1_kb_stanford__:271,52,implement the algorithm,0.6034,4
+__rq1_kb_stanford__:271,52,learning algorithm even,0.6024,5
+__rq1_kb_stanford__:272,53,matrices into vectors,0.6149,1
+__rq1_kb_stanford__:272,53,matrices and unroll,0.5781,2
+__rq1_kb_stanford__:272,53,them into vectors,0.5737,3
+__rq1_kb_stanford__:272,53,using neural network,0.5713,4
+__rq1_kb_stanford__:272,53,unrolling your parameters,0.571,5
+__rq1_kb_stanford__:273,53,your matrices theta,0.5943,1
+__rq1_kb_stanford__:273,53,theta matrices,0.5916,2
+__rq1_kb_stanford__:273,53,units in layer,0.5904,3
+__rq1_kb_stanford__:273,53,matrices theta,0.5824,4
+__rq1_kb_stanford__:273,53,three theta matrices,0.5817,5
+__rq1_kb_stanford__:274,53,as vector thetavec,0.6083,1
+__rq1_kb_stanford__:274,53,vector thetavec,0.5964,2
+__rq1_kb_stanford__:274,53,our learning algorithm,0.5949,3
+__rq1_kb_stanford__:274,53,learning algorithm,0.5928,4
+__rq1_kb_stanford__:274,53,reshape thetavec let,0.5928,5
+__rq1_kb_stanford__:275,53,vector representation,0.6007,1
+__rq1_kb_stanford__:275,53,the vector representation,0.5998,2
+__rq1_kb_stanford__:275,53,matrix representation,0.5996,3
+__rq1_kb_stanford__:275,53,parameter matrices theta,0.5964,4
+__rq1_kb_stanford__:275,53,the matrix representation,0.5893,5
+__rq1_kb_stanford__:276,54,gradient checking,0.6882,1
+__rq1_kb_stanford__:276,54,gradient checking and,0.6691,2
+__rq1_kb_stanford__:276,54,implement gradient checking,0.6676,3
+__rq1_kb_stanford__:276,54,numerical gradient checking,0.6521,4
+__rq1_kb_stanford__:276,54,called gradient checking,0.6486,5
+__rq1_kb_stanford__:277,54,approximating the derivative,0.6859,1
+__rq1_kb_stanford__:277,54,approximate the derivative,0.6551,2
+__rq1_kb_stanford__:277,54,estimate the derivative,0.6446,3
+__rq1_kb_stanford__:277,54,mathematically the slope,0.6396,4
+__rq1_kb_stanford__:277,54,gonna compute theta,0.611,5
+__rq1_kb_stanford__:278,54,meeting the derivative,0.6172,1
+__rq1_kb_stanford__:278,54,the derivative,0.5999,2
+__rq1_kb_stanford__:278,54,usually use epsilon,0.5821,3
+__rq1_kb_stanford__:278,54,the partial derivative,0.5813,4
+__rq1_kb_stanford__:278,54,approximation derivative,0.5779,5
+__rq1_kb_stanford__:279,54,to compute derivative,0.6294,1
+__rq1_kb_stanford__:279,54,the partial derivative,0.5988,2
+__rq1_kb_stanford__:279,54,compute derivative,0.5893,3
+__rq1_kb_stanford__:279,54,the derivative,0.5889,4
+__rq1_kb_stanford__:279,54,the derivatives,0.5744,5
+__rq1_kb_stanford__:280,54,numerical gradient checking,0.6796,1
+__rq1_kb_stanford__:280,54,gradient checking,0.6754,2
+__rq1_kb_stanford__:280,54,gradient checking and,0.6557,3
+__rq1_kb_stanford__:280,54,code gradient checking,0.654,4
+__rq1_kb_stanford__:280,54,gradient checking here,0.6476,5
+__rq1_kb_stanford__:281,54,code gradient checking,0.7037,1
+__rq1_kb_stanford__:281,54,gradient checking,0.6967,2
+__rq1_kb_stanford__:281,54,use gradient checking,0.6954,3
+__rq1_kb_stanford__:281,54,numerical gradient checking,0.6794,4
+__rq1_kb_stanford__:281,54,your gradient checking,0.6781,5
+__rq1_kb_stanford__:282,55,regression initializing,0.66,1
+__rq1_kb_stanford__:282,55,regression initializing all,0.6412,2
+__rq1_kb_stanford__:282,55,random initialization,0.6401,3
+__rq1_kb_stanford__:282,55,logistic regression initializing,0.6322,4
+__rq1_kb_stanford__:282,55,random initialization when,0.6169,5
+__rq1_kb_stanford__:283,55,delta delta equals,0.6038,1
+__rq1_kb_stanford__:283,55,delta equals,0.6022,2
+__rq1_kb_stanford__:283,55,delta equals delta,0.5997,3
+__rq1_kb_stanford__:283,55,after one gradient,0.5844,4
+__rq1_kb_stanford__:283,55,equals delta and,0.5827,5
+__rq1_kb_stanford__:284,55,random initialization,0.6698,1
+__rq1_kb_stanford__:284,55,this random initialization,0.6414,2
+__rq1_kb_stanford__:284,55,with random initialization,0.6405,3
+__rq1_kb_stanford__:284,55,random initialization is,0.6388,4
+__rq1_kb_stanford__:284,55,randomly initialized,0.6378,5
+__rq1_kb_stanford__:285,55,create neural network,0.6307,1
+__rq1_kb_stanford__:285,55,to create neural,0.6184,2
+__rq1_kb_stanford__:285,55,doing gradient,0.5923,3
+__rq1_kb_stanford__:285,55,doing gradient checking,0.5885,4
+__rq1_kb_stanford__:285,55,create neural,0.5884,5
+__rq1_kb_stanford__:286,56,network learning,0.6452,1
+__rq1_kb_stanford__:286,56,network learning algorithm,0.6374,2
+__rq1_kb_stanford__:286,56,learning algorithm,0.627,3
+__rq1_kb_stanford__:286,56,training neural network,0.6258,4
+__rq1_kb_stanford__:286,56,learning algorithm in,0.615,5
+__rq1_kb_stanford__:287,56,neural network architecture,0.6079,1
+__rq1_kb_stanford__:287,56,choose neural network,0.6022,2
+__rq1_kb_stanford__:287,56,to choose neural,0.5996,3
+__rq1_kb_stanford__:287,56,layers reasonable default,0.5974,4
+__rq1_kb_stanford__:287,56,hidden units usually,0.597,5
+__rq1_kb_stanford__:288,56,trade in neural,0.6023,1
+__rq1_kb_stanford__:288,56,implementing back prop,0.5962,2
+__rq1_kb_stanford__:288,56,neural network there,0.5828,3
+__rq1_kb_stanford__:288,56,back propagation algorithm,0.5808,4
+__rq1_kb_stanford__:288,56,algorithm to compute,0.5742,5
+__rq1_kb_stanford__:289,56,partial derivatives computed,0.6566,1
+__rq1_kb_stanford__:289,56,the partial derivatives,0.618,2
+__rq1_kb_stanford__:289,56,partial derivative terms,0.611,3
+__rq1_kb_stanford__:289,56,partial derivatives,0.604,4
+__rq1_kb_stanford__:289,56,partial derivative,0.5991,5
+__rq1_kb_stanford__:290,56,gradient descent,0.6302,1
+__rq1_kb_stanford__:290,56,gradient descents,0.6288,2
+__rq1_kb_stanford__:290,56,algorithms like gradient,0.6137,3
+__rq1_kb_stanford__:290,56,explain gradient descent,0.5988,4
+__rq1_kb_stanford__:290,56,gradient descent and,0.5984,5
+__rq1_kb_stanford__:291,56,network learning fit,0.6477,1
+__rq1_kb_stanford__:291,56,neural network fits,0.635,2
+__rq1_kb_stanford__:291,56,neural network happens,0.6287,3
+__rq1_kb_stanford__:291,56,network learning,0.6174,4
+__rq1_kb_stanford__:291,56,gradient descent,0.6143,5
+__rq1_kb_stanford__:292,56,back propagation think,0.6226,1
+__rq1_kb_stanford__:292,56,propagation is complicated,0.6164,2
+__rq1_kb_stanford__:292,56,network learning,0.6161,3
+__rq1_kb_stanford__:292,56,network learning fit,0.6103,4
+__rq1_kb_stanford__:292,56,back propagation is,0.606,5
+__rq1_kb_stanford__:293,57,using neural network,0.6322,1
+__rq1_kb_stanford__:293,57,using neural,0.628,2
+__rq1_kb_stanford__:293,57,of using neural,0.6175,3
+__rq1_kb_stanford__:293,57,neural network starts,0.6154,4
+__rq1_kb_stanford__:293,57,learn to drive,0.6116,5
+__rq1_kb_stanford__:294,57,steering direction alvinn,0.6737,1
+__rq1_kb_stanford__:294,57,learning algorithm alvinn,0.659,2
+__rq1_kb_stanford__:294,57,alvinn begins driving,0.6397,3
+__rq1_kb_stanford__:294,57,learns to steer,0.6227,4
+__rq1_kb_stanford__:294,57,algorithm alvinn,0.6118,5
+__rq1_kb_stanford__:295,57,autonomous driving there,0.6268,1
+__rq1_kb_stanford__:295,57,autonomous driving,0.6133,2
+__rq1_kb_stanford__:295,57,autonomous driving using,0.608,3
+__rq1_kb_stanford__:295,57,two lane network,0.6,4
+__rq1_kb_stanford__:295,57,do autonomous driving,0.5895,5
+__rq1_kb_stanford__:296,58,learning to predict,0.6365,1
+__rq1_kb_stanford__:296,58,developing machine learning,0.6332,2
+__rq1_kb_stanford__:296,58,different learning algorithms,0.6274,3
+__rq1_kb_stanford__:296,58,learning algorithms,0.6112,4
+__rq1_kb_stanford__:296,58,learning algorithm there,0.6082,5
+__rq1_kb_stanford__:297,58,more training data,0.6566,1
+__rq1_kb_stanford__:297,58,much training data,0.6564,2
+__rq1_kb_stanford__:297,58,get more training,0.6414,3
+__rq1_kb_stanford__:297,58,collecting more training,0.6373,4
+__rq1_kb_stanford__:297,58,training data or,0.6335,5
+__rq1_kb_stanford__:298,58,learning diagnostics,0.6599,1
+__rq1_kb_stanford__:298,58,evaluate learning algorithms,0.6555,2
+__rq1_kb_stanford__:298,58,machine learning diagnostics,0.6365,3
+__rq1_kb_stanford__:298,58,learning algorithm,0.6306,4
+__rq1_kb_stanford__:298,58,learning algorithms,0.6263,5
+__rq1_kb_stanford__:299,59,hypothesis can overfit,0.6487,1
+__rq1_kb_stanford__:299,59,evaluate learned hypothesis,0.6287,2
+__rq1_kb_stanford__:299,59,overfitting and underfitting,0.5954,3
+__rq1_kb_stanford__:299,59,to evaluate learned,0.5915,4
+__rq1_kb_stanford__:299,59,to evaluate hypothesis,0.5863,5
+__rq1_kb_stanford__:300,59,learning regression,0.6183,1
+__rq1_kb_stanford__:300,59,learning algorithm,0.5956,2
+__rq1_kb_stanford__:300,59,learning regression first,0.5941,3
+__rq1_kb_stanford__:300,59,the learning regression,0.5936,4
+__rq1_kb_stanford__:300,59,the learning algorithm,0.5888,5
+__rq1_kb_stanford__:301,59,the misclassification metric,0.6101,1
+__rq1_kb_stanford__:301,59,misclassification error metric,0.6073,2
+__rq1_kb_stanford__:301,59,misclassification metric so,0.5988,3
+__rq1_kb_stanford__:301,59,test set error,0.5973,4
+__rq1_kb_stanford__:301,59,misclassification metric,0.5875,5
+__rq1_kb_stanford__:302,59,the misclassification metric,0.6134,1
+__rq1_kb_stanford__:302,59,misclassification metric,0.5911,2
+__rq1_kb_stanford__:302,59,misclassification metric so,0.5903,3
+__rq1_kb_stanford__:302,59,learning algorithm,0.559,4
+__rq1_kb_stanford__:302,59,test set error,0.5588,5
+__rq1_kb_stanford__:303,60,learning algorithm fits,0.6323,1
+__rq1_kb_stanford__:303,60,algorithm fits training,0.6211,2
+__rq1_kb_stanford__:303,60,learning algorithm,0.6064,3
+__rq1_kb_stanford__:303,60,learning algorithm how,0.5928,4
+__rq1_kb_stanford__:303,60,model selection problem,0.5793,5
+__rq1_kb_stanford__:304,60,parameter vector theta,0.6142,1
+__rq1_kb_stanford__:304,60,some parameter vector,0.6077,2
+__rq1_kb_stanford__:304,60,theta parameters it,0.6039,3
+__rq1_kb_stanford__:304,60,one extra parameter,0.6031,4
+__rq1_kb_stanford__:304,60,one more parameter,0.6012,5
+__rq1_kb_stanford__:305,60,my hypothesis generalizes,0.5976,1
+__rq1_kb_stanford__:305,60,hypothesis generalizes,0.595,2
+__rq1_kb_stanford__:305,60,hypothesis will generalize,0.5897,3
+__rq1_kb_stanford__:305,60,my fifth hypothesis,0.5864,4
+__rq1_kb_stanford__:305,60,fifth order model,0.575,5
+__rq1_kb_stanford__:306,60,set cross validation,0.6269,1
+__rq1_kb_stanford__:306,60,error cross validation,0.625,2
+__rq1_kb_stanford__:306,60,cross validation set,0.6231,3
+__rq1_kb_stanford__:306,60,cross validation,0.6192,4
+__rq1_kb_stanford__:306,60,validation set cross,0.6185,5
+__rq1_kb_stanford__:307,60,error cross validation,0.6519,1
+__rq1_kb_stanford__:307,60,the training validation,0.6445,2
+__rq1_kb_stanford__:307,60,training validation,0.6409,3
+__rq1_kb_stanford__:307,60,cross validation set,0.6371,4
+__rq1_kb_stanford__:307,60,on cross validation,0.6351,5
+__rq1_kb_stanford__:308,60,cross validation,0.6223,1
+__rq1_kb_stanford__:308,60,cross validation set,0.622,2
+__rq1_kb_stanford__:308,60,the validation set,0.6115,3
+__rq1_kb_stanford__:308,60,training validation,0.6048,4
+__rq1_kb_stanford__:308,60,into training validation,0.604,5
+__rq1_kb_stanford__:309,60,that practice though,0.6744,1
+__rq1_kb_stanford__:309,60,practice though you,0.661,2
+__rq1_kb_stanford__:309,60,good that practice,0.6593,3
+__rq1_kb_stanford__:309,60,recommend against doing,0.6587,4
+__rq1_kb_stanford__:309,60,practice though,0.6517,5
+__rq1_kb_stanford__:310,61,bias or variance,0.6297,1
+__rq1_kb_stanford__:310,61,bias and variance,0.6076,2
+__rq1_kb_stanford__:310,61,bias problem or,0.6069,3
+__rq1_kb_stanford__:310,61,bias problem,0.6044,4
+__rq1_kb_stanford__:310,61,high bias problem,0.6032,5
+__rq1_kb_stanford__:311,61,high training error,0.636,1
+__rq1_kb_stanford__:311,61,polynomial our training,0.6082,2
+__rq1_kb_stanford__:311,61,the training error,0.6009,3
+__rq1_kb_stanford__:311,61,our training error,0.5845,4
+__rq1_kb_stanford__:311,61,training error and,0.5814,5
+__rq1_kb_stanford__:312,61,high bias problem,0.6001,1
+__rq1_kb_stanford__:312,61,error being high,0.5979,2
+__rq1_kb_stanford__:312,61,learning algorithm,0.5952,3
+__rq1_kb_stanford__:312,61,high variance problem,0.5923,4
+__rq1_kb_stanford__:312,61,error is high,0.5862,5
+__rq1_kb_stanford__:313,61,high bias problem,0.6228,1
+__rq1_kb_stanford__:313,61,learning algorithm,0.6034,2
+__rq1_kb_stanford__:313,61,high variance problem,0.6012,3
+__rq1_kb_stanford__:313,61,bias problem,0.5961,4
+__rq1_kb_stanford__:313,61,whether learning algorithm,0.5956,5
+__rq1_kb_stanford__:314,61,to improve,0.7823,1
+__rq1_kb_stanford__:314,61,improve the performance,0.7699,2
+__rq1_kb_stanford__:314,61,to improve the,0.7623,3
+__rq1_kb_stanford__:314,61,order to improve,0.7249,4
+__rq1_kb_stanford__:314,61,the learning algorithm,0.7244,5
+__rq1_kb_stanford__:315,62,regularization can help,0.6274,1
+__rq1_kb_stanford__:315,62,how regularization can,0.6185,2
+__rq1_kb_stanford__:315,62,the regularization parameter,0.6164,3
+__rq1_kb_stanford__:315,62,regularization parameter lambda,0.6114,4
+__rq1_kb_stanford__:315,62,learning algorithm,0.6006,5
+__rq1_kb_stanford__:316,62,regularization parameter lambda,0.7025,1
+__rq1_kb_stanford__:316,62,the regularization parameter,0.6842,2
+__rq1_kb_stanford__:316,62,regularization parameter,0.6679,3
+__rq1_kb_stanford__:316,62,regularization parameter just,0.6557,4
+__rq1_kb_stanford__:316,62,using regularization when,0.6541,5
+__rq1_kb_stanford__:317,62,the parameter lambda,0.6204,1
+__rq1_kb_stanford__:317,62,model with lambda,0.6107,2
+__rq1_kb_stanford__:317,62,parameter lambda,0.6076,3
+__rq1_kb_stanford__:317,62,parameters theta on,0.5926,4
+__rq1_kb_stanford__:317,62,the regularization parameter,0.5904,5
+__rq1_kb_stanford__:318,62,regularization parameter lambda,0.6275,1
+__rq1_kb_stanford__:318,62,lambda the regularization,0.6102,2
+__rq1_kb_stanford__:318,62,the regularization parameter,0.5888,3
+__rq1_kb_stanford__:318,62,training error vary,0.588,4
+__rq1_kb_stanford__:318,62,my regularization parameter,0.583,5
+__rq1_kb_stanford__:319,62,lambda increases because,0.6037,1
+__rq1_kb_stanford__:319,62,when lambda increases,0.602,2
+__rq1_kb_stanford__:319,62,increase when lambda,0.5965,3
+__rq1_kb_stanford__:319,62,lambda increases,0.5863,4
+__rq1_kb_stanford__:319,62,regularization parameter lambda,0.5752,5
+__rq1_kb_stanford__:320,62,learning curves,0.6412,1
+__rq1_kb_stanford__:320,62,learning algorithm,0.6265,2
+__rq1_kb_stanford__:320,62,insight into regularization,0.6213,3
+__rq1_kb_stanford__:320,62,bias and variance,0.613,4
+__rq1_kb_stanford__:320,62,the learning algorithm,0.6073,5
+__rq1_kb_stanford__:321,63,plot learning curve,0.7205,1
+__rq1_kb_stanford__:321,63,learning curves learning,0.7142,2
+__rq1_kb_stanford__:321,63,about learning curves,0.7037,3
+__rq1_kb_stanford__:321,63,learning curves,0.7019,4
+__rq1_kb_stanford__:321,63,curves learning curves,0.6997,5
+__rq1_kb_stanford__:322,63,measure my training,0.6422,1
+__rq1_kb_stanford__:322,63,my training error,0.635,2
+__rq1_kb_stanford__:322,63,training set size,0.6341,3
+__rq1_kb_stanford__:322,63,my average training,0.6243,4
+__rq1_kb_stanford__:322,63,average training error,0.6198,5
+__rq1_kb_stanford__:323,63,more training examples,0.6224,1
+__rq1_kb_stanford__:323,63,larger training set,0.6076,2
+__rq1_kb_stanford__:323,63,learning curves,0.605,3
+__rq1_kb_stanford__:323,63,training examples well,0.5976,4
+__rq1_kb_stanford__:323,63,learning curves may,0.5882,5
+__rq1_kb_stanford__:324,63,learning curves,0.6051,1
+__rq1_kb_stanford__:324,63,about training error,0.5999,2
+__rq1_kb_stanford__:324,63,your learning curves,0.5915,3
+__rq1_kb_stanford__:324,63,learning curves will,0.59,4
+__rq1_kb_stanford__:324,63,your learning algorithm,0.5837,5
+__rq1_kb_stanford__:325,63,learning algorithm,0.599,1
+__rq1_kb_stanford__:325,63,the learning algorithm,0.5933,2
+__rq1_kb_stanford__:325,63,your learning algorithm,0.5871,3
+__rq1_kb_stanford__:325,63,high variance problem,0.5765,4
+__rq1_kb_stanford__:325,63,algorithm has high,0.5765,5
+__rq1_kb_stanford__:326,63,plotting learning curves,0.6997,1
+__rq1_kb_stanford__:326,63,learning curves,0.661,2
+__rq1_kb_stanford__:326,63,plotting learning,0.6509,3
+__rq1_kb_stanford__:326,63,learning curves like,0.6418,4
+__rq1_kb_stanford__:326,63,these learning curves,0.6412,5
+__rq1_kb_stanford__:327,63,your learning algorithm,0.9049,1
+__rq1_kb_stanford__:327,63,of your learning,0.7954,2
+__rq1_kb_stanford__:327,63,learning algorithm,0.7856,3
+__rq1_kb_stanford__:327,63,your learning,0.7808,4
+__rq1_kb_stanford__:327,63,algorithm,0.7137,5
+__rq1_kb_stanford__:328,64,evaluate learning algorithms,0.6262,1
+__rq1_kb_stanford__:328,64,learning algorithms,0.6149,2
+__rq1_kb_stanford__:328,64,looking at learning,0.597,3
+__rq1_kb_stanford__:328,64,learning algorithm,0.5954,4
+__rq1_kb_stanford__:328,64,fixing high bias,0.5925,5
+__rq1_kb_stanford__:329,64,fixing high bias,0.7006,1
+__rq1_kb_stanford__:329,64,fix high bias,0.6589,2
+__rq1_kb_stanford__:329,64,high bias problems,0.6464,3
+__rq1_kb_stanford__:329,64,high bias problem,0.6407,4
+__rq1_kb_stanford__:329,64,fixes high bias,0.637,5
+__rq1_kb_stanford__:330,64,using smaller neural,0.6015,1
+__rq1_kb_stanford__:330,64,overfitting one disadvantage,0.5985,2
+__rq1_kb_stanford__:330,64,using larger neural,0.5974,3
+__rq1_kb_stanford__:330,64,smaller neural network,0.5898,4
+__rq1_kb_stanford__:330,64,training neural networks,0.5832,5
+__rq1_kb_stanford__:331,64,learning algorithms,0.6296,1
+__rq1_kb_stanford__:331,64,getting learning algorithms,0.6281,2
+__rq1_kb_stanford__:331,64,learning algorithm,0.6086,3
+__rq1_kb_stanford__:331,64,learning curves,0.6078,4
+__rq1_kb_stanford__:331,64,three neural networks,0.5951,5
+__rq1_kb_stanford__:332,65,build spam classifier,0.6642,1
+__rq1_kb_stanford__:332,65,designing complex learning,0.6401,2
+__rq1_kb_stanford__:332,65,on spam classification,0.638,3
+__rq1_kb_stanford__:332,65,about machine learning,0.6294,4
+__rq1_kb_stanford__:332,65,using supervised learning,0.6265,5
+__rq1_kb_stanford__:333,65,of an email,0.5964,1
+__rq1_kb_stanford__:333,65,spam word,0.5916,2
+__rq1_kb_stanford__:333,65,spam and maybe,0.5911,3
+__rq1_kb_stanford__:333,65,piece of email,0.5871,4
+__rq1_kb_stanford__:333,65,my feature vector,0.579,5
+__rq1_kb_stanford__:334,65,your spam classifier,0.6378,1
+__rq1_kb_stanford__:334,65,spam classification,0.6324,2
+__rq1_kb_stanford__:334,65,spam classifier,0.6242,3
+__rq1_kb_stanford__:334,65,building spam classifier,0.6197,4
+__rq1_kb_stanford__:334,65,for spam classification,0.6139,5
+__rq1_kb_stanford__:335,65,spammers send email,0.6795,1
+__rq1_kb_stanford__:335,65,why spammers do,0.6784,2
+__rq1_kb_stanford__:335,65,understand the spam,0.6765,3
+__rq1_kb_stanford__:335,65,why spammers,0.6689,4
+__rq1_kb_stanford__:335,65,is why spammers,0.6631,5
+__rq1_kb_stanford__:336,65,your time depending,0.5864,1
+__rq1_kb_stanford__:336,65,options and sometimes,0.5853,2
+__rq1_kb_stanford__:336,65,randomly fixating on,0.5786,3
+__rq1_kb_stanford__:336,65,options to try,0.5742,4
+__rq1_kb_stanford__:336,65,randomly fixating,0.5715,5
+__rq1_kb_stanford__:337,66,plotting learning curves,0.6848,1
+__rq1_kb_stanford__:337,66,plotting learning,0.6778,2
+__rq1_kb_stanford__:337,66,plot learning,0.6637,3
+__rq1_kb_stanford__:337,66,error analysis,0.6602,4
+__rq1_kb_stanford__:337,66,plot learning curves,0.6509,5
+__rq1_kb_stanford__:338,66,error analysis,0.6395,1
+__rq1_kb_stanford__:338,66,say spam classifier,0.6292,2
+__rq1_kb_stanford__:338,66,spam classifier,0.6188,3
+__rq1_kb_stanford__:338,66,algorithm is misclassifying,0.6069,4
+__rq1_kb_stanford__:338,66,error analysis and,0.6032,5
+__rq1_kb_stanford__:339,66,phishing emails basically,0.6757,1
+__rq1_kb_stanford__:339,66,classify the emails,0.6611,2
+__rq1_kb_stanford__:339,66,phishing emails,0.6561,3
+__rq1_kb_stanford__:339,66,basically emails trying,0.6446,4
+__rq1_kb_stanford__:339,66,hundred emails maybe,0.6429,5
+__rq1_kb_stanford__:340,66,developing learning algorithm,0.6567,1
+__rq1_kb_stanford__:340,66,your learning algorithm,0.6444,2
+__rq1_kb_stanford__:340,66,developing learning algorithms,0.6442,3
+__rq1_kb_stanford__:340,66,learning algorithm,0.6424,4
+__rq1_kb_stanford__:340,66,software called stemming,0.6416,5
+__rq1_kb_stanford__:341,66,using stemming software,0.6807,1
+__rq1_kb_stanford__:341,66,stemming software,0.661,2
+__rq1_kb_stanford__:341,66,use stemming software,0.6596,3
+__rq1_kb_stanford__:341,66,using stemming is,0.6587,4
+__rq1_kb_stanford__:341,66,if using stemming,0.6437,5
+__rq1_kb_stanford__:342,66,do error analysis,0.63,1
+__rq1_kb_stanford__:342,66,error analysis is,0.6274,2
+__rq1_kb_stanford__:342,66,error analysis on,0.6238,3
+__rq1_kb_stanford__:342,66,error analysis,0.6208,4
+__rq1_kb_stanford__:342,66,of error analysis,0.6112,5
+__rq1_kb_stanford__:343,66,your learning algorithm,0.5978,1
+__rq1_kb_stanford__:343,66,your algorithm,0.5744,2
+__rq1_kb_stanford__:343,66,tool for deciding,0.5603,3
+__rq1_kb_stanford__:343,66,your algorithm and,0.5591,4
+__rq1_kb_stanford__:343,66,quickly make decisions,0.5587,5
+__rq1_kb_stanford__:344,67,error metrics,0.6334,1
+__rq1_kb_stanford__:344,67,having error metrics,0.6312,2
+__rq1_kb_stanford__:344,67,about error analysis,0.6225,3
+__rq1_kb_stanford__:344,67,error metrics there,0.6203,4
+__rq1_kb_stanford__:344,67,skewed classes,0.6176,5
+__rq1_kb_stanford__:345,67,error or classification,0.5985,1
+__rq1_kb_stanford__:345,67,classification accuracy,0.5969,2
+__rq1_kb_stanford__:345,67,using classification error,0.593,3
+__rq1_kb_stanford__:345,67,classification accuracies,0.5833,4
+__rq1_kb_stanford__:345,67,our learning algorithm,0.582,5
+__rq1_kb_stanford__:346,67,our learning algorithm,0.6505,1
+__rq1_kb_stanford__:346,67,learning algorithm,0.6457,2
+__rq1_kb_stanford__:346,67,learning algorithm predicts,0.6426,3
+__rq1_kb_stanford__:346,67,learning algorithm predicted,0.6239,4
+__rq1_kb_stanford__:346,67,learning algorithm will,0.6161,5
+__rq1_kb_stanford__:347,67,precision and recall,0.6184,1
+__rq1_kb_stanford__:347,67,computing precision,0.5982,2
+__rq1_kb_stanford__:347,67,precision means that,0.5944,3
+__rq1_kb_stanford__:347,67,called precision,0.5932,4
+__rq1_kb_stanford__:347,67,positives the number,0.5847,5
+__rq1_kb_stanford__:348,67,precision and recall,0.6486,1
+__rq1_kb_stanford__:348,67,classes precision recall,0.6319,2
+__rq1_kb_stanford__:348,67,skewed classes precision,0.6287,3
+__rq1_kb_stanford__:348,67,precision recall gives,0.6203,4
+__rq1_kb_stanford__:348,67,precision recall,0.6064,5
+__rq1_kb_stanford__:349,67,skewed classes precision,0.6892,1
+__rq1_kb_stanford__:349,67,classes precision recall,0.6697,2
+__rq1_kb_stanford__:349,67,precision recall gives,0.6494,3
+__rq1_kb_stanford__:349,67,skewed classes so,0.6378,4
+__rq1_kb_stanford__:349,67,very skewed classes,0.6284,5
+__rq1_kb_stanford__:350,68,learning algorithm,0.648,1
+__rq1_kb_stanford__:350,68,different learning algorithms,0.6457,2
+__rq1_kb_stanford__:350,68,using different learning,0.6431,3
+__rq1_kb_stanford__:350,68,learning algorithms,0.6391,4
+__rq1_kb_stanford__:350,68,get learning algorithm,0.63,5
+__rq1_kb_stanford__:351,68,different learning algorithms,0.632,1
+__rq1_kb_stanford__:351,68,algorithm more data,0.6259,2
+__rq1_kb_stanford__:351,68,have learning algorithm,0.621,3
+__rq1_kb_stanford__:351,68,learning algorithm,0.6197,4
+__rq1_kb_stanford__:351,68,learning algorithms,0.6161,5
+__rq1_kb_stanford__:352,68,assumptions,0.6244,1
+__rq1_kb_stanford__:352,68,information to predict,0.6134,2
+__rq1_kb_stanford__:352,68,testing this assumption,0.6105,3
+__rq1_kb_stanford__:352,68,enough information to,0.6032,4
+__rq1_kb_stanford__:352,68,to predict accurately,0.5964,5
+__rq1_kb_stanford__:353,68,learning algorithm,0.5947,1
+__rq1_kb_stanford__:353,68,learning algorithms,0.5935,2
+__rq1_kb_stanford__:353,68,human expert confidently,0.59,3
+__rq1_kb_stanford__:353,68,predict the value,0.5885,4
+__rq1_kb_stanford__:353,68,use learning algorithm,0.5865,5
+__rq1_kb_stanford__:354,68,have learning algorithm,0.6317,1
+__rq1_kb_stanford__:354,68,learning algorithm,0.6299,2
+__rq1_kb_stanford__:354,68,powerful learning algorithm,0.6193,3
+__rq1_kb_stanford__:354,68,high performance learning,0.612,4
+__rq1_kb_stanford__:354,68,learning algorithm we,0.6053,5
+__rq1_kb_stanford__:355,68,performance learning,0.613,1
+__rq1_kb_stanford__:355,68,learning algorithm,0.589,2
+__rq1_kb_stanford__:355,68,the learning algorithm,0.5868,3
+__rq1_kb_stanford__:355,68,performance learning algorithm,0.5834,4
+__rq1_kb_stanford__:355,68,can be predicted,0.5554,5
+__rq1_kb_stanford__:356,69,the supervisory algorithms,0.6669,1
+__rq1_kb_stanford__:356,69,supervised learning algorithms,0.6623,2
+__rq1_kb_stanford__:356,69,supervisory algorithms,0.6542,3
+__rq1_kb_stanford__:356,69,different supervisory algorithms,0.6477,4
+__rq1_kb_stanford__:356,69,learning algorithm,0.6403,5
+__rq1_kb_stanford__:357,69,logistic regression,0.5845,1
+__rq1_kb_stanford__:357,69,logistic regression what,0.5803,2
+__rq1_kb_stanford__:357,69,of logistic regression,0.5603,3
+__rq1_kb_stanford__:357,69,training example contributes,0.5517,4
+__rq1_kb_stanford__:357,69,logistic regression now,0.5455,5
+__rq1_kb_stanford__:358,69,logistic regression,0.5906,1
+__rq1_kb_stanford__:358,69,when logistic regression,0.5751,2
+__rq1_kb_stanford__:358,69,the cross function,0.5558,3
+__rq1_kb_stanford__:358,69,logistic regression but,0.5474,4
+__rq1_kb_stanford__:358,69,similar to logistic,0.5429,5
+__rq1_kb_stanford__:359,69,the cost function,0.6267,1
+__rq1_kb_stanford__:359,69,cost function is,0.5931,2
+__rq1_kb_stanford__:359,69,the support vector,0.591,3
+__rq1_kb_stanford__:359,69,new cost function,0.5885,4
+__rq1_kb_stanford__:359,69,cost function,0.5878,5
+__rq1_kb_stanford__:360,69,the support vector,0.6333,1
+__rq1_kb_stanford__:360,69,support vector machine,0.62,2
+__rq1_kb_stanford__:360,69,machine is minimization,0.6127,3
+__rq1_kb_stanford__:360,69,re minimizing over,0.6111,4
+__rq1_kb_stanford__:360,69,support vector,0.6084,5
+__rq1_kb_stanford__:361,69,logistic regression,0.6161,1
+__rq1_kb_stanford__:361,69,regularization parameter lambda,0.591,2
+__rq1_kb_stanford__:361,69,logistic regression is,0.588,3
+__rq1_kb_stanford__:361,69,optimizing the second,0.5796,4
+__rq1_kb_stanford__:361,69,logistic regression we,0.5756,5
+__rq1_kb_stanford__:362,69,the support vector,0.6297,1
+__rq1_kb_stanford__:362,69,support vector,0.5907,2
+__rq1_kb_stanford__:362,69,support vector machine,0.5738,3
+__rq1_kb_stanford__:362,69,regression the support,0.5723,4
+__rq1_kb_stanford__:362,69,what support vector,0.5644,5
+__rq1_kb_stanford__:363,70,the support vector,0.6343,1
+__rq1_kb_stanford__:363,70,about support vector,0.6302,2
+__rq1_kb_stanford__:363,70,support vector,0.5979,3
+__rq1_kb_stanford__:363,70,support vector machine,0.588,4
+__rq1_kb_stanford__:363,70,support vector machines,0.5819,5
+__rq1_kb_stanford__:364,70,the support vector,0.6038,1
+__rq1_kb_stanford__:364,70,the optimization problem,0.5876,2
+__rq1_kb_stanford__:364,70,understand the optimization,0.576,3
+__rq1_kb_stanford__:364,70,our optimization problem,0.575,4
+__rq1_kb_stanford__:364,70,optimization problem,0.5742,5
+__rq1_kb_stanford__:365,70,black decision boundary,0.6236,1
+__rq1_kb_stanford__:365,70,better decision boundary,0.6172,2
+__rq1_kb_stanford__:365,70,decision boundary,0.6171,3
+__rq1_kb_stanford__:365,70,the support vector,0.6136,4
+__rq1_kb_stanford__:365,70,decision boundary than,0.5909,5
+__rq1_kb_stanford__:366,70,large margin classifier,0.6689,1
+__rq1_kb_stanford__:366,70,large margin classifiers,0.6629,2
+__rq1_kb_stanford__:366,70,large margin classification,0.6538,3
+__rq1_kb_stanford__:366,70,about large margin,0.6301,4
+__rq1_kb_stanford__:366,70,margin classifiers in,0.6167,5
+__rq1_kb_stanford__:367,70,large margin classifier,0.6393,1
+__rq1_kb_stanford__:367,70,large margin technically,0.602,2
+__rq1_kb_stanford__:367,70,the large margin,0.5897,3
+__rq1_kb_stanford__:367,70,as large margin,0.5793,4
+__rq1_kb_stanford__:367,70,about support vector,0.5763,5
+__rq1_kb_stanford__:368,70,math behind that,0.68,1
+__rq1_kb_stanford__:368,70,that separate reasoning,0.6657,2
+__rq1_kb_stanford__:368,70,large margin classifier,0.6506,3
+__rq1_kb_stanford__:368,70,the optimization problem,0.6312,4
+__rq1_kb_stanford__:368,70,reasoning,0.6259,5
+__rq1_kb_stanford__:369,71,vector inner products,0.6277,1
+__rq1_kb_stanford__:369,71,large margin classification,0.6154,2
+__rq1_kb_stanford__:369,71,large margin classifiers,0.6016,3
+__rq1_kb_stanford__:369,71,margin classification,0.5939,4
+__rq1_kb_stanford__:369,71,vector inner,0.5935,5
+__rq1_kb_stanford__:370,71,computing unit product,0.5966,1
+__rq1_kb_stanford__:370,71,unit product transpose,0.5826,2
+__rq1_kb_stanford__:370,71,take the vector,0.5661,3
+__rq1_kb_stanford__:370,71,the vector onto,0.5577,4
+__rq1_kb_stanford__:370,71,vector and project,0.5555,5
+__rq1_kb_stanford__:371,71,vector inner product,0.6274,1
+__rq1_kb_stanford__:371,71,the support vector,0.6246,2
+__rq1_kb_stanford__:371,71,vector machine optimization,0.6008,3
+__rq1_kb_stanford__:371,71,vector inner products,0.594,4
+__rq1_kb_stanford__:371,71,how vector inner,0.5874,5
+__rq1_kb_stanford__:372,71,theta one squared,0.6199,1
+__rq1_kb_stanford__:372,71,theta two squared,0.6092,2
+__rq1_kb_stanford__:372,71,theta squared so,0.6087,3
+__rq1_kb_stanford__:372,71,half of theta,0.6079,4
+__rq1_kb_stanford__:372,71,two parameters theta,0.6057,5
+__rq1_kb_stanford__:373,71,parameter vector theta,0.6332,1
+__rq1_kb_stanford__:373,71,the parameter vector,0.6214,2
+__rq1_kb_stanford__:373,71,theta transpose and,0.6178,3
+__rq1_kb_stanford__:373,71,that theta transpose,0.6158,4
+__rq1_kb_stanford__:373,71,theta transpose,0.6052,5
+__rq1_kb_stanford__:374,71,parameter vector theta,0.595,1
+__rq1_kb_stanford__:374,71,the support vector,0.5924,2
+__rq1_kb_stanford__:374,71,vector theta,0.5901,3
+__rq1_kb_stanford__:374,71,that theta transpose,0.5886,4
+__rq1_kb_stanford__:374,71,simplification that theta,0.5874,5
+__rq1_kb_stanford__:375,71,the optimization objective,0.6157,1
+__rq1_kb_stanford__:375,71,example onto theta,0.6027,2
+__rq1_kb_stanford__:375,71,optimization,0.5943,3
+__rq1_kb_stanford__:375,71,the optimization,0.5928,4
+__rq1_kb_stanford__:375,71,parameter vector theta,0.5885,5
+__rq1_kb_stanford__:376,71,the decision boundary,0.6054,1
+__rq1_kb_stanford__:376,71,green decision boundary,0.5989,2
+__rq1_kb_stanford__:376,71,vector and theta,0.5874,3
+__rq1_kb_stanford__:376,71,the parameter vector,0.5857,4
+__rq1_kb_stanford__:376,71,decision boundary,0.5837,5
+__rq1_kb_stanford__:377,71,large margin proof,0.6334,1
+__rq1_kb_stanford__:377,71,large margin classifier,0.6137,2
+__rq1_kb_stanford__:377,71,margin proof,0.598,3
+__rq1_kb_stanford__:377,71,margin proof works,0.5897,4
+__rq1_kb_stanford__:377,71,large margin there,0.5841,5
+__rq1_kb_stanford__:378,71,large margin classifier,0.6565,1
+__rq1_kb_stanford__:378,71,large margin separator,0.6309,2
+__rq1_kb_stanford__:378,71,this support vector,0.6113,3
+__rq1_kb_stanford__:378,71,margin classifier in,0.6072,4
+__rq1_kb_stanford__:378,71,support vector machine,0.6031,5
+__rq1_kb_stanford__:379,72,complex polynomial features,0.6123,1
+__rq1_kb_stanford__:379,72,polynomial features,0.5998,2
+__rq1_kb_stanford__:379,72,complex nonlinear classifiers,0.592,3
+__rq1_kb_stanford__:379,72,computing decision boundary,0.5909,4
+__rq1_kb_stanford__:379,72,nonlinear decision boundary,0.5893,5
+__rq1_kb_stanford__:380,72,my new features,0.6127,1
+__rq1_kb_stanford__:380,72,define new features,0.6123,2
+__rq1_kb_stanford__:380,72,my first feature,0.5898,3
+__rq1_kb_stanford__:380,72,features x1,0.5855,4
+__rq1_kb_stanford__:380,72,of features x1,0.5739,5
+__rq1_kb_stanford__:381,72,kernel with similarity,0.616,1
+__rq1_kb_stanford__:381,72,similarity function,0.6125,2
+__rq1_kb_stanford__:381,72,kernel function,0.6118,3
+__rq1_kb_stanford__:381,72,as similarity functions,0.61,4
+__rq1_kb_stanford__:381,72,similarity function is,0.6051,5
+__rq1_kb_stanford__:382,72,measure how similar,0.5975,1
+__rq1_kb_stanford__:382,72,similarity function,0.584,2
+__rq1_kb_stanford__:382,72,the approximation symbol,0.5802,3
+__rq1_kb_stanford__:382,72,features x1,0.5784,4
+__rq1_kb_stanford__:382,72,exponentiation function,0.5774,5
+__rq1_kb_stanford__:383,72,parameter sigma squared,0.6277,1
+__rq1_kb_stanford__:383,72,parameter sigma,0.5862,2
+__rq1_kb_stanford__:383,72,this parameter sigma,0.5827,3
+__rq1_kb_stanford__:383,72,features x1,0.5754,4
+__rq1_kb_stanford__:383,72,set sigma squared,0.5745,5
+__rq1_kb_stanford__:384,72,the feature falls,0.5978,1
+__rq1_kb_stanford__:384,72,feature falls,0.5826,2
+__rq1_kb_stanford__:384,72,learning algorithm,0.5778,3
+__rq1_kb_stanford__:384,72,feature f1 falls,0.5708,4
+__rq1_kb_stanford__:384,72,feature falls away,0.5647,5
+__rq1_kb_stanford__:385,72,boundary would predict,0.5904,1
+__rq1_kb_stanford__:385,72,the kernel function,0.5729,2
+__rq1_kb_stanford__:385,72,predicting positive and,0.5705,3
+__rq1_kb_stanford__:385,72,the decision boundary,0.57,4
+__rq1_kb_stanford__:385,72,decision boundary like,0.5677,5
+__rq1_kb_stanford__:386,72,kernels and how,0.5969,1
+__rq1_kb_stanford__:386,72,features using landmarks,0.5968,2
+__rq1_kb_stanford__:386,72,the support vector,0.5833,3
+__rq1_kb_stanford__:386,72,using landmarks,0.5813,4
+__rq1_kb_stanford__:386,72,support vector machines,0.5774,5
+__rq1_kb_stanford__:387,73,the kernels idea,0.5834,1
+__rq1_kb_stanford__:387,73,training examples with,0.5763,2
+__rq1_kb_stanford__:387,73,landmarks are chosen,0.5728,3
+__rq1_kb_stanford__:387,73,about the kernels,0.5686,4
+__rq1_kb_stanford__:387,73,to put landmarks,0.5645,5
+__rq1_kb_stanford__:388,73,my training examples,0.6079,1
+__rq1_kb_stanford__:388,73,example the features,0.6044,2
+__rq1_kb_stanford__:388,73,the feature vector,0.6003,3
+__rq1_kb_stanford__:388,73,training examples with,0.5918,4
+__rq1_kb_stanford__:388,73,me feature vector,0.5903,5
+__rq1_kb_stanford__:389,73,feature vector,0.6394,1
+__rq1_kb_stanford__:389,73,feature vector so,0.6379,2
+__rq1_kb_stanford__:389,73,feature vector with,0.6294,3
+__rq1_kb_stanford__:389,73,into feature vector,0.6274,4
+__rq1_kb_stanford__:389,73,this feature vector,0.6175,5
+__rq1_kb_stanford__:390,73,parameter vector theta,0.6337,1
+__rq1_kb_stanford__:390,73,the parameter theta,0.6211,2
+__rq1_kb_stanford__:390,73,using theta transpose,0.6197,3
+__rq1_kb_stanford__:390,73,the parameter vector,0.6132,4
+__rq1_kb_stanford__:390,73,theta transpose using,0.6116,5
+__rq1_kb_stanford__:391,73,the support vector,0.6339,1
+__rq1_kb_stanford__:391,73,support vector,0.6112,2
+__rq1_kb_stanford__:391,73,support vector machine,0.6106,3
+__rq1_kb_stanford__:391,73,use support vector,0.6098,4
+__rq1_kb_stanford__:391,73,support vector machines,0.5968,5
+__rq1_kb_stanford__:392,73,regression and kernels,0.6236,1
+__rq1_kb_stanford__:392,73,kernels with logistic,0.6004,2
+__rq1_kb_stanford__:392,73,so using kernels,0.5908,3
+__rq1_kb_stanford__:392,73,using kernels,0.5801,4
+__rq1_kb_stanford__:392,73,using kernels with,0.5799,5
+__rq1_kb_stanford__:393,73,applying support vector,0.6056,1
+__rq1_kb_stanford__:393,73,using support vector,0.5989,2
+__rq1_kb_stanford__:393,73,the support vector,0.5881,3
+__rq1_kb_stanford__:393,73,support vector machine,0.5805,4
+__rq1_kb_stanford__:393,73,support vector,0.5737,5
+__rq1_kb_stanford__:394,73,features vary less,0.6044,1
+__rq1_kb_stanford__:394,73,bias and variance,0.6019,2
+__rq1_kb_stanford__:394,73,my gaussian kernel,0.5926,3
+__rq1_kb_stanford__:394,73,my features vary,0.5891,4
+__rq1_kb_stanford__:394,73,kernel would tend,0.5835,5
+__rq1_kb_stanford__:395,74,own svm optimization,0.6493,1
+__rq1_kb_stanford__:395,74,svm optimization software,0.6454,2
+__rq1_kb_stanford__:395,74,svm optimization,0.6407,3
+__rq1_kb_stanford__:395,74,the svm optimization,0.6353,4
+__rq1_kb_stanford__:395,74,use an svm,0.6351,5
+__rq1_kb_stanford__:396,74,linear kernel,0.628,1
+__rq1_kb_stanford__:396,74,called linear kernel,0.5986,2
+__rq1_kb_stanford__:396,74,term linear kernel,0.5951,3
+__rq1_kb_stanford__:396,74,linear kernel so,0.5862,4
+__rq1_kb_stanford__:396,74,choose gaussian kernel,0.5842,5
+__rq1_kb_stanford__:397,74,use gaussian kernel,0.6737,1
+__rq1_kb_stanford__:397,74,choose gaussian kernel,0.6723,2
+__rq1_kb_stanford__:397,74,kernel gaussian,0.626,3
+__rq1_kb_stanford__:397,74,kernel gaussian kernel,0.62,4
+__rq1_kb_stanford__:397,74,gaussian kernel,0.6189,5
+__rq1_kb_stanford__:398,74,kernel some svm,0.5875,1
+__rq1_kb_stanford__:398,74,common kernel gaussian,0.574,2
+__rq1_kb_stanford__:398,74,kernel gaussian,0.5722,3
+__rq1_kb_stanford__:398,74,the gaussian kernel,0.5714,4
+__rq1_kb_stanford__:398,74,gaussian kernel,0.5706,5
+__rq1_kb_stanford__:399,74,the linear kernel,0.5929,1
+__rq1_kb_stanford__:399,74,linear kernel,0.5763,2
+__rq1_kb_stanford__:399,74,kernels you use,0.5669,3
+__rq1_kb_stanford__:399,74,support vector,0.5657,4
+__rq1_kb_stanford__:399,74,the gaussian kernel,0.5642,5
+__rq1_kb_stanford__:400,74,the polynomial kernel,0.6312,1
+__rq1_kb_stanford__:400,74,polynomial kernel actually,0.6273,2
+__rq1_kb_stanford__:400,74,polynomial kernel,0.6232,3
+__rq1_kb_stanford__:400,74,kernels that you,0.6205,4
+__rq1_kb_stanford__:400,74,polynomial kernel transpose,0.6177,5
+__rq1_kb_stanford__:401,74,the string kernel,0.6372,1
+__rq1_kb_stanford__:401,74,there string kernel,0.6058,2
+__rq1_kb_stanford__:401,74,string kernel,0.6056,3
+__rq1_kb_stanford__:401,74,the histogram kernel,0.5989,4
+__rq1_kb_stanford__:401,74,kernels that you,0.5787,5
+__rq1_kb_stanford__:402,74,the feature vector,0.6194,1
+__rq1_kb_stanford__:402,74,the parameter vector,0.6178,2
+__rq1_kb_stanford__:402,74,logistic regression,0.5978,3
+__rq1_kb_stanford__:402,74,parameter vector theta,0.5939,4
+__rq1_kb_stanford__:402,74,second parameter vector,0.5867,5
+__rq1_kb_stanford__:403,74,with linear kernel,0.6348,1
+__rq1_kb_stanford__:403,74,using gaussian kernel,0.6182,2
+__rq1_kb_stanford__:403,74,logistic regression,0.6166,3
+__rq1_kb_stanford__:403,74,use logistic regression,0.6151,4
+__rq1_kb_stanford__:403,74,svm with linear,0.601,5
+__rq1_kb_stanford__:404,74,svm without kernel,0.6081,1
+__rq1_kb_stanford__:404,74,logistic regression,0.5888,2
+__rq1_kb_stanford__:404,74,logistic regression where,0.5797,3
+__rq1_kb_stanford__:404,74,need logistic regression,0.5768,4
+__rq1_kb_stanford__:404,74,regression or svm,0.576,5
+__rq1_kb_stanford__:405,74,the best algorithm,0.604,1
+__rq1_kb_stanford__:405,74,neural networks svm,0.5998,2
+__rq1_kb_stanford__:405,74,algorithm does matter,0.5911,3
+__rq1_kb_stanford__:405,74,best algorithm,0.5908,4
+__rq1_kb_stanford__:405,74,learning algorithms,0.5906,5
+__rq1_kb_stanford__:406,75,about unsupervised learning,0.6986,1
+__rq1_kb_stanford__:406,75,learn from unlabeled,0.6719,2
+__rq1_kb_stanford__:406,75,unsupervised learning,0.6692,3
+__rq1_kb_stanford__:406,75,unsupervised learning algorithms,0.6683,4
+__rq1_kb_stanford__:406,75,about clustering,0.6662,5
+__rq1_kb_stanford__:407,75,using clustering algorithms,0.7174,1
+__rq1_kb_stanford__:407,75,on using clustering,0.7145,2
+__rq1_kb_stanford__:407,75,maybe clustering algorithm,0.7128,3
+__rq1_kb_stanford__:407,75,using clustering,0.7042,4
+__rq1_kb_stanford__:407,75,clustering algorithms,0.6963,5
+__rq1_kb_stanford__:408,76,means clustering algorithm,0.6806,1
+__rq1_kb_stanford__:408,76,the means clustering,0.6656,2
+__rq1_kb_stanford__:408,76,clustering algorithm,0.6325,3
+__rq1_kb_stanford__:408,76,means clustering,0.6262,4
+__rq1_kb_stanford__:408,76,clustering algorithm here,0.6259,5
+__rq1_kb_stanford__:409,76,the means algorithm,0.6536,1
+__rq1_kb_stanford__:409,76,means algorithm,0.6117,2
+__rq1_kb_stanford__:409,76,move the cluster,0.5818,3
+__rq1_kb_stanford__:409,76,the blue cluster,0.5745,4
+__rq1_kb_stanford__:409,76,the points colored,0.5739,5
+__rq1_kb_stanford__:410,76,cluster assignment step,0.5971,1
+__rq1_kb_stanford__:410,76,cluster assignment,0.5888,2
+__rq1_kb_stanford__:410,76,means algorithm,0.5856,3
+__rq1_kb_stanford__:410,76,clusters we think,0.5754,4
+__rq1_kb_stanford__:410,76,the means algorithm,0.5748,5
+__rq1_kb_stanford__:411,76,my cluster centroids,0.5952,1
+__rq1_kb_stanford__:411,76,say cluster centroid,0.5877,2
+__rq1_kb_stanford__:411,76,minimizing squared distance,0.5739,3
+__rq1_kb_stanford__:411,76,course minimizing squared,0.5733,4
+__rq1_kb_stanford__:411,76,the cluster assignment,0.5701,5
+__rq1_kb_stanford__:412,76,cluster assignment,0.57,1
+__rq1_kb_stanford__:412,76,the cluster assignment,0.5689,2
+__rq1_kb_stanford__:412,76,my cluster centroid,0.5653,3
+__rq1_kb_stanford__:412,76,my cluster centroids,0.564,4
+__rq1_kb_stanford__:412,76,cluster assignment step,0.5602,5
+__rq1_kb_stanford__:413,76,my means clustering,0.6231,1
+__rq1_kb_stanford__:413,76,clustering logarithm,0.5929,2
+__rq1_kb_stanford__:413,76,means clustering logarithm,0.5799,3
+__rq1_kb_stanford__:413,76,means clustering,0.5791,4
+__rq1_kb_stanford__:413,76,clustering,0.5721,5
+__rq1_kb_stanford__:414,76,the means algorithm,0.5786,1
+__rq1_kb_stanford__:414,76,market segmentation,0.558,2
+__rq1_kb_stanford__:414,76,means algorithm,0.5532,3
+__rq1_kb_stanford__:414,76,you can design,0.5421,4
+__rq1_kb_stanford__:414,76,the data into,0.5417,5
+__rq1_kb_stanford__:415,77,an optimization objective,0.6577,1
+__rq1_kb_stanford__:415,77,the optimization objective,0.6486,2
+__rq1_kb_stanford__:415,77,optimization objective is,0.6443,3
+__rq1_kb_stanford__:415,77,optimization objective,0.6295,4
+__rq1_kb_stanford__:415,77,that optimization objective,0.6233,5
+__rq1_kb_stanford__:416,77,means clustering algorithm,0.6366,1
+__rq1_kb_stanford__:416,77,the means clustering,0.6021,2
+__rq1_kb_stanford__:416,77,the optimization objective,0.593,3
+__rq1_kb_stanford__:416,77,clustering algorithm,0.5924,4
+__rq1_kb_stanford__:416,77,means algorithm,0.5815,5
+__rq1_kb_stanford__:417,77,cluster assignment step,0.6132,1
+__rq1_kb_stanford__:417,77,the distortion function,0.6129,2
+__rq1_kb_stanford__:417,77,the cluster assignment,0.6086,3
+__rq1_kb_stanford__:417,77,cluster assignment,0.605,4
+__rq1_kb_stanford__:417,77,distortion function,0.5842,5
+__rq1_kb_stanford__:418,77,trying to optimize,0.5763,1
+__rq1_kb_stanford__:418,77,the distortion function,0.5738,2
+__rq1_kb_stanford__:418,77,means algorithm,0.5584,3
+__rq1_kb_stanford__:418,77,the means algorithm,0.5566,4
+__rq1_kb_stanford__:418,77,algorithm as trying,0.5546,5
+__rq1_kb_stanford__:419,78,to randomly initialize,0.6494,1
+__rq1_kb_stanford__:419,78,randomly initialize the,0.6419,2
+__rq1_kb_stanford__:419,78,randomly initialize,0.6394,3
+__rq1_kb_stanford__:419,78,you randomly initialize,0.6331,4
+__rq1_kb_stanford__:419,78,initialize my cluster,0.6291,5
+__rq1_kb_stanford__:420,78,random initialization,0.6518,1
+__rq1_kb_stanford__:420,78,random initial example,0.6439,2
+__rq1_kb_stanford__:420,78,the random initialization,0.6406,3
+__rq1_kb_stanford__:420,78,can randomly initialize,0.6262,4
+__rq1_kb_stanford__:420,78,randomly initialize the,0.6253,5
+__rq1_kb_stanford__:421,78,in local optima,0.6241,1
+__rq1_kb_stanford__:421,78,to local optima,0.6107,2
+__rq1_kb_stanford__:421,78,bad local optima,0.6089,3
+__rq1_kb_stanford__:421,78,local optima,0.6048,4
+__rq1_kb_stanford__:421,78,these local optima,0.598,5
+__rq1_kb_stanford__:422,78,random initializations,0.6598,1
+__rq1_kb_stanford__:422,78,clusters the initialization,0.6592,2
+__rq1_kb_stanford__:422,78,multiple random initializations,0.6542,3
+__rq1_kb_stanford__:422,78,random initialization,0.6517,4
+__rq1_kb_stanford__:422,78,random intializations,0.6471,5
+__rq1_kb_stanford__:423,78,better clustering,0.7008,1
+__rq1_kb_stanford__:423,78,better clustering of,0.6906,2
+__rq1_kb_stanford__:423,78,much better clustering,0.6734,3
+__rq1_kb_stanford__:423,78,clusters the initialization,0.655,4
+__rq1_kb_stanford__:423,78,clustering,0.6532,5
+__rq1_kb_stanford__:424,79,the clustering algorithm,0.6184,1
+__rq1_kb_stanford__:424,79,choosing how many,0.5991,2
+__rq1_kb_stanford__:424,79,clustering algorithm,0.5952,3
+__rq1_kb_stanford__:424,79,clusters one method,0.5942,4
+__rq1_kb_stanford__:424,79,clusters or how,0.5921,5
+__rq1_kb_stanford__:425,79,the elbow method,0.6736,1
+__rq1_kb_stanford__:425,79,elbow method,0.6508,2
+__rq1_kb_stanford__:425,79,elbow method does,0.6389,3
+__rq1_kb_stanford__:425,79,elbow method then,0.6284,4
+__rq1_kb_stanford__:425,79,using three clusters,0.622,5
+__rq1_kb_stanford__:426,79,the elbow method,0.6341,1
+__rq1_kb_stanford__:426,79,elbow method,0.6121,2
+__rq1_kb_stanford__:426,79,on clustering,0.5938,3
+__rq1_kb_stanford__:426,79,on clustering problem,0.5851,4
+__rq1_kb_stanford__:426,79,elbow method is,0.5774,5
+__rq1_kb_stanford__:427,79,deciding what shirts,0.6465,1
+__rq1_kb_stanford__:427,79,shirt sizes or,0.6269,2
+__rq1_kb_stanford__:427,79,like shirt sizes,0.6119,3
+__rq1_kb_stanford__:427,79,five shirt sizes,0.6059,4
+__rq1_kb_stanford__:427,79,shirt sizes,0.6059,5
+__rq1_kb_stanford__:428,79,clusters to use,0.5997,1
+__rq1_kb_stanford__:428,79,compression to choose,0.5844,2
+__rq1_kb_stanford__:428,79,clusters so how,0.5807,3
+__rq1_kb_stanford__:428,79,for image compression,0.5785,4
+__rq1_kb_stanford__:428,79,want to compress,0.5726,5
+__rq1_kb_stanford__:429,80,dimensionality reduction,0.6606,1
+__rq1_kb_stanford__:429,80,problem called dimensionality,0.6575,2
+__rq1_kb_stanford__:429,80,do dimensionality reduction,0.6426,3
+__rq1_kb_stanford__:429,80,called dimensionality reduction,0.6424,4
+__rq1_kb_stanford__:429,80,dimensionality,0.6202,5
+__rq1_kb_stanford__:430,80,reducing the dimension,0.6492,1
+__rq1_kb_stanford__:430,80,reduce the dimension,0.6191,2
+__rq1_kb_stanford__:430,80,from dimensions down,0.6118,3
+__rq1_kb_stanford__:430,80,dimensions that reduces,0.6093,4
+__rq1_kb_stanford__:430,80,data from dimensions,0.5994,5
+__rq1_kb_stanford__:431,80,reducing data,0.6041,1
+__rq1_kb_stanford__:431,80,of reducing data,0.5954,2
+__rq1_kb_stanford__:431,80,reducing data from,0.5894,3
+__rq1_kb_stanford__:431,80,data from 2d,0.5879,4
+__rq1_kb_stanford__:431,80,training examples onto,0.5863,5
+__rq1_kb_stanford__:432,80,3d to 2d,0.63,1
+__rq1_kb_stanford__:432,80,dimensionality reduction,0.6139,2
+__rq1_kb_stanford__:432,80,two dimensional 2d,0.6084,3
+__rq1_kb_stanford__:432,80,two dimensional plane,0.6061,4
+__rq1_kb_stanford__:432,80,2d to 1d,0.6042,5
+__rq1_kb_stanford__:433,80,two dimensional data,0.6522,1
+__rq1_kb_stanford__:433,80,the 2d data,0.6508,2
+__rq1_kb_stanford__:433,80,one dimensional data,0.6416,3
+__rq1_kb_stanford__:433,80,2d data,0.6325,4
+__rq1_kb_stanford__:433,80,dimensional data then,0.6184,5
+__rq1_kb_stanford__:434,80,learning algorithms run,0.72,1
+__rq1_kb_stanford__:434,80,learning algorithms,0.6847,2
+__rq1_kb_stanford__:434,80,later video,0.6749,3
+__rq1_kb_stanford__:434,80,algorithms run,0.6747,4
+__rq1_kb_stanford__:434,80,algorithms run much,0.6627,5
+__rq1_kb_stanford__:435,81,visualizing the data,0.6816,1
+__rq1_kb_stanford__:435,81,using dimensionality reduction,0.6725,2
+__rq1_kb_stanford__:435,81,data using dimensionality,0.671,3
+__rq1_kb_stanford__:435,81,dimensionality reduction,0.6624,4
+__rq1_kb_stanford__:435,81,about dimensionality reduction,0.6622,5
+__rq1_kb_stanford__:436,81,dimensional plot,0.5812,1
+__rq1_kb_stanford__:436,81,dimensionality reduction,0.5787,2
+__rq1_kb_stanford__:436,81,dimensionality reduction algorithms,0.5772,3
+__rq1_kb_stanford__:436,81,two main dimensions,0.5768,4
+__rq1_kb_stanford__:436,81,dimensions to 2d,0.5759,5
+__rq1_kb_stanford__:437,81,dimensionality reduction,0.6204,1
+__rq1_kb_stanford__:437,81,use dimensionality reduction,0.6175,2
+__rq1_kb_stanford__:437,81,dimensionality reduction in,0.6126,3
+__rq1_kb_stanford__:437,81,compressing the data,0.6045,4
+__rq1_kb_stanford__:437,81,two main dimensions,0.5997,5
+__rq1_kb_stanford__:438,82,dimensionality reduction,0.6051,1
+__rq1_kb_stanford__:438,82,analysis or pca,0.5945,2
+__rq1_kb_stanford__:438,82,commonly used algorithm,0.5943,3
+__rq1_kb_stanford__:438,82,project the data,0.5842,4
+__rq1_kb_stanford__:438,82,principle components analysis,0.5749,5
+__rq1_kb_stanford__:439,82,projecting my data,0.6155,1
+__rq1_kb_stanford__:439,82,reducing data,0.5875,2
+__rq1_kb_stanford__:439,82,of reducing data,0.5829,3
+__rq1_kb_stanford__:439,82,project the data,0.5825,4
+__rq1_kb_stanford__:439,82,reducing data from,0.5665,5
+__rq1_kb_stanford__:440,82,projecting my data,0.6399,1
+__rq1_kb_stanford__:440,82,finding 2d plane,0.6297,2
+__rq1_kb_stanford__:440,82,finding dimensional surface,0.6179,3
+__rq1_kb_stanford__:440,82,project the data,0.6165,4
+__rq1_kb_stanford__:440,82,dimensional data,0.6071,5
+__rq1_kb_stanford__:441,82,doing linear regression,0.6025,1
+__rq1_kb_stanford__:441,82,linear regression what,0.5813,2
+__rq1_kb_stanford__:441,82,doing linear,0.5803,3
+__rq1_kb_stanford__:441,82,linear regression there,0.5774,4
+__rq1_kb_stanford__:441,82,explaining pca,0.5677,5
+__rq1_kb_stanford__:442,82,different algorithms,0.5706,1
+__rq1_kb_stanford__:442,82,very different algorithms,0.5658,2
+__rq1_kb_stanford__:442,82,three dimensional data,0.5612,3
+__rq1_kb_stanford__:442,82,squared projection,0.5594,4
+__rq1_kb_stanford__:442,82,different algorithms so,0.5568,5
+__rq1_kb_stanford__:443,83,perform feature scaling,0.6209,1
+__rq1_kb_stanford__:443,83,the pca algorithm,0.618,2
+__rq1_kb_stanford__:443,83,feature scaling,0.6146,3
+__rq1_kb_stanford__:443,83,components analysis algorithm,0.6116,4
+__rq1_kb_stanford__:443,83,feature scaling process,0.6089,5
+__rq1_kb_stanford__:444,83,reduction from 2d,0.6231,1
+__rq1_kb_stanford__:444,83,reducing the dimension,0.6057,2
+__rq1_kb_stanford__:444,83,data from 2d,0.6044,3
+__rq1_kb_stanford__:444,83,one dimensional vector,0.5966,4
+__rq1_kb_stanford__:444,83,data from dimensional,0.5956,5
+__rq1_kb_stanford__:445,83,compute something,0.6015,1
+__rq1_kb_stanford__:445,83,first compute something,0.5856,2
+__rq1_kb_stanford__:445,83,you compute,0.5812,3
+__rq1_kb_stanford__:445,83,ways to compute,0.5771,4
+__rq1_kb_stanford__:445,83,compute something called,0.5765,5
+__rq1_kb_stanford__:446,83,covariance matrix sigma,0.5981,1
+__rq1_kb_stanford__:446,83,svd and functions,0.5856,2
+__rq1_kb_stanford__:446,83,the svd function,0.5764,3
+__rq1_kb_stanford__:446,83,matrix sigma so,0.5715,4
+__rq1_kb_stanford__:446,83,matrix sigma it,0.5661,5
+__rq1_kb_stanford__:447,83,by matrix 1xn,0.6171,1
+__rq1_kb_stanford__:447,83,an nxn matrix,0.6149,2
+__rq1_kb_stanford__:447,83,svd numerical linear,0.6084,3
+__rq1_kb_stanford__:447,83,the svd outputs,0.5948,4
+__rq1_kb_stanford__:447,83,nxn matrix,0.5883,5
+__rq1_kb_stanford__:448,83,matrix transpose times,0.5913,1
+__rq1_kb_stanford__:448,83,matrix transpose,0.5733,2
+__rq1_kb_stanford__:448,83,the pca algorithm,0.572,3
+__rq1_kb_stanford__:448,83,reduce matrix transpose,0.5614,4
+__rq1_kb_stanford__:448,83,this covariance matrix,0.5567,5
+__rq1_kb_stanford__:449,83,vectorizing implementation,0.6675,1
+__rq1_kb_stanford__:449,83,correct vectorizing implementation,0.6641,2
+__rq1_kb_stanford__:449,83,vectorize implementation of,0.6281,3
+__rq1_kb_stanford__:449,83,the vectorize implementation,0.6237,4
+__rq1_kb_stanford__:449,83,vectorizing implementation you,0.6213,5
+__rq1_kb_stanford__:450,83,square projection error,0.6684,1
+__rq1_kb_stanford__:450,83,square projection,0.6279,2
+__rq1_kb_stanford__:450,83,minimizing this square,0.6218,3
+__rq1_kb_stanford__:450,83,this square projection,0.6186,4
+__rq1_kb_stanford__:450,83,to square projection,0.5995,5
+__rq1_kb_stanford__:451,84,compressed representation back,0.616,1
+__rq1_kb_stanford__:451,84,the pca algorithm,0.6104,2
+__rq1_kb_stanford__:451,84,compression algorithm there,0.6073,3
+__rq1_kb_stanford__:451,84,compression algorithm,0.6004,4
+__rq1_kb_stanford__:451,84,pca as compression,0.5852,5
+__rq1_kb_stanford__:452,84,lower dimensional representation,0.6015,1
+__rq1_kb_stanford__:452,84,dimensional representation back,0.5973,2
+__rq1_kb_stanford__:452,84,low dimensional representation,0.5871,3
+__rq1_kb_stanford__:452,84,back an approximation,0.5799,4
+__rq1_kb_stanford__:452,84,and apply pca,0.5766,5
+__rq1_kb_stanford__:453,85,the pca algorithm,0.5895,1
+__rq1_kb_stanford__:453,85,parameter for pca,0.5699,2
+__rq1_kb_stanford__:453,85,pca algorithm,0.5688,3
+__rq1_kb_stanford__:453,85,average squared projection,0.5608,4
+__rq1_kb_stanford__:453,85,pca algorithm we,0.5583,5
+__rq1_kb_stanford__:454,85,99 of variance,0.6112,1
+__rq1_kb_stanford__:454,85,variance or 95,0.5966,2
+__rq1_kb_stanford__:454,85,retain 99,0.5893,3
+__rq1_kb_stanford__:454,85,retain 99 of,0.5847,4
+__rq1_kb_stanford__:454,85,variance is retained,0.5824,5
+__rq1_kb_stanford__:455,85,variance is retained,0.5703,1
+__rq1_kb_stanford__:455,85,variance so how,0.5685,2
+__rq1_kb_stanford__:455,85,compress the data,0.5603,3
+__rq1_kb_stanford__:455,85,covariance matrix,0.5555,4
+__rq1_kb_stanford__:455,85,the covariance matrix,0.5532,5
+__rq1_kb_stanford__:456,85,so just compute,0.5522,1
+__rq1_kb_stanford__:456,85,sum from one,0.5359,2
+__rq1_kb_stanford__:456,85,compute the numerator,0.5226,3
+__rq1_kb_stanford__:456,85,just compute the,0.5224,4
+__rq1_kb_stanford__:456,85,just compute,0.5224,5
+__rq1_kb_stanford__:457,85,run svd once,0.5791,1
+__rq1_kb_stanford__:457,85,call svd once,0.5674,2
+__rq1_kb_stanford__:457,85,svd once,0.5544,3
+__rq1_kb_stanford__:457,85,the svd function,0.5536,4
+__rq1_kb_stanford__:457,85,just run svd,0.5524,5
+__rq1_kb_stanford__:458,85,compressing the data,0.6078,1
+__rq1_kb_stanford__:458,85,thousand dimensional data,0.6069,2
+__rq1_kb_stanford__:458,85,choosing what dimension,0.6025,3
+__rq1_kb_stanford__:458,85,high dimensional data,0.5967,4
+__rq1_kb_stanford__:458,85,dimensional data very,0.5943,5
+__rq1_kb_stanford__:459,86,speed up learning,0.6294,1
+__rq1_kb_stanford__:459,86,your learning algorithm,0.6149,2
+__rq1_kb_stanford__:459,86,learning algorithm speed,0.6148,3
+__rq1_kb_stanford__:459,86,algorithm speed up,0.6134,4
+__rq1_kb_stanford__:459,86,learning algorithm,0.611,5
+__rq1_kb_stanford__:460,86,mapping that pca,0.6014,1
+__rq1_kb_stanford__:460,86,reduced dimension training,0.595,2
+__rq1_kb_stanford__:460,86,reduced dimension representation,0.5886,3
+__rq1_kb_stanford__:460,86,lower dimensional representation,0.5836,4
+__rq1_kb_stanford__:460,86,fitting our parameters,0.5649,5
+__rq1_kb_stanford__:461,86,reducing the data,0.5904,1
+__rq1_kb_stanford__:461,86,our learning algorithm,0.5763,2
+__rq1_kb_stanford__:461,86,fitting our parameters,0.5702,3
+__rq1_kb_stanford__:461,86,lower dimensional data,0.5583,4
+__rq1_kb_stanford__:461,86,this learning algorithm,0.5565,5
+__rq1_kb_stanford__:462,86,of using pca,0.5741,1
+__rq1_kb_stanford__:462,86,using pca,0.5688,2
+__rq1_kb_stanford__:462,86,to use pca,0.5578,3
+__rq1_kb_stanford__:462,86,using pca to,0.5491,4
+__rq1_kb_stanford__:462,86,use pca,0.5468,5
+__rq1_kb_stanford__:463,86,preventing over fitting,0.6204,1
+__rq1_kb_stanford__:463,86,okay using pca,0.6075,2
+__rq1_kb_stanford__:463,86,using regularization,0.602,3
+__rq1_kb_stanford__:463,86,to use regularization,0.5983,4
+__rq1_kb_stanford__:463,86,over fitting,0.5917,5
+__rq1_kb_stanford__:464,86,before you implement,0.6057,1
+__rq1_kb_stanford__:464,86,then implement pca,0.6055,2
+__rq1_kb_stanford__:464,86,you implement pca,0.6007,3
+__rq1_kb_stanford__:464,86,before using pca,0.599,4
+__rq1_kb_stanford__:464,86,implement pca before,0.5987,5
+__rq1_kb_stanford__:465,86,using pca,0.6087,1
+__rq1_kb_stanford__:465,86,incredibly useful algorithm,0.6046,2
+__rq1_kb_stanford__:465,86,pca and use,0.6016,3
+__rq1_kb_stanford__:465,86,useful algorithm when,0.6009,4
+__rq1_kb_stanford__:465,86,useful algorithm,0.5904,5
+__rq1_kb_stanford__:466,87,anomaly detection problem,0.6945,1
+__rq1_kb_stanford__:466,87,anomaly detection,0.6913,2
+__rq1_kb_stanford__:466,87,is anomaly detection,0.6733,3
+__rq1_kb_stanford__:466,87,the anomaly detection,0.6668,4
+__rq1_kb_stanford__:466,87,called anomaly detection,0.6599,5
+__rq1_kb_stanford__:467,87,anomaly detection problem,0.6375,1
+__rq1_kb_stanford__:467,87,anomaly detection,0.6305,2
+__rq1_kb_stanford__:467,87,the anomaly detection,0.6148,3
+__rq1_kb_stanford__:467,87,test is anomalous,0.5855,4
+__rq1_kb_stanford__:467,87,an anomaly whereas,0.578,5
+__rq1_kb_stanford__:468,87,anomaly detection,0.6587,1
+__rq1_kb_stanford__:468,87,anomaly detection perhaps,0.6484,2
+__rq1_kb_stanford__:468,87,anomaly detection is,0.6358,3
+__rq1_kb_stanford__:468,87,of anomaly detection,0.6331,4
+__rq1_kb_stanford__:468,87,find unusual users,0.6136,5
+__rq1_kb_stanford__:469,87,anomaly detection,0.7103,1
+__rq1_kb_stanford__:469,87,anomaly detection in,0.7063,2
+__rq1_kb_stanford__:469,87,anomaly detection algorithm,0.6868,3
+__rq1_kb_stanford__:469,87,an anomaly detection,0.6817,4
+__rq1_kb_stanford__:469,87,anomaly detection is,0.68,5
+__rq1_kb_stanford__:470,88,the normal distribution,0.6575,1
+__rq1_kb_stanford__:470,88,the gaussian distribution,0.639,2
+__rq1_kb_stanford__:470,88,distribution or normal,0.6209,3
+__rq1_kb_stanford__:470,88,normal distribution then,0.6202,4
+__rq1_kb_stanford__:470,88,normal distribution,0.6194,5
+__rq1_kb_stanford__:471,88,the gaussian distribution,0.6421,1
+__rq1_kb_stanford__:471,88,gaussian probability density,0.6379,2
+__rq1_kb_stanford__:471,88,gaussian distribution,0.6243,3
+__rq1_kb_stanford__:471,88,gaussian probability,0.6206,4
+__rq1_kb_stanford__:471,88,have gaussian distribution,0.6094,5
+__rq1_kb_stanford__:472,88,variance parameter sigma,0.6225,1
+__rq1_kb_stanford__:472,88,the sigma parameter,0.6063,2
+__rq1_kb_stanford__:472,88,the gaussian distribution,0.6028,3
+__rq1_kb_stanford__:472,88,gaussian distribution,0.5982,4
+__rq1_kb_stanford__:472,88,parameter estimation problem,0.5912,5
+__rq1_kb_stanford__:473,88,estimating the parameters,0.6369,1
+__rq1_kb_stanford__:473,88,parameter estimation problem,0.6276,2
+__rq1_kb_stanford__:473,88,the parameter estimation,0.6143,3
+__rq1_kb_stanford__:473,88,parameter estimation,0.6096,4
+__rq1_kb_stanford__:473,88,some parameter mu,0.608,5
+__rq1_kb_stanford__:474,88,variance gonna estimate,0.607,1
+__rq1_kb_stanford__:474,88,the variance is,0.5748,2
+__rq1_kb_stanford__:474,88,variance is,0.5583,3
+__rq1_kb_stanford__:474,88,the parameters mu,0.5526,4
+__rq1_kb_stanford__:474,88,well the variance,0.5513,5
+__rq1_kb_stanford__:475,88,the gaussian distribution,0.5915,1
+__rq1_kb_stanford__:475,88,distribution with unknown,0.5755,2
+__rq1_kb_stanford__:475,88,gaussian distribution looks,0.5717,3
+__rq1_kb_stanford__:475,88,gaussian distribution,0.5706,4
+__rq1_kb_stanford__:475,88,gaussian distribution with,0.5667,5
+__rq1_kb_stanford__:476,89,anomaly detection algorithm,0.7054,1
+__rq1_kb_stanford__:476,89,anomaly detection,0.691,2
+__rq1_kb_stanford__:476,89,an anomaly detection,0.6577,3
+__rq1_kb_stanford__:476,89,anomaly detection is,0.6413,4
+__rq1_kb_stanford__:476,89,develop an anomaly,0.594,5
+__rq1_kb_stanford__:477,89,problem of estimating,0.5701,1
+__rq1_kb_stanford__:477,89,the summation notation,0.564,2
+__rq1_kb_stanford__:477,89,x1 through xn,0.557,3
+__rq1_kb_stanford__:477,89,like summation,0.5504,4
+__rq1_kb_stanford__:477,89,summation notation,0.5468,5
+__rq1_kb_stanford__:478,89,anomaly detection algorithm,0.6978,1
+__rq1_kb_stanford__:478,89,anomaly detection,0.6844,2
+__rq1_kb_stanford__:478,89,our anomaly detection,0.6705,3
+__rq1_kb_stanford__:478,89,to estimate mu,0.6002,4
+__rq1_kb_stanford__:478,89,mu to estimate,0.5974,5
+__rq1_kb_stanford__:479,89,mu then vectorized,0.6283,1
+__rq1_kb_stanford__:479,89,vector so mu,0.6062,2
+__rq1_kb_stanford__:479,89,with vectorized formula,0.6056,3
+__rq1_kb_stanford__:479,89,mu as vector,0.6051,4
+__rq1_kb_stanford__:479,89,vectors that estimates,0.6001,5
+__rq1_kb_stanford__:480,89,sigma squared of,0.6059,1
+__rq1_kb_stanford__:480,89,and sigma squared,0.5888,2
+__rq1_kb_stanford__:480,89,sigma squared and,0.5856,3
+__rq1_kb_stanford__:480,89,sigma squared times,0.5844,4
+__rq1_kb_stanford__:480,89,so sigma squared,0.581,5
+__rq1_kb_stanford__:481,89,anomaly detection,0.5967,1
+__rq1_kb_stanford__:481,89,anomaly detection algorithm,0.5949,2
+__rq1_kb_stanford__:481,89,example x2 test,0.5894,3
+__rq1_kb_stanford__:481,89,an anomaly detection,0.5803,4
+__rq1_kb_stanford__:481,89,of x2 test,0.5615,5
+__rq1_kb_stanford__:482,89,into this algorithm,0.6429,1
+__rq1_kb_stanford__:482,89,deeper into this,0.6413,2
+__rq1_kb_stanford__:482,89,will delve deeper,0.6379,3
+__rq1_kb_stanford__:482,89,this algorithm and,0.6313,4
+__rq1_kb_stanford__:482,89,delve deeper into,0.6168,5
+__rq1_kb_stanford__:483,90,anomaly detection algorithm,0.6673,1
+__rq1_kb_stanford__:483,90,anomaly detection,0.6625,2
+__rq1_kb_stanford__:483,90,evaluating an anomaly,0.6611,3
+__rq1_kb_stanford__:483,90,evaluate an anomaly,0.6435,4
+__rq1_kb_stanford__:483,90,treating anomaly detection,0.6375,5
+__rq1_kb_stanford__:484,90,evaluating an anomaly,0.6327,1
+__rq1_kb_stanford__:484,90,anomalous engines as,0.631,2
+__rq1_kb_stanford__:484,90,anomalous engines,0.6285,3
+__rq1_kb_stanford__:484,90,anomalous engines and,0.6263,4
+__rq1_kb_stanford__:484,90,anomaly detection,0.626,5
+__rq1_kb_stanford__:485,90,anomaly detection,0.5956,1
+__rq1_kb_stanford__:485,90,anomaly detection algorithm,0.5933,2
+__rq1_kb_stanford__:485,90,anomalous engines,0.5767,3
+__rq1_kb_stanford__:485,90,anomalous engines as,0.5753,4
+__rq1_kb_stanford__:485,90,the anomaly detection,0.5704,5
+__rq1_kb_stanford__:486,90,cross validation sets,0.6047,1
+__rq1_kb_stanford__:486,90,cross validation set,0.6027,2
+__rq1_kb_stanford__:486,90,cross validation,0.5972,3
+__rq1_kb_stanford__:486,90,training cross validation,0.5962,4
+__rq1_kb_stanford__:486,90,good machine learning,0.5891,5
+__rq1_kb_stanford__:487,90,anomaly detection algorithm,0.6531,1
+__rq1_kb_stanford__:487,90,anomaly detection,0.6368,2
+__rq1_kb_stanford__:487,90,anomaly detention algorithm,0.6175,3
+__rq1_kb_stanford__:487,90,an anomaly detection,0.6061,4
+__rq1_kb_stanford__:487,90,my anomaly detection,0.604,5
+__rq1_kb_stanford__:488,90,anomaly detection algorithm,0.6347,1
+__rq1_kb_stanford__:488,90,anomaly detection,0.6192,2
+__rq1_kb_stanford__:488,90,evaluate an anomaly,0.6187,3
+__rq1_kb_stanford__:488,90,the anomaly detection,0.5984,4
+__rq1_kb_stanford__:488,90,an anomaly detection,0.5864,5
+__rq1_kb_stanford__:489,90,using supervised learning,0.6215,1
+__rq1_kb_stanford__:489,90,evaluate an algorithm,0.6059,2
+__rq1_kb_stanford__:489,90,evaluate an anomaly,0.6031,3
+__rq1_kb_stanford__:489,90,evaluate the algorithm,0.5974,4
+__rq1_kb_stanford__:489,90,anomaly detection,0.5934,5
+__rq1_kb_stanford__:490,90,ed learning instead,0.832,1
+__rq1_kb_stanford__:490,90,learning instead and,0.7723,2
+__rq1_kb_stanford__:490,90,learning instead,0.7486,3
+__rq1_kb_stanford__:490,90,ed learning,0.6856,4
+__rq1_kb_stanford__:490,90,instead and what,0.637,5
+__rq1_kb_stanford__:491,91,anomaly detection versus,0.6527,1
+__rq1_kb_stanford__:491,91,use anomaly detection,0.6127,2
+__rq1_kb_stanford__:491,91,evaluating an anomaly,0.6116,3
+__rq1_kb_stanford__:491,91,anomaly detection algorithm,0.6109,4
+__rq1_kb_stanford__:491,91,anomaly detection,0.6104,5
+__rq1_kb_stanford__:492,91,about anomaly detection,0.6125,1
+__rq1_kb_stanford__:492,91,anomaly detection algorithm,0.604,2
+__rq1_kb_stanford__:492,91,anomaly detection,0.6024,3
+__rq1_kb_stanford__:492,91,anomaly detection applications,0.6009,4
+__rq1_kb_stanford__:492,91,algorithm to learn,0.5791,5
+__rq1_kb_stanford__:493,91,anomaly detection versus,0.6361,1
+__rq1_kb_stanford__:493,91,versus supervised learning,0.6247,2
+__rq1_kb_stanford__:493,91,algorithm to learn,0.6181,3
+__rq1_kb_stanford__:493,91,supervised learning algorithm,0.6167,4
+__rq1_kb_stanford__:493,91,supervised learning,0.613,5
+__rq1_kb_stanford__:494,91,supervised learning,0.6124,1
+__rq1_kb_stanford__:494,91,anomaly detection,0.6085,2
+__rq1_kb_stanford__:494,91,supervised learning algorithm,0.6024,3
+__rq1_kb_stanford__:494,91,than supervised learning,0.5977,4
+__rq1_kb_stanford__:494,91,anomaly detection problem,0.5973,5
+__rq1_kb_stanford__:495,92,applying anomaly detection,0.6698,1
+__rq1_kb_stanford__:495,92,anomaly detection algorithm,0.6676,2
+__rq1_kb_stanford__:495,92,anomaly detection,0.6411,3
+__rq1_kb_stanford__:495,92,applying anomaly,0.6228,4
+__rq1_kb_stanford__:495,92,the anomaly detection,0.6204,5
+__rq1_kb_stanford__:496,92,taking log transform,0.6224,1
+__rq1_kb_stanford__:496,92,look more gaussian,0.6173,2
+__rq1_kb_stanford__:496,92,log transform some,0.6138,3
+__rq1_kb_stanford__:496,92,data more gaussian,0.6118,4
+__rq1_kb_stanford__:496,92,look as gaussian,0.5998,5
+__rq1_kb_stanford__:497,92,you plot histogram,0.61,1
+__rq1_kb_stanford__:497,92,histogram by default,0.6003,2
+__rq1_kb_stanford__:497,92,look more gaussian,0.5909,3
+__rq1_kb_stanford__:497,92,looks more gaussian,0.5818,4
+__rq1_kb_stanford__:497,92,histogram with,0.5814,5
+__rq1_kb_stanford__:498,92,anomaly detection algorithm,0.6878,1
+__rq1_kb_stanford__:498,92,anomaly detection,0.6783,2
+__rq1_kb_stanford__:498,92,in anomaly detection,0.6553,3
+__rq1_kb_stanford__:498,92,an anomaly detection,0.6457,4
+__rq1_kb_stanford__:498,92,anomaly detection we,0.6226,5
+__rq1_kb_stanford__:499,92,anomaly detection,0.6934,1
+__rq1_kb_stanford__:499,92,anomaly detection algorithm,0.6757,2
+__rq1_kb_stanford__:499,92,my anomaly detection,0.6704,3
+__rq1_kb_stanford__:499,92,for anomaly detection,0.64,4
+__rq1_kb_stanford__:499,92,anomaly detection so,0.6267,5
+__rq1_kb_stanford__:500,92,anomaly detection,0.6562,1
+__rq1_kb_stanford__:500,92,about choosing features,0.6477,2
+__rq1_kb_stanford__:500,92,choosing features,0.6376,3
+__rq1_kb_stanford__:500,92,choosing features is,0.6267,4
+__rq1_kb_stanford__:500,92,your anomaly detection,0.6235,5
+__rq1_kb_stanford__:501,92,to capture anomalies,0.6486,1
+__rq1_kb_stanford__:501,92,anomaly detection algorithm,0.6428,2
+__rq1_kb_stanford__:501,92,anomaly detection,0.6382,3
+__rq1_kb_stanford__:501,92,creating features,0.6199,4
+__rq1_kb_stanford__:501,92,creating features like,0.6154,5
+__rq1_kb_stanford__:502,93,anomaly detection algorithm,0.6727,1
+__rq1_kb_stanford__:502,93,anomaly detection,0.6685,2
+__rq1_kb_stanford__:502,93,the anomaly detection,0.6434,3
+__rq1_kb_stanford__:502,93,catch some anomalies,0.6049,4
+__rq1_kb_stanford__:502,93,some anomalies,0.5917,5
+__rq1_kb_stanford__:503,93,anomaly detection,0.6373,1
+__rq1_kb_stanford__:503,93,anomaly detection algorithm,0.6366,2
+__rq1_kb_stanford__:503,93,an anomaly detection,0.6337,3
+__rq1_kb_stanford__:503,93,the cpu load,0.6329,4
+__rq1_kb_stanford__:503,93,our anomaly detection,0.6235,5
+__rq1_kb_stanford__:504,93,anomaly detection algorithm,0.6226,1
+__rq1_kb_stanford__:504,93,anomaly detection,0.6046,2
+__rq1_kb_stanford__:504,93,the anomaly detection,0.6009,3
+__rq1_kb_stanford__:504,93,matrix called covariance,0.5823,4
+__rq1_kb_stanford__:504,93,the multivariate normal,0.5759,5
+__rq1_kb_stanford__:505,93,gaussian distributions so,0.5518,1
+__rq1_kb_stanford__:505,93,probability of x1,0.5474,2
+__rq1_kb_stanford__:505,93,this gaussian distribution,0.5447,3
+__rq1_kb_stanford__:505,93,multivariate gaussian distributions,0.5414,4
+__rq1_kb_stanford__:505,93,gaussian distributions,0.5392,5
+__rq1_kb_stanford__:506,93,say sigma shrinks,0.6427,1
+__rq1_kb_stanford__:506,93,like shrinking sigma,0.638,2
+__rq1_kb_stanford__:506,93,shrink the variance,0.6284,3
+__rq1_kb_stanford__:506,93,so the variance,0.6204,4
+__rq1_kb_stanford__:506,93,shrinking sigma,0.6184,5
+__rq1_kb_stanford__:507,93,multivariate gaussian distribution,0.5703,1
+__rq1_kb_stanford__:507,93,gaussian distribution,0.5701,2
+__rq1_kb_stanford__:507,93,get gaussian distribution,0.5664,3
+__rq1_kb_stanford__:507,93,covariance matrix,0.5526,4
+__rq1_kb_stanford__:507,93,gaussian distribution is,0.5524,5
+__rq1_kb_stanford__:508,93,multivariate gaussian distribution,0.6037,1
+__rq1_kb_stanford__:508,93,varying the covariance,0.5805,2
+__rq1_kb_stanford__:508,93,different distributions,0.5695,3
+__rq1_kb_stanford__:508,93,probability distributions,0.5665,4
+__rq1_kb_stanford__:508,93,this multivariate gaussian,0.5652,5
+__rq1_kb_stanford__:509,94,anomaly detection algorithm,0.6209,1
+__rq1_kb_stanford__:509,94,different anomaly detection,0.61,2
+__rq1_kb_stanford__:509,94,anomaly detection,0.5999,3
+__rq1_kb_stanford__:509,94,parameter estimation,0.584,4
+__rq1_kb_stanford__:509,94,the parameter estimation,0.5778,5
+__rq1_kb_stanford__:510,94,of multivariate gaussian,0.5857,1
+__rq1_kb_stanford__:510,94,with gaussian distribution,0.5749,2
+__rq1_kb_stanford__:510,94,of gaussian distributions,0.5645,3
+__rq1_kb_stanford__:510,94,given new example,0.5635,4
+__rq1_kb_stanford__:510,94,multivariate gaussian distribution,0.5587,5
+__rq1_kb_stanford__:511,94,having gaussian distributions,0.6288,1
+__rq1_kb_stanford__:511,94,with multivariate gaussian,0.6131,2
+__rq1_kb_stanford__:511,94,of multivariate gaussian,0.6032,3
+__rq1_kb_stanford__:511,94,using multivariate gaussian,0.5956,4
+__rq1_kb_stanford__:511,94,gaussian distributions,0.5938,5
+__rq1_kb_stanford__:512,94,having gaussian distributions,0.571,1
+__rq1_kb_stanford__:512,94,multivariate gaussian model,0.5604,2
+__rq1_kb_stanford__:512,94,multivariate gaussian distribution,0.5517,3
+__rq1_kb_stanford__:512,94,gaussian distributions,0.544,4
+__rq1_kb_stanford__:512,94,model will usually,0.5431,5
+__rq1_kb_stanford__:513,94,multivariate gaussian model,0.5859,1
+__rq1_kb_stanford__:513,94,the multivariate gaussian,0.5735,2
+__rq1_kb_stanford__:513,94,multivariate gaussian,0.5708,3
+__rq1_kb_stanford__:513,94,use the multivariate,0.5531,4
+__rq1_kb_stanford__:513,94,covariance matrix sigma,0.5496,5
+__rq1_kb_stanford__:514,94,covariance matrix,0.5967,1
+__rq1_kb_stanford__:514,94,the covariance matrix,0.5831,2
+__rq1_kb_stanford__:514,94,covariance matrix sigma,0.5817,3
+__rq1_kb_stanford__:514,94,this covariance matrix,0.5698,4
+__rq1_kb_stanford__:514,94,squared parameters,0.565,5
+__rq1_kb_stanford__:515,94,for redundant features,0.5929,1
+__rq1_kb_stanford__:515,94,redundant features duplicated,0.5921,2
+__rq1_kb_stanford__:515,94,anomaly detection,0.5863,3
+__rq1_kb_stanford__:515,94,redundant features,0.5834,4
+__rq1_kb_stanford__:515,94,anomaly detection with,0.5821,5
+__rq1_kb_stanford__:516,95,about recommender systems,0.7168,1
+__rq1_kb_stanford__:516,95,recommender systems there,0.7065,2
+__rq1_kb_stanford__:516,95,recommender systems,0.701,3
+__rq1_kb_stanford__:516,95,better recommender systems,0.6922,4
+__rq1_kb_stanford__:516,95,recommender systems actually,0.6813,5
+__rq1_kb_stanford__:517,95,about recommender systems,0.6825,1
+__rq1_kb_stanford__:517,95,the recommender systems,0.6721,2
+__rq1_kb_stanford__:517,95,the recommender system,0.6695,3
+__rq1_kb_stanford__:517,95,recommender systems,0.6679,4
+__rq1_kb_stanford__:517,95,recommender system,0.6537,5
+__rq1_kb_stanford__:518,95,ratings to,0.5491,1
+__rq1_kb_stanford__:518,95,ratings,0.5486,2
+__rq1_kb_stanford__:518,95,have five movies,0.5483,3
+__rq1_kb_stanford__:518,95,that lasts romance,0.5452,4
+__rq1_kb_stanford__:518,95,likes,0.5448,5
+__rq1_kb_stanford__:519,95,recommender system problem,0.6619,1
+__rq1_kb_stanford__:519,95,the recommender system,0.652,2
+__rq1_kb_stanford__:519,95,recommender system,0.6308,3
+__rq1_kb_stanford__:519,95,developing recommender system,0.6268,4
+__rq1_kb_stanford__:519,95,recommender system is,0.6168,5
+__rq1_kb_stanford__:520,95,the recommender system,0.6848,1
+__rq1_kb_stanford__:520,95,recommender system problem,0.6759,2
+__rq1_kb_stanford__:520,95,recommender system,0.6628,3
+__rq1_kb_stanford__:520,95,the recommender,0.5999,4
+__rq1_kb_stanford__:520,95,recommender,0.5963,5
+__rq1_kb_stanford__:521,96,content based recommendations,0.6301,1
+__rq1_kb_stanford__:521,96,recommender systems,0.6252,2
+__rq1_kb_stanford__:521,96,the recommender systems,0.6252,3
+__rq1_kb_stanford__:521,96,recommender system,0.6196,4
+__rq1_kb_stanford__:521,96,recommender systems problem,0.6034,5
+__rq1_kb_stanford__:522,96,the feature vector,0.6691,1
+__rq1_kb_stanford__:522,96,feature vector x1,0.6645,2
+__rq1_kb_stanford__:522,96,with feature vector,0.6507,3
+__rq1_kb_stanford__:522,96,feature vector,0.65,4
+__rq1_kb_stanford__:522,96,have feature vector,0.6403,5
+__rq1_kb_stanford__:523,96,some parameter vector,0.6204,1
+__rq1_kb_stanford__:523,96,the parameter vector,0.6166,2
+__rq1_kb_stanford__:523,96,alice parameter vector,0.6036,3
+__rq1_kb_stanford__:523,96,my parameter vector,0.5948,4
+__rq1_kb_stanford__:523,96,the feature vector,0.5823,5
+__rq1_kb_stanford__:524,96,the parameter vector,0.6263,1
+__rq1_kb_stanford__:524,96,parameter vector theta,0.6154,2
+__rq1_kb_stanford__:524,96,learn the parameter,0.6023,3
+__rq1_kb_stanford__:524,96,the parameter,0.594,4
+__rq1_kb_stanford__:524,96,using rating,0.5906,5
+__rq1_kb_stanford__:525,96,regularize over theta,0.6208,1
+__rq1_kb_stanford__:525,96,theta to minimize,0.6062,2
+__rq1_kb_stanford__:525,96,minimize over theta,0.5952,3
+__rq1_kb_stanford__:525,96,to learn parameters,0.5888,4
+__rq1_kb_stanford__:525,96,our optimization,0.5834,5
+__rq1_kb_stanford__:526,96,my optimization objective,0.6421,1
+__rq1_kb_stanford__:526,96,our optimization objective,0.6355,2
+__rq1_kb_stanford__:526,96,your optimization objective,0.6343,3
+__rq1_kb_stanford__:526,96,optimization objective,0.6323,4
+__rq1_kb_stanford__:526,96,optimization,0.628,5
+__rq1_kb_stanford__:527,96,using gradient descent,0.6268,1
+__rq1_kb_stanford__:527,96,gradient descent,0.6131,2
+__rq1_kb_stanford__:527,96,on linear regression,0.6062,3
+__rq1_kb_stanford__:527,96,deriving the optimization,0.5955,4
+__rq1_kb_stanford__:527,96,re using gradient,0.5948,5
+__rq1_kb_stanford__:528,96,our data set,0.6981,1
+__rq1_kb_stanford__:528,96,in our data,0.6624,2
+__rq1_kb_stanford__:528,96,our data,0.6519,3
+__rq1_kb_stanford__:528,96,features for all,0.6487,4
+__rq1_kb_stanford__:528,96,movies in our,0.6366,5
+__rq1_kb_stanford__:529,97,collaborative filtering,0.6518,1
+__rq1_kb_stanford__:529,97,collaborative filtering the,0.6423,2
+__rq1_kb_stanford__:529,97,feature learning,0.6415,3
+__rq1_kb_stanford__:529,97,called collaborative filtering,0.6409,4
+__rq1_kb_stanford__:529,97,filtering the algorithm,0.6312,5
+__rq1_kb_stanford__:530,97,feature vector x1,0.587,1
+__rq1_kb_stanford__:530,97,like romantic movies,0.5842,2
+__rq1_kb_stanford__:530,97,the feature vectors,0.5765,3
+__rq1_kb_stanford__:530,97,vector should x1,0.5729,4
+__rq1_kb_stanford__:530,97,romantic movies and,0.5674,5
+__rq1_kb_stanford__:531,97,learning the features,0.6168,1
+__rq1_kb_stanford__:531,97,the feature vector,0.5779,2
+__rq1_kb_stanford__:531,97,feature vector xi,0.5693,3
+__rq1_kb_stanford__:531,97,preferences for movies,0.5678,4
+__rq1_kb_stanford__:531,97,to choose features,0.5568,5
+__rq1_kb_stanford__:532,97,optimizing theta theta,0.6357,1
+__rq1_kb_stanford__:532,97,and optimizing theta,0.6351,2
+__rq1_kb_stanford__:532,97,optimizing theta,0.6331,3
+__rq1_kb_stanford__:532,97,optimizing,0.6066,4
+__rq1_kb_stanford__:532,97,to learn features,0.6033,5
+__rq1_kb_stanford__:533,97,collaborative filtering algorithm,0.6996,1
+__rq1_kb_stanford__:533,97,collaborative filtering,0.687,2
+__rq1_kb_stanford__:533,97,this collaborative filtering,0.6785,3
+__rq1_kb_stanford__:533,97,basic collaborative filtering,0.6765,4
+__rq1_kb_stanford__:533,97,for collaborative filtering,0.662,5
+__rq1_kb_stanford__:534,98,to learn parameters,0.6088,1
+__rq1_kb_stanford__:534,98,collaborative filtering algorithm,0.6085,2
+__rq1_kb_stanford__:534,98,collaborative filtering,0.6029,3
+__rq1_kb_stanford__:534,98,optimization objectives,0.6025,4
+__rq1_kb_stanford__:534,98,with collaborative filtering,0.6021,5
+__rq1_kb_stanford__:535,98,an optimization objective,0.6265,1
+__rq1_kb_stanford__:535,98,movie sum over,0.6235,2
+__rq1_kb_stanford__:535,98,the optimization objective,0.6228,3
+__rq1_kb_stanford__:535,98,my optimization objective,0.6125,4
+__rq1_kb_stanford__:535,98,summations over,0.6042,5
+__rq1_kb_stanford__:536,98,learning the features,0.6448,1
+__rq1_kb_stanford__:536,98,theta minimizing with,0.62,2
+__rq1_kb_stanford__:536,98,theta minimizing,0.6168,3
+__rq1_kb_stanford__:536,98,the algorithm,0.6158,4
+__rq1_kb_stanford__:536,98,the algorithm now,0.6148,5
+__rq1_kb_stanford__:537,98,the collaborative filtering,0.6237,1
+__rq1_kb_stanford__:537,98,filtering algorithm,0.6127,2
+__rq1_kb_stanford__:537,98,collaborative filtering algorithm,0.6056,3
+__rq1_kb_stanford__:537,98,collaborative filtering,0.6029,4
+__rq1_kb_stanford__:537,98,some parameters theta,0.5768,5
+__rq1_kb_stanford__:538,98,rate different movies,0.7497,1
+__rq1_kb_stanford__:538,98,users will rate,0.7224,2
+__rq1_kb_stanford__:538,98,yet rated,0.6768,3
+__rq1_kb_stanford__:538,98,different users will,0.6712,4
+__rq1_kb_stanford__:538,98,not yet rated,0.6385,5
+__rq1_kb_stanford__:539,99,the collaborative filtering,0.6605,1
+__rq1_kb_stanford__:539,99,collaborative filtering algorithm,0.66,2
+__rq1_kb_stanford__:539,99,about collaborative filtering,0.6593,3
+__rq1_kb_stanford__:539,99,collaborative filtering,0.6536,4
+__rq1_kb_stanford__:539,99,predictive ratings,0.6117,5
+__rq1_kb_stanford__:540,99,rank matrix factorization,0.64,1
+__rq1_kb_stanford__:540,99,matrix factorization,0.621,2
+__rq1_kb_stanford__:540,99,rank matrix factor,0.6166,3
+__rq1_kb_stanford__:540,99,the collaborative filtering,0.6015,4
+__rq1_kb_stanford__:540,99,computing the matrix,0.6011,5
+__rq1_kb_stanford__:541,99,learning feature,0.6123,1
+__rq1_kb_stanford__:541,99,learn certain features,0.6107,2
+__rq1_kb_stanford__:541,99,rank matrix factorization,0.6042,3
+__rq1_kb_stanford__:541,99,low rank matrix,0.6021,4
+__rq1_kb_stanford__:541,99,learn features,0.5952,5
+__rq1_kb_stanford__:542,99,to like movie,0.5993,1
+__rq1_kb_stanford__:542,99,feature vector,0.5838,2
+__rq1_kb_stanford__:542,99,feature vectors,0.5794,3
+__rq1_kb_stanford__:542,99,features to find,0.5774,4
+__rq1_kb_stanford__:542,99,has feature vector,0.57,5
+__rq1_kb_stanford__:543,100,recommender system algorithm,0.6485,1
+__rq1_kb_stanford__:543,100,the collaborative filtering,0.636,2
+__rq1_kb_stanford__:543,100,collaborative filtering algorithm,0.6349,3
+__rq1_kb_stanford__:543,100,our collaborative filtering,0.6289,4
+__rq1_kb_stanford__:543,100,collaborative filtering,0.6212,5
+__rq1_kb_stanford__:544,100,the average rating,0.6006,1
+__rq1_kb_stanford__:544,100,to rate everything,0.5931,2
+__rq1_kb_stanford__:544,100,average rating,0.5811,3
+__rq1_kb_stanford__:544,100,rate any movie,0.578,4
+__rq1_kb_stanford__:544,100,perform mean normalization,0.5758,5
+__rq1_kb_stanford__:545,100,an average rating,0.6351,1
+__rq1_kb_stanford__:545,100,normalizing each movie,0.6246,2
+__rq1_kb_stanford__:545,100,the average rating,0.6215,3
+__rq1_kb_stanford__:545,100,the mean rating,0.6121,4
+__rq1_kb_stanford__:545,100,prediction on movie,0.5993,5
+__rq1_kb_stanford__:546,100,prediction on movie,0.6099,1
+__rq1_kb_stanford__:546,100,gonna predict eve,0.5842,2
+__rq1_kb_stanford__:546,100,eve rates it,0.5809,3
+__rq1_kb_stanford__:546,100,to predict eve,0.5739,4
+__rq1_kb_stanford__:546,100,predict eve rates,0.5649,5
+__rq1_kb_stanford__:547,100,do mean normalization,0.5971,1
+__rq1_kb_stanford__:547,100,mean normalization as,0.5743,2
+__rq1_kb_stanford__:547,100,normalization as sort,0.5735,3
+__rq1_kb_stanford__:547,100,mean normalization,0.5706,4
+__rq1_kb_stanford__:547,100,collaborative filtering,0.5689,5
+__rq1_kb_stanford__:548,101,learning algorithms work,0.649,1
+__rq1_kb_stanford__:548,101,train our algorithms,0.6457,2
+__rq1_kb_stanford__:548,101,learning with large,0.6416,3
+__rq1_kb_stanford__:548,101,learning algorithm,0.6373,4
+__rq1_kb_stanford__:548,101,with large data,0.632,5
+__rq1_kb_stanford__:549,101,gradient descent,0.6193,1
+__rq1_kb_stanford__:549,101,gradient descent rule,0.6084,2
+__rq1_kb_stanford__:549,101,gradient descent in,0.5903,3
+__rq1_kb_stanford__:549,101,the gradient descent,0.5897,4
+__rq1_kb_stanford__:549,101,of gradient descent,0.5856,5
+__rq1_kb_stanford__:550,101,your learning algorithms,0.6386,1
+__rq1_kb_stanford__:550,101,algorithms to big,0.6242,2
+__rq1_kb_stanford__:550,101,learning algorithm,0.621,3
+__rq1_kb_stanford__:550,101,bias learning,0.6205,4
+__rq1_kb_stanford__:550,101,learning algorithms,0.6196,5
+__rq1_kb_stanford__:551,102,gradient descent algorithm,0.706,1
+__rq1_kb_stanford__:551,102,descent algorithm,0.6681,2
+__rq1_kb_stanford__:551,102,stochastic gradient descent,0.6681,3
+__rq1_kb_stanford__:551,102,gradient descent,0.6665,4
+__rq1_kb_stanford__:551,102,descent algorithm called,0.6586,5
+__rq1_kb_stanford__:552,102,batch gradient descent,0.665,1
+__rq1_kb_stanford__:552,102,gradient descent algorithm,0.6625,2
+__rq1_kb_stanford__:552,102,batch gradient,0.6522,3
+__rq1_kb_stanford__:552,102,called batch gradient,0.6473,4
+__rq1_kb_stanford__:552,102,just batch gradient,0.628,5
+__rq1_kb_stanford__:553,102,gradient descent algorithm,0.6663,1
+__rq1_kb_stanford__:553,102,batch gradient descent,0.65,2
+__rq1_kb_stanford__:553,102,stochastic gradient descent,0.6465,3
+__rq1_kb_stanford__:553,102,descent algorithm,0.6413,4
+__rq1_kb_stanford__:553,102,stochastic gradient,0.631,5
+__rq1_kb_stanford__:554,102,stochastic gradient descent,0.6524,1
+__rq1_kb_stanford__:554,102,stochastic gradient,0.6438,2
+__rq1_kb_stanford__:554,102,batch gradient descent,0.6397,3
+__rq1_kb_stanford__:554,102,batch gradient,0.612,4
+__rq1_kb_stanford__:554,102,gradient descent,0.6108,5
+__rq1_kb_stanford__:555,102,using batch gradient,0.658,1
+__rq1_kb_stanford__:555,102,batch gradient descent,0.654,2
+__rq1_kb_stanford__:555,102,batch gradient,0.6373,3
+__rq1_kb_stanford__:555,102,stochastic gradient descent,0.6335,4
+__rq1_kb_stanford__:555,102,stochastic gradient,0.6254,5
+__rq1_kb_stanford__:556,102,batch gradient descent,0.6665,1
+__rq1_kb_stanford__:556,102,stochastic gradient descent,0.6558,2
+__rq1_kb_stanford__:556,102,gradient descent,0.6382,3
+__rq1_kb_stanford__:556,102,running stochastic gradient,0.6254,4
+__rq1_kb_stanford__:556,102,stochastic gradient,0.6222,5
+__rq1_kb_stanford__:557,102,batch gradient descent,0.5932,1
+__rq1_kb_stanford__:557,102,this inner loop,0.5843,2
+__rq1_kb_stanford__:557,102,your learning algorithms,0.5789,3
+__rq1_kb_stanford__:557,102,batch gradient,0.5734,4
+__rq1_kb_stanford__:557,102,with batch gradient,0.5723,5
+__rq1_kb_stanford__:558,103,mini batch gradient,0.7277,1
+__rq1_kb_stanford__:558,103,batch gradient descent,0.7041,2
+__rq1_kb_stanford__:558,103,batch gradient,0.692,3
+__rq1_kb_stanford__:558,103,in batch gradient,0.6771,4
+__rq1_kb_stanford__:558,103,like batch gradient,0.672,5
+__rq1_kb_stanford__:559,103,mini batch gradient,0.6733,1
+__rq1_kb_stanford__:559,103,summing the gradient,0.6696,2
+__rq1_kb_stanford__:559,103,batch gradient descent,0.6552,3
+__rq1_kb_stanford__:559,103,batch gradient,0.65,4
+__rq1_kb_stanford__:559,103,gradient terms over,0.6416,5
+__rq1_kb_stanford__:560,103,mini batch gradient,0.6542,1
+__rq1_kb_stanford__:560,103,batch gradient descent,0.6226,2
+__rq1_kb_stanford__:560,103,batch gradient,0.6138,3
+__rq1_kb_stanford__:560,103,descent versus stochastic,0.6078,4
+__rq1_kb_stanford__:560,103,versus stochastic gradient,0.6038,5
+__rq1_kb_stanford__:561,103,batch gradient descent,0.6333,1
+__rq1_kb_stanford__:561,103,batch gradient,0.6237,2
+__rq1_kb_stanford__:561,103,stochastic gradient,0.6198,3
+__rq1_kb_stanford__:561,103,stochastic gradient descent,0.6082,4
+__rq1_kb_stanford__:561,103,than batch gradient,0.5974,5
+__rq1_kb_stanford__:562,104,gradient descent algorithm,0.6699,1
+__rq1_kb_stanford__:562,104,stochastic gradient descent,0.6424,2
+__rq1_kb_stanford__:562,104,descent algorithm,0.6313,3
+__rq1_kb_stanford__:562,104,gradient descent,0.6264,4
+__rq1_kb_stanford__:562,104,the stochastic gradient,0.6077,5
+__rq1_kb_stanford__:563,104,stochastic gradient descent,0.6134,1
+__rq1_kb_stanford__:563,104,stochastic gradient,0.6082,2
+__rq1_kb_stanford__:563,104,gradient descent,0.59,3
+__rq1_kb_stanford__:563,104,check if stochastic,0.5833,4
+__rq1_kb_stanford__:563,104,gradient descent it,0.5653,5
+__rq1_kb_stanford__:564,104,learning rate something,0.6275,1
+__rq1_kb_stanford__:564,104,learning algorithm,0.5929,2
+__rq1_kb_stanford__:564,104,stochastic gradient,0.5895,3
+__rq1_kb_stanford__:564,104,gradient descent,0.5877,4
+__rq1_kb_stanford__:564,104,your learning algorithm,0.5873,5
+__rq1_kb_stanford__:565,104,averaging over examples,0.6442,1
+__rq1_kb_stanford__:565,104,learning curve,0.6316,2
+__rq1_kb_stanford__:565,104,smoother curve like,0.6098,3
+__rq1_kb_stanford__:565,104,learning algorithm,0.6043,4
+__rq1_kb_stanford__:565,104,see learning curve,0.6021,5
+__rq1_kb_stanford__:566,104,gradient descent,0.6323,1
+__rq1_kb_stanford__:566,104,stochastic gradient descent,0.6255,2
+__rq1_kb_stanford__:566,104,gradient descent so,0.618,3
+__rq1_kb_stanford__:566,104,descent the algorithm,0.6136,4
+__rq1_kb_stanford__:566,104,algorithm is diverging,0.6122,5
+__rq1_kb_stanford__:567,104,stochastic gradient descent,0.6209,1
+__rq1_kb_stanford__:567,104,decreasing alpha slowly,0.6045,2
+__rq1_kb_stanford__:567,104,the stochastic gradient,0.6004,3
+__rq1_kb_stanford__:567,104,gradient descent,0.5993,4
+__rq1_kb_stanford__:567,104,the algorithm work,0.5988,5
+__rq1_kb_stanford__:568,105,online learning setting,0.7258,1
+__rq1_kb_stanford__:568,105,online learning algorithms,0.6884,2
+__rq1_kb_stanford__:568,105,online learning algorithm,0.6856,3
+__rq1_kb_stanford__:568,105,an online learning,0.684,4
+__rq1_kb_stanford__:568,105,algorithm to learn,0.6797,5
+__rq1_kb_stanford__:569,105,online learning algorithm,0.6599,1
+__rq1_kb_stanford__:569,105,learning algorithm,0.646,2
+__rq1_kb_stanford__:569,105,learning algorithms,0.6342,3
+__rq1_kb_stanford__:569,105,an online learning,0.6203,4
+__rq1_kb_stanford__:569,105,learning algorithm would,0.6158,5
+__rq1_kb_stanford__:570,105,algorithm to learn,0.6877,1
+__rq1_kb_stanford__:570,105,online learning algorithm,0.6815,2
+__rq1_kb_stanford__:570,105,learning algorithm is,0.673,3
+__rq1_kb_stanford__:570,105,learning algorithm,0.6713,4
+__rq1_kb_stanford__:570,105,an online learning,0.6526,5
+__rq1_kb_stanford__:571,105,phone 1080p camera,0.6476,1
+__rq1_kb_stanford__:571,105,phone 1080p,0.6227,2
+__rq1_kb_stanford__:571,105,android phone 1080p,0.6078,3
+__rq1_kb_stanford__:571,105,learning algorithm,0.5927,4
+__rq1_kb_stanford__:571,105,have learning algorithm,0.585,5
+__rq1_kb_stanford__:572,105,phones learning,0.6673,1
+__rq1_kb_stanford__:572,105,rank phones learning,0.6421,2
+__rq1_kb_stanford__:572,105,predicted click through,0.6329,3
+__rq1_kb_stanford__:572,105,phones learning to,0.6326,4
+__rq1_kb_stanford__:572,105,click through rate,0.6035,5
+__rq1_kb_stanford__:573,105,online learning algorithm,0.6574,1
+__rq1_kb_stanford__:573,105,learning algorithm,0.6391,2
+__rq1_kb_stanford__:573,105,user learning,0.6254,3
+__rq1_kb_stanford__:573,105,learning algorithm on,0.6248,4
+__rq1_kb_stanford__:573,105,phones learning,0.623,5
+__rq1_kb_stanford__:574,105,online learning is,0.6798,1
+__rq1_kb_stanford__:574,105,advantage of online,0.6698,2
+__rq1_kb_stanford__:574,105,online learning algorithm,0.6654,3
+__rq1_kb_stanford__:574,105,the online learning,0.6525,4
+__rq1_kb_stanford__:574,105,online learning,0.6519,5
+__rq1_kb_stanford__:575,106,gradient descent learning,0.6601,1
+__rq1_kb_stanford__:575,106,gradient descent algorithm,0.6574,2
+__rq1_kb_stanford__:575,106,batch gradient descent,0.6395,3
+__rq1_kb_stanford__:575,106,map reduce approach,0.6356,4
+__rq1_kb_stanford__:575,106,scale learning,0.6353,5
+__rq1_kb_stanford__:576,106,gradient descent learning,0.6532,1
+__rq1_kb_stanford__:576,106,descent learning,0.6457,2
+__rq1_kb_stanford__:576,106,map reduce idea,0.632,3
+__rq1_kb_stanford__:576,106,batch gradient descent,0.6284,4
+__rq1_kb_stanford__:576,106,gradient descent,0.6275,5
+__rq1_kb_stanford__:577,106,the mapreduce technique,0.5722,1
+__rq1_kb_stanford__:577,106,descent algorithm,0.5632,2
+__rq1_kb_stanford__:577,106,gradient descent algorithm,0.5614,3
+__rq1_kb_stanford__:577,106,across four machines,0.5466,4
+__rq1_kb_stanford__:577,106,batch gradient descent,0.5441,5
+__rq1_kb_stanford__:578,106,some learning algorithm,0.6054,1
+__rq1_kb_stanford__:578,106,as computing sums,0.6028,2
+__rq1_kb_stanford__:578,106,paralleling the computation,0.5993,3
+__rq1_kb_stanford__:578,106,computing sums,0.5978,4
+__rq1_kb_stanford__:578,106,computation over different,0.5956,5
+__rq1_kb_stanford__:579,106,learning algorithms,0.6289,1
+__rq1_kb_stanford__:579,106,learning algorithm,0.6157,2
+__rq1_kb_stanford__:579,106,your learning algorithms,0.6124,3
+__rq1_kb_stanford__:579,106,optimization algorithms,0.6098,4
+__rq1_kb_stanford__:579,106,optimization algorithms need,0.605,5
+__rq1_kb_stanford__:580,106,on parallelizing,0.6514,1
+__rq1_kb_stanford__:580,106,parallelizing over multiple,0.6504,2
+__rq1_kb_stanford__:580,106,parallelizing within multi,0.6503,3
+__rq1_kb_stanford__:580,106,parallelizing,0.6489,4
+__rq1_kb_stanford__:580,106,parallelize other learning,0.6447,5
+__rq1_kb_stanford__:581,106,to parallelize learning,0.6725,1
+__rq1_kb_stanford__:581,106,parallelizing machine learning,0.6711,2
+__rq1_kb_stanford__:581,106,parallelize learning algorithms,0.6706,3
+__rq1_kb_stanford__:581,106,parallelize learning,0.6695,4
+__rq1_kb_stanford__:581,106,parallelizing,0.6503,5
+__rq1_kb_stanford__:582,107,photo ocr problem,0.6829,1
+__rq1_kb_stanford__:582,107,problem photo ocr,0.6686,2
+__rq1_kb_stanford__:582,107,ocr problem photo,0.6508,3
+__rq1_kb_stanford__:582,107,application called photo,0.6312,4
+__rq1_kb_stanford__:582,107,optical character recognition,0.6242,5
+__rq1_kb_stanford__:583,107,optical character recognition,0.6888,1
+__rq1_kb_stanford__:583,107,character recognition,0.6457,2
+__rq1_kb_stanford__:583,107,perform photo ocr,0.6317,3
+__rq1_kb_stanford__:583,107,character segmentation,0.6063,4
+__rq1_kb_stanford__:583,107,some photo ocr,0.6059,5
+__rq1_kb_stanford__:584,107,detection character segmentation,0.674,1
+__rq1_kb_stanford__:584,107,character recognition,0.6671,2
+__rq1_kb_stanford__:584,107,segmentation character recognition,0.6652,3
+__rq1_kb_stanford__:584,107,character classification algorithm,0.6568,4
+__rq1_kb_stanford__:584,107,character segmentation,0.6563,5
+__rq1_kb_stanford__:585,107,so having pipeline,0.6445,1
+__rq1_kb_stanford__:585,107,having pipeline like,0.6315,2
+__rq1_kb_stanford__:585,107,pipeline of machine,0.6252,3
+__rq1_kb_stanford__:585,107,having pipeline,0.6212,4
+__rq1_kb_stanford__:585,107,pipeline might work,0.6054,5
+__rq1_kb_stanford__:586,108,pedestrian detection,0.6737,1
+__rq1_kb_stanford__:586,108,image text detection,0.6499,2
+__rq1_kb_stanford__:586,108,the text detection,0.6462,3
+__rq1_kb_stanford__:586,108,detecting things in,0.6427,4
+__rq1_kb_stanford__:586,108,detecting things,0.6382,5
+__rq1_kb_stanford__:587,108,pedestrian detection,0.678,1
+__rq1_kb_stanford__:587,108,typical pedestrian detection,0.6536,2
+__rq1_kb_stanford__:587,108,to find pedestrian,0.6498,3
+__rq1_kb_stanford__:587,108,pedestrian detection application,0.6385,4
+__rq1_kb_stanford__:587,108,build pedestrian detection,0.6337,5
+__rq1_kb_stanford__:588,108,using step size,0.6494,1
+__rq1_kb_stanford__:588,108,some step size,0.6185,2
+__rq1_kb_stanford__:588,108,so using step,0.6185,3
+__rq1_kb_stanford__:588,108,the step size,0.6155,4
+__rq1_kb_stanford__:588,108,stepping the rectangle,0.6091,5
+__rq1_kb_stanford__:589,108,the text detection,0.6593,1
+__rq1_kb_stanford__:589,108,text detection,0.6552,2
+__rq1_kb_stanford__:589,108,pedestrian detection,0.6481,3
+__rq1_kb_stanford__:589,108,text detection example,0.6407,4
+__rq1_kb_stanford__:589,108,to detect texts,0.64,5
+__rq1_kb_stanford__:590,108,nearby pixels,0.5888,1
+__rq1_kb_stanford__:590,108,image and expand,0.5855,2
+__rq1_kb_stanford__:590,108,the nearby pixels,0.5842,3
+__rq1_kb_stanford__:590,108,those nearby pixels,0.5803,4
+__rq1_kb_stanford__:590,108,text regions then,0.5739,5
+__rq1_kb_stanford__:591,108,character segmentation,0.6361,1
+__rq1_kb_stanford__:591,108,character segmentation so,0.618,2
+__rq1_kb_stanford__:591,108,ratio looks wrong,0.5893,3
+__rq1_kb_stanford__:591,108,text detection,0.5888,4
+__rq1_kb_stanford__:591,108,ratio looks,0.5827,5
+__rq1_kb_stanford__:592,108,character segmentation,0.6368,1
+__rq1_kb_stanford__:592,108,character segmentation so,0.6358,2
+__rq1_kb_stanford__:592,108,1d sliding windows,0.6243,3
+__rq1_kb_stanford__:592,108,do character segmentation,0.6222,4
+__rq1_kb_stanford__:592,108,1d sliding,0.617,5
+__rq1_kb_stanford__:593,108,character qualification step,0.5902,1
+__rq1_kb_stanford__:593,108,supervised learning,0.5822,2
+__rq1_kb_stanford__:593,108,photo ocr pipeline,0.5792,3
+__rq1_kb_stanford__:593,108,develop photo ocr,0.5689,4
+__rq1_kb_stanford__:593,108,supervised learning within,0.5672,5
+__rq1_kb_stanford__:594,109,artificial data synthesis,0.6645,1
+__rq1_kb_stanford__:594,109,the artificial data,0.622,2
+__rq1_kb_stanford__:594,109,artificial data,0.6199,3
+__rq1_kb_stanford__:594,109,of artificial data,0.6172,4
+__rq1_kb_stanford__:594,109,data synthesis,0.6145,5
+__rq1_kb_stanford__:595,109,artificial training synthesis,0.6522,1
+__rq1_kb_stanford__:595,109,artificial data synthesis,0.6298,2
+__rq1_kb_stanford__:595,109,using synthetic data,0.6202,3
+__rq1_kb_stanford__:595,109,get synthetic training,0.6083,4
+__rq1_kb_stanford__:595,109,synthetic training,0.6038,5
+__rq1_kb_stanford__:596,109,artificial data synthesis,0.6697,1
+__rq1_kb_stanford__:596,109,artificial data,0.6227,2
+__rq1_kb_stanford__:596,109,of artificial data,0.6218,3
+__rq1_kb_stanford__:596,109,data synthesis,0.6085,4
+__rq1_kb_stanford__:596,109,artificial distortions,0.6054,5
+__rq1_kb_stanford__:597,109,amplify the data,0.6734,1
+__rq1_kb_stanford__:597,109,synthesizing data,0.6354,2
+__rq1_kb_stanford__:597,109,synthesizing additional distortions,0.6353,3
+__rq1_kb_stanford__:597,109,synthesizing examples,0.6283,4
+__rq1_kb_stanford__:597,109,thus amplify one,0.6274,5
+__rq1_kb_stanford__:598,109,artificial data synthesis,0.6582,1
+__rq1_kb_stanford__:598,109,data synthesis,0.6133,2
+__rq1_kb_stanford__:598,109,of artificial data,0.6104,3
+__rq1_kb_stanford__:598,109,artificial data,0.6102,4
+__rq1_kb_stanford__:598,109,data synthesis it,0.5959,5
+__rq1_kb_stanford__:599,109,on machine learning,0.6145,1
+__rq1_kb_stanford__:599,109,your learning algorithm,0.6112,2
+__rq1_kb_stanford__:599,109,artificial training,0.5981,3
+__rq1_kb_stanford__:599,109,large artificial training,0.5883,4
+__rq1_kb_stanford__:599,109,some machine learning,0.5856,5
+__rq1_kb_stanford__:600,109,collecting the data,0.6303,1
+__rq1_kb_stanford__:600,109,data ourselves,0.6078,2
+__rq1_kb_stanford__:600,109,lot of data,0.6068,3
+__rq1_kb_stanford__:600,109,generating data,0.6063,4
+__rq1_kb_stanford__:600,109,1000 labeled examples,0.6045,5
+__rq1_kb_stanford__:601,109,data labeling is,0.6273,1
+__rq1_kb_stanford__:601,109,data labeling,0.6235,2
+__rq1_kb_stanford__:601,109,having more data,0.6185,3
+__rq1_kb_stanford__:601,109,crowd sourced data,0.6138,4
+__rq1_kb_stanford__:601,109,help label data,0.5976,5
+__rq1_kb_stanford__:602,109,having more data,0.677,1
+__rq1_kb_stanford__:602,109,much creative data,0.6475,2
+__rq1_kb_stanford__:602,109,with learning curves,0.6429,3
+__rq1_kb_stanford__:602,109,more data would,0.6425,4
+__rq1_kb_stanford__:602,109,data would help,0.6359,5
+__rq1_kb_stanford__:603,110,about ceiling analysis,0.709,1
+__rq1_kb_stanford__:603,110,ceiling analysis,0.6677,2
+__rq1_kb_stanford__:603,110,of ceiling analysis,0.6673,3
+__rq1_kb_stanford__:603,110,ceiling analysis going,0.6578,4
+__rq1_kb_stanford__:603,110,called ceiling analysis,0.6532,5
+__rq1_kb_stanford__:604,110,ceiling analysis,0.6774,1
+__rq1_kb_stanford__:604,110,behind ceiling analysis,0.6452,2
+__rq1_kb_stanford__:604,110,detecting text,0.6218,3
+__rq1_kb_stanford__:604,110,character level accuracy,0.6148,4
+__rq1_kb_stanford__:604,110,detecting text in,0.6099,5
+__rq1_kb_stanford__:605,110,character segmentation pipeline,0.6679,1
+__rq1_kb_stanford__:605,110,perfect text detection,0.6525,2
+__rq1_kb_stanford__:605,110,character segmentation,0.6502,3
+__rq1_kb_stanford__:605,110,text detection,0.6351,4
+__rq1_kb_stanford__:605,110,improving text detection,0.635,5
+__rq1_kb_stanford__:606,110,character segmentation performance,0.6695,1
+__rq1_kb_stanford__:606,110,character segmentation,0.663,2
+__rq1_kb_stanford__:606,110,ceiling analysis,0.6555,3
+__rq1_kb_stanford__:606,110,of ceiling analysis,0.6541,4
+__rq1_kb_stanford__:606,110,better character recognition,0.6531,5
+__rq1_kb_stanford__:607,110,ceiling analysis process,0.7351,1
+__rq1_kb_stanford__:607,110,ceiling analysis,0.7072,2
+__rq1_kb_stanford__:607,110,for ceiling analysis,0.7063,3
+__rq1_kb_stanford__:607,110,ceiling analysis so,0.6892,4
+__rq1_kb_stanford__:607,110,through ceiling analysis,0.6867,5
+__rq1_kb_stanford__:608,110,background segmentation,0.661,1
+__rq1_kb_stanford__:608,110,perfect background segmentation,0.651,2
+__rq1_kb_stanford__:608,110,preprocessing background removal,0.6483,3
+__rq1_kb_stanford__:608,110,better background removal,0.6441,4
+__rq1_kb_stanford__:608,110,on background removal,0.6376,5
+__rq1_kb_stanford__:609,110,do ceiling analysis,0.6806,1
+__rq1_kb_stanford__:609,110,ceiling analysis,0.6674,2
+__rq1_kb_stanford__:609,110,of ceiling analysis,0.6592,3
+__rq1_kb_stanford__:609,110,ceiling analysis often,0.6542,4
+__rq1_kb_stanford__:609,110,ceiling analysis before,0.6295,5
+__rq1_kb_stanford__:610,110,improve the performance,0.7088,1
+__rq1_kb_stanford__:610,110,some component,0.6247,2
+__rq1_kb_stanford__:610,110,improve,0.6196,3
+__rq1_kb_stanford__:610,110,improve the,0.6175,4
+__rq1_kb_stanford__:610,110,some component and,0.5976,5
+__rq1_kb_stanford__:611,111,about supervised learning,0.6332,1
+__rq1_kb_stanford__:611,111,supervised learning algorithms,0.6324,2
+__rq1_kb_stanford__:611,111,supervised learning,0.6302,3
+__rq1_kb_stanford__:611,111,this machine learning,0.6239,4
+__rq1_kb_stanford__:611,111,the learning algorithm,0.6184,5
+__rq1_kb_stanford__:612,111,use machine learning,0.6145,1
+__rq1_kb_stanford__:612,111,analysis and ceiling,0.6129,2
+__rq1_kb_stanford__:612,111,learning,0.6125,3
+__rq1_kb_stanford__:612,111,and ceiling analysis,0.6124,4
+__rq1_kb_stanford__:612,111,ceiling analysis and,0.6012,5
+__rq1_kb_stanford__:613,111,say thank you,0.6334,1
+__rq1_kb_stanford__:613,111,complicate programming exercises,0.624,2
+__rq1_kb_stanford__:613,111,thank you,0.6166,3
+__rq1_kb_stanford__:613,111,thank you for,0.6158,4
+__rq1_kb_stanford__:613,111,thank you very,0.6143,5

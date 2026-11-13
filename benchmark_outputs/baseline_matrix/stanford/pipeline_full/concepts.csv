@@ -1,0 +1,913 @@
+﻿concept_id,canonical_name,aliases,first_chunk_index,first_video_ID,max_keybert_score
+95c68b2f-390e-4547-96bf-085e56f18982,R,,123,26,1.0
+45490711-e7a6-4c91-9e9f-909e2a5f541e,ls,,131,27,1.0
+68ee0ce5-1580-4d35-848e-84e9d1c88a7c,Ci,,410,76,1.0
+5b0ae3e8-df5b-4f31-b2a7-ee52b7c8107f,z1,,432,80,1.0
+9c1e8171-2dbf-421d-b001-7f84a149d110,z2,,432,80,1.0
+7b71d092-abb4-4253-87d8-ab014f962acc,r2,,432,80,1.0
+117e0b1d-a57a-4b69-853c-ac36ccd2e7cf,mu,mu 1 | mu 2,480,89,1.0
+31d7a344-df62-4856-ad02-d0e332ad00c8,SVD,singular value decomposition,17,4,1.0
+47ac3bd6-7703-427e-bd6d-d22552f570b7,XOR,,125,26,1.0
+7fd6a747-e6cc-4b36-8613-696df29e339f,max,max(A) | max A,140,28,1.0
+4d583a18-679c-459a-a4b6-6a65c2554bc8,PNG,png,146,29,1.0
+f1633970-5fe2-4a39-9e0f-bb2740183a7f,clf,clear is a figure,147,29,1.0
+6285a0f9-0014-427a-b9bb-148ab6a3e98f,Jcv,,321,63,1.0
+0fe65403-5d99-4ff1-a765-81c8cfb3850e,SVM,support vector machine | SVM's,405,74,1.0
+c2139c97-f12c-435d-9816-3b56e115daea,PCA,Principal Component Analysis | principle components analysis | principal components analysis,437,81,1.0
+b4a2737c-c923-44b2-966e-eab995a903eb,OCR,optical character recognition,583,107,1.0
+7271e83f-8975-43f0-8a89-cb38f3a3fe12,zero,,81,17,1.0
+0a2544fe-910e-4ddc-b9c0-c5709dd01944,pinv,,112,23,1.0
+5c0adc40-4cf9-4719-b248-48a5dccfae5d,ones,,127,26,1.0
+70b5437d-ff57-4b80-9273-bf3e17b9a713,Rand,,127,26,1.0
+410f66ad-be5e-47ae-bfc3-1c8748f44670,load,,131,27,1.0
+0d4723cb-9e4c-46ae-92e8-000bcb908ca7,size,,132,27,1.0
+20064059-f746-4d77-8996-7762eba87c72,save,save command,133,27,1.0
+f9d795c7-1dd3-497a-84df-4739cedf4e8b,find,find(a < 3) | find(A > 7),140,28,1.0
+ae6ad44f-1dfc-4d12-947d-b4269071bf29,prod,prod(a),141,28,1.0
+ba492152-e436-4406-9af5-c9beb0d0a42e,ceil,ceiling(A),141,28,1.0
+92220c28-d5de-4b0a-9e7d-e2016eff131e,plot,plotting,145,29,1.0
+4dad9e4b-377f-47f1-9018-e2a1ec46fe4a,g(z),,168,33,1.0
+24f99695-2993-48ed-b5e2-60ed9688635f,BFGS,,191,37,1.0
+82a8e921-cb72-488e-894f-d8aa02410020,axon,,232,45,1.0
+c82667c7-b105-445c-8e7b-9ec4345a1ea2,DVec,,280,54,1.0
+caa7b88c-8b1b-4128-8a4d-9f3f4e1dd110,bias,high bias | bias problem,312,61,1.0
+648422c3-325d-43f6-84a4-8cd347217918,norm,length,372,71,1.0
+cdbf323c-c5dc-4ea4-9d41-fda333c8d91a,p(x),,491,91,1.0
+9db71fa1-ca59-45e5-9c61-ac6203853eb9,bins,10 bins of histograms | 50 different bins,497,92,1.0
+bf515eaf-8fd8-4b70-a730-094f8e469826,mean,,496,92,1.0
+b88d6e0e-fd31-49a6-b14f-a6499d1f2dd6,cost,,564,104,1.0
+e281ab72-d924-454c-9348-b246a956c476,slope,slope of the straight line,28,7,1.0
+5d51e4a5-fe55-4c4f-84ff-66d1d3962a74,array,,58,12,1.0
+cfb78b21-c41b-48c2-bddf-75260ce47367,NumPy,,123,26,1.0
+22121b0c-bcc6-4fdf-8657-1e084ba75805,colon,,134,27,1.0
+5305fa88-7e39-488b-a382-d4d62b2da528,floor,Floor(a),141,28,1.0
+1a3117cc-cfb6-4a0b-bb6b-4c65ae6eae95,title,,146,29,1.0
+6c786fda-9b2d-4d23-ac19-f971b7d40da3,label,y,214,41,1.0
+8493b66a-b810-4d18-9325-44ed810c9457,delta,delta values,282,55,1.0
+1b64fdc8-954e-4a08-8131-3bb2328c9684,email,e-mail,333,65,1.0
+0330781f-b099-4f93-83ef-fbdfd8e8e430,sigma,,509,94,1.0
+92e1732e-8d77-4a6b-8d31-98c835d7e700,LBFGS,,527,96,1.0
+79b70328-7d73-481b-8aab-4855bc912414,benign,,6,3,1.0
+ac79ca7a-0711-4655-8b8d-4d36e364722e,origin,,28,7,1.0
+78f39127-d762-4557-ad85-3408270d32cc,matrix,,55,12,1.0
+363ebec8-2bf5-41cb-b7ac-35fe577c6a57,vector,,55,12,1.0
+d81d2b34-b50a-4777-be31-c13e64f4e6b3,scalar,real number,60,13,1.0
+f65332c2-9b50-4a64-a018-c43d63e2034b,x0 = 1,x0 is always equal to 1,95,20,1.0
+1aabf627-8ab5-4392-be37-a4e10307a592,Octave,,123,26,1.0
+a640d530-3e56-4fa8-8749-53d757d7d06b,MATLAB,,123,26,1.0
+818f3bad-6d28-4cc8-85a3-619a69aad0bf,Python,,123,26,1.0
+6fdd8010-cdd8-4650-81a9-951747c9b004,string,single quotes,132,27,1.0
+2f074d25-e762-43c0-b1bb-5f0a68e59546,flipud,flip up down | flipup(eye(9)),143,28,1.0
+5bac8413-ae76-4bd3-adf4-8b2b1b850e31,xlabel,x label,146,29,1.0
+675a3365-5506-4b6b-b977-b017062ce134,ylabel,Y label,146,29,1.0
+54135691-675e-4702-95cd-c327639332ba,legend,,146,29,1.0
+fb397f27-1534-478b-bcaf-43c5d35a1063,region,,175,34,1.0
+9a4eb746-6d07-425b-ab69-d85b8838f4ab,convex,,187,36,1.0
+8bed5c87-f85e-40c4-8ea5-e4300d5aff89,L-BGFS,LPFGS,192,37,1.0
+1c40aeb7-e85a-4e8b-9380-933e4aa5b140,neuron,artificial neuron,232,45,1.0
+fce98495-7d9a-4b36-9827-26d5c0e50ebc,spikes,,232,45,1.0
+15a7a6cc-a268-463b-93af-f28d4ae9033d,unroll,unrolling,272,53,1.0
+485018ff-5e8b-4829-bd4f-478f49d5caa4,ALVINN,,294,57,1.0
+9fe80f34-48e9-42bf-bca4-06b8e9310701,lambda,decreasing lambda | increasing lambda,329,64,1.0
+a77aa14a-636d-430b-8b41-3fce0f0c61a4,recall,,347,67,1.0
+e82b5f6c-7e9b-4f37-bdc1-f6434e961ce6,margin,,365,70,1.0
+2ffe3ad9-db1f-42e4-acec-e0ac5fe1119a,kernel,kernels | kernel function | similarity function | Gaussian kernel,386,72,1.0
+b0002870-3fae-4a3a-b86a-eb07c2c7ace3,p of x,,498,92,1.0
+99629300-8732-475a-ac89-8772f18d83b1,"r(i,j)",,523,96,1.0
+d4a5b97c-1047-45c1-ad33-b4291528c080,"y(i,j)",,523,96,1.0
+3c47d2c3-ef6e-4cff-b7c1-66c119bbe96b,rating,,539,99,1.0
+8187e37e-16b3-4455-afb9-b334b77eee7a,Hadoop,,581,106,1.0
+833b1963-fc7c-4a52-bbb3-f0603d1e6972,surface,,39,9,1.0
+c748b5e3-4647-4bd8-bcc6-ebc0e3f4a6f8,tangent,tangent to that point,45,10,1.0
+6c26de3b-9166-4e31-b15a-f3a010d7e7f1,diverge,,47,10,1.0
+7258e1de-972c-4cf3-a91b-bec432861a2c,ith row,,56,12,1.0
+108c18d7-9a2c-4fc3-915e-5e84e2ed2594,feature,features,87,18,1.0
+eb653fdb-16ad-41d6-ba74-aef48dd58c1c,inverse,inv,117,24,1.0
+662cd76f-504b-46eb-af34-ab3c5a143be7,subplot,subplot 1 2 1,147,29,1.0
+0081dcf8-3fa5-4a13-876c-d91b886455eb,addpath,,153,30,1.0
+34a6dc4b-5761-4aa2-9c75-a0b3ae9096a9,ellipse,,178,34,1.0
+841d2d22-48b5-4ddf-abe8-4b6819293633,fminunc,function minimization unconstrained,193,37,1.0
+2dc97bc5-f5a9-4a1d-9e12-260f7c281274,options,,193,37,1.0
+833fb731-faa6-4015-8fc3-244c50c38b2e,weights,parameters,234,45,1.0
+c9e70634-005d-4644-a04b-2a3c4b1e4a97,layer 2,hidden layer,238,46,1.0
+e4c10154-90bc-4d71-8319-910dd60b84a0,reshape,,273,53,1.0
+448e6a55-171c-4d16-9cdb-8937d5bc6a05,epsilon,,277,54,1.0
+67becc73-8f67-4029-952e-2ba693dbacbe,J train,J train(theta),316,62,1.0
+3ae15d73-8548-4828-aa4e-2f70bceea0c7,overfit,overfitting,354,68,1.0
+7aa808c1-bf99-42c9-ba60-80762e389a39,outlier,,366,70,1.0
+65b4e1ad-c559-447d-9937-0d84d1c3434e,theta 0,,374,71,1.0
+3d70e5fe-8248-42a7-bb9a-00f08835688f,K-means,K-meanss,420,78,1.0
+b97c8733-d9a6-4315-9c2d-7214f32a5f03,anomaly,,510,94,1.0
+032de9b7-0d45-4d58-9f0b-56212ac1dfd1,AI dream,,1,2,1.0
+b036a473-3089-48ce-9b15-6b13967472b8,downhill,,39,9,1.0
+cc581380-86ae-4ebb-9e68-658365e77640,converge,converge or even diverge,47,10,1.0
+14cbd13e-7c7f-43ff-8b81-677e2a5f7d09,contours,,94,20,1.0
+cc845175-e6a0-4729-b655-1a804e58efe4,frontage,depth,104,22,1.0
+ba50b716-1fc1-4015-8e41-954649974ef0,indexing,subscript index operations,134,27,1.0
+170e17c6-3851-46e6-913d-efe2db189d48,matrices,,136,27,1.0
+882f05a8-0a2d-441c-a303-753afc62868f,for loop,for statement,150,30,1.0
+ac90c238-2e5d-4a9a-b624-18e4862f3900,gradient,gradient objective parameter,193,37,1.0
+dea21ae3-70fb-4b8e-818a-c10ac05d03a2,singular,non-invertible | degenerate,216,41,1.0
+4a4cf5ce-a57f-4d9d-b6b4-a0ca91a45aee,test set,,299,59,1.0
+e6c9dead-7877-4c68-928f-507a0ab0b50b,variance,high variance | variance problem,312,61,1.0
+73673679-a0f0-4edc-8fb2-a33eaf197c98,non-spam,,332,65,1.0
+97517487-19a6-4b29-ae8d-bee8b908ae09,landmark,landmarks | l1 | l2 | l3,380,72,1.0
+ab3a8117-4a72-41bd-9e31-080eae4d3291,classify,classification,401,74,1.0
+712144ed-d83e-47cf-a3a0-422c925099ba,3D to 2D,three dimensional 3D to two dimensional 2D,431,80,1.0
+e89f0b9c-cd61-48a1-80b5-b04d7f99890a,vector z,z vectors,432,80,1.0
+d7c2a2ec-d781-4c6b-a66e-c08fb535631f,matrix U,U matrix,447,83,1.0
+18e63857-1e95-47bb-b772-5c19578af93d,U_reduce,"U, subscript ""reduce""",447,83,1.0
+31580d88-a337-40c3-802b-e4b4c8748703,Gaussian,Gaussians,486,90,1.0
+8a57819d-616f-45bc-9439-83e05f848864,f1 score,F1 score,488,90,1.0
+cc8e84e7-b084-4e78-861d-22d79d4c1400,matrix x,matrix x,540,99,1.0
+0db52cb3-e6ce-435c-aa5f-18dbe411033a,malignant,,6,3,1.0
+d86c3999-877e-4b49-9273-f5e695d15371,prototype,prototype our software in Octave,17,4,1.0
+db29a6e0-f81f-47d4-9062-87c2b3366c0b,parameter,theta zero | theta one,33,8,1.0
+f7ad96e2-b554-4b7b-8376-c1269839ee32,flat line,,36,8,1.0
+08fbd498-d602-47f6-a8b2-d3305faa925c,dimension,n-dimensional vector | m by n dimensional matrix | 3x1 matrix | 3x2 matrix | 4 x 1 matrix,65,14,1.0
+87a85322-70ba-4917-bff2-83cfa4c228ee,land area,,104,22,1.0
+2986e0e1-9750-4a98-81fa-4edb3e16e924,transpose,x1 transpose,111,23,1.0
+02c993f8-2c6b-463a-aad5-5b422e67a9e2,semicolon,,126,26,1.0
+9dfded4f-29ef-4644-9ba0-4490d73d4c1b,histogram,hist command,128,26,1.0
+c9a0a8f6-18b5-446f-9670-e0af21e28826,workspace,Octave workspace,132,27,1.0
+36b0ca03-e125-4a62-8f6a-8f8d2c945805,color map,color map gray,148,29,1.0
+6b9637ed-9e07-4939-97e3-2790e13033d4,color bar,,148,29,1.0
+cfa4e290-334c-4253-81f6-0a47e27dd324,functions,,152,30,1.0
+2dbf79b0-d902-4f94-b2a6-e58d800d8589,threshold,threshold hypothesis,165,32,1.0
+24fc194c-e6af-4b06-93f8-4b6dd35dcae9,cost term,,179,35,1.0
+076e0ec8-5fd5-4272-bab6-b3caaeb6a669,exit flag,,195,37,1.0
+87284eac-6d84-4068-b59e-21f494f58a93,trade off,,210,40,1.0
+46c57b0b-6a7b-48e0-89ee-ac3e91af120a,BrainPort,,230,44,1.0
+373dcf2b-2982-43bf-9acb-18aaa0e66d71,dendrites,,232,45,1.0
+51f6f8e4-f516-4232-b0ce-9e3b143b1d70,bias unit,bias neuron,233,45,1.0
+29c006f5-2d43-44bd-8804-f532c0bac209,bias term,theta0,256,50,1.0
+01f22e91-0ca1-4e6a-bc85-6a465608068b,precision,,346,67,1.0
+f65c52fe-4597-42df-a11b-5e80af45c2fd,zero mean,,448,83,1.0
+e809fe17-721c-4bcb-bfe9-af91b36ef4c3,U reduced,,461,86,1.0
+b2173b9e-96ef-4951-8c6c-3900de8f7080,anomalous,,467,87,1.0
+80c09874-7f42-4e9f-9bda-99237e30a998,Photo OCR,Photo Optical Character Recognition,582,107,1.0
+7bf0ebe6-299f-4863-9d07-ed49f4e84ac5,step size,slide parameter,587,108,1.0
+a45a9f3c-8fa1-4b4d-923c-76c7f80d455b,clustering,clustering algorithm | cluster,12,4,1.0
+d8aae724-8c55-4865-a476-82773f2fe509,hypothesis,h | hypothesis function,22,5,1.0
+11954cd4-fbb3-4ec7-96c5-36ee4e48dbc1,derivative,partial derivative | partial symbols | d d theta | dd theta,44,10,1.0
+eb281c65-bc1b-4eba-a059-c940cd160eca,"i, j entry",A sub-strip IJ,56,12,1.0
+30e54840-b10f-4023-98e6-495478af978b,jth column,,56,12,1.0
+0a343af8-0434-4095-8bb0-2a6f7f83c9bc,row vector,theta transpose,90,18,1.0
+efde744f-1ecf-4d5f-b4b9-97fbad67586c,logical OR,,125,26,1.0
+b935ba4a-1719-4929-8139-e983f95c064e,CD command,change directory,131,27,1.0
+c37f8ed8-b47c-409d-ada8-171984ceb009,assignment,,134,27,1.0
+1281cd88-657f-4b09-bfc7-4cf735f656fe,prediction,predictions,167,32,1.0
+3929f3f7-6633-4948-a8af-1f0b834b94c9,half space,half plane,175,34,1.0
+a37e9ff7-1c9a-4459-aa7a-ea75e2ab0ae5,-log(h(x)),,181,35,1.0
+d437fd46-4241-4f4a-b778-2141a91299be,generalize,generalized,203,39,1.0
+f7e6d688-58b8-4657-b444-d34220ae3add,polynomial,fourth other polynomial | high order polynomial,203,39,1.0
+151eb6c0-5216-4326-9fb7-a408bc165f24,RGB images,,226,43,1.0
+3c7a09bf-33a2-474b-9483-b022c0ea2208,activation,,235,45,1.0
+dfa1b167-ae0a-4960-8581-f4b16b66419a,x1 XNOR x2,x1 xnor x2,249,48,1.0
+124b1fe0-f627-48b7-820b-96f9836a5634,delta term,delta superscript l subscript j | delta term,260,51,1.0
+0479322e-31da-40f5-82a0-4b2983bfbcf7,gradApprox,,280,54,1.0
+bf23323e-2a86-4401-b6f0-42999505820f,non-convex,,290,56,1.0
+9a63c281-2385-4928-bbcc-668f371f09eb,confidence,,294,57,1.0
+4bc03183-de77-4611-b748-61fdc3e9b887,diagnostic,,298,58,1.0
+1763f387-9ae8-4a60-8771-0180ef92328d,test error,j subscript test,300,59,1.0
+37f89dcb-4ee4-4957-b678-be6000c63e51,feature xj,Xj,334,65,1.0
+6ee85fe0-6cd3-4796-b39a-0ec13236fc09,Perceptron,,350,68,1.0
+0caa15c4-35b6-45a0-a322-a5142004dbfd,cost1 of z,cost subscript 1 of z,359,69,1.0
+3d9644f8-e5e5-426f-95fa-6ebfa27b16c5,projection,P superscript I,373,71,1.0
+4bbcee20-679d-4a94-9839-7ccf9b5a60b8,similarity,SIM,388,73,1.0
+f5a8c36d-46f3-4d90-a01e-44c5cd83cb6f,2D surface,,433,80,1.0
+d55b6d5e-6b19-49ff-a7eb-1a85230de7a9,fit p of x,fit the model p of x,485,90,1.0
+51c0e4a2-6318-415d-867e-644f2f0163a4,Map Reduce,Map Reduce,550,101,1.0
+3fb0e329-f2a9-48ae-ba60-48ae827f0352,monitoring,,567,104,1.0
+a19de4a5-dde3-48da-991c-a41be9d4e395,optimizing,,567,104,1.0
+7219fac2-f2d1-4091-adad-65cf88c71f65,classifier,,591,108,1.0
+3c2104e0-91c4-4fc3-8623-633facd44ddb,spam filter,,1,2,1.0
+8cea39d2-e8dc-44cb-b24c-d2e1b198959b,probability,chance,7,3,1.0
+b80b5a9d-4fbb-496c-9562-aecda5c88896,ith element,yi,57,12,1.0
+1c4d1ea9-12b5-44ba-a082-4555421a3e1d,superscript,superscript 2,87,18,1.0
+497823f6-fc22-4061-8718-ffef7519f9e6,convergence,converged,100,21,1.0
+d44c8f8f-2837-4e43-8f67-6647d0afa416,cubic model,cubic function,105,22,1.0
+84faee20-1f3e-4a38-b4b2-67dd8aed4f40,X transpose,X prime,112,23,1.0
+11f2ebfe-5f9f-44ef-b313-57609a89c39e,logical AND,double ampersand sign,125,26,1.0
+af865e38-7b13-451b-9219-b7d98abf29ec,format long,,126,26,1.0
+1627e411-72e3-4eaf-88c9-1c66cccf3aae,PWD command,,131,27,1.0
+c996047e-f5f2-48ed-9a70-67dc2dceb590,who command,who function,132,27,1.0
+a709247d-9a97-475a-af92-bc7878f2d641,row maximum,"max A, this funny notation, two",142,28,1.0
+7863f10e-a7c4-47ec-a294-43a91b303161,axis scales,change axis,147,29,1.0
+6773cacd-2f0b-4f51-b0d8-3514eaaa7347,search path,Octave search path,153,30,1.0
+d7763394-0919-4dc5-ab6c-27bb12a62957,compact way,more compact way,185,36,1.0
+7ca01f61-edca-4fbe-9409-22fa094e0614,square norm,,214,41,1.0
+326afdfa-b9c5-443c-8397-2a2228c15c9d,Haptic Belt,,230,44,1.0
+d2bdcb27-4990-4d29-a56c-b5127fd026c2,input layer,Layer 1,234,45,1.0
+dd09bc06-f81d-43ad-8199-3e6b357b8850,hidden unit,hidden units,236,45,1.0
+ed1fe6da-4c48-45b3-8a67-153a399eef55,OR function,logical OR function,246,47,1.0
+f6f6bf9c-e455-4edd-92f6-2a1f7f9e241a,accumulator,accumulators,262,51,1.0
+fd84b818-dff8-46b8-9d68-dc97f716dc33,output unit,,267,52,1.0
+7951701f-4583-45de-a8f7-15cce35e5847,punctuation,,335,65,1.0
+eedc097d-5f52-4268-bab6-3518c601b970,spam emails,,332,65,1.0
+1fb24643-336f-437c-94f7-23000b1547cf,performance,performance of the learning algorithm,342,66,1.0
+abcf37e2-0519-48b1-952c-6ba13b476cbe,parameter C,C,393,73,1.0
+8959450f-1b24-4b5b-878f-833345090b95,higher bias,lower variance,393,73,1.0
+d9062ebd-fa66-4ac0-ba01-1837a44f0f89,compression,,457,85,1.0
+b2012c97-7577-424d-bff1-107270e58c84,data center,,469,87,1.0
+52eb1818-8a77-4e5a-a2d7-37127b2ebb94,new example,,479,89,1.0
+2509824e-7a5c-436a-a252-3d795adcc98f,square root,x to the 0.5,497,92,1.0
+d92332c6-7939-4ee4-ab16-988fcf322abe,mean rating,,545,100,1.0
+0f416e2b-531d-4fcb-8102-49a4c5854204,parallelize,parallelize your computation,560,103,1.0
+5b5034b9-30a9-4193-b79f-984a377879e4,upper bound,,606,110,1.0
+c473932c-e17b-4e07-bea5-70b9f9e070d7,human genome,,2,2,1.0
+94e49078-d627-47c4-8e9c-5803e554c0fe,scalar value,,6,3,1.0
+20a1e1a8-fce9-4e31-9342-31695a7e0a91,labeled data,,18,4,1.0
+55d310ed-6687-4da3-bd4d-58c354acf7d0,training set,,20,5,1.0
+27bef251-3996-4040-8508-31d91ed3cffc,contour plot,contour plots | contour figures,34,8,1.0
+bc604141-9696-449e-82f5-ee9f26ea6399,local optima,local optima,51,11,1.0
+ad81aade-775e-420e-a23f-4d3fd0306284,zero feature,x subscript 0,89,18,1.0
+f9620039-4e66-4ef9-a748-5c5ca51304ed,DISP command,Display,126,26,1.0
+76041ec2-1419-48c9-b5d1-f731b2d76850,format short,,126,26,1.0
+6bc42568-d45e-4cc8-90e3-f012e6a58d39,help command,help function,129,26,1.0
+76a08624-517d-4c0c-8f48-fb3c06a4fbf8,ascii format,-ascii,133,27,1.0
+8e1bb74c-d89e-42d9-89f0-322df7ccca83,magic square,magic squares,140,28,1.0
+7127520a-657f-4d2e-8248-14005b680e02,sum function,"sum(a) | sum(A, 1) | sum(A,2)",141,28,1.0
+e8c5b36e-3e2e-4aff-90a8-d734fd252a35,if statement,if-else if-else statement | else if,151,30,1.0
+47b09208-9a50-4253-80ba-57ed3ff0cc83,exit command,,151,30,1.0
+7b0e2e4e-e8e9-409f-818e-3fa4911a1533,log function,log z,181,35,1.0
+28148dc8-7858-43a6-9a13-f4f84a5cfecf,underfitting,,202,39,1.0
+900d2bea-c72c-498d-b25f-3e4fa4b39425,output layer,final layer | Layer 3,234,45,1.0
+61350c44-733b-4c31-84f5-bdeab010cb8b,element-wise,element-wise to each of the z2's elements,239,46,1.0
+81fd551e-3f02-428d-8aaa-2c3937881369,architecture,,242,46,1.0
+267a0f5c-2111-4aaf-b024-f83fc589d74f,XOR function,xor function,247,47,1.0
+272a1f59-2880-48f0-8efe-8c98b33f553f,postal codes,zip codes,251,48,1.0
+64a0d493-2658-4ac2-a267-aa6d3c6252b3,weighted sum,,269,52,1.0
+4ceda010-efb9-42e8-b6e4-599a26431e62,human driver,,293,57,1.0
+2271c628-0521-41d7-96b5-44fc22d4eb18,email header,email headers,335,65,1.0
+f3c055db-ab78-4428-8bce-535a223c4b99,spam problem,,335,65,1.0
+b7b9e448-b26a-4c4d-8b91-9fd01cdaeb59,error metric,error metrics,344,67,1.0
+0d59bfef-225d-4c73-a3a6-7471b7943fce,human expert,human experts | expert human English speaker | good English speaker | expert realtor | expert in pricing or selling houses,355,68,1.0
+dc4d21cc-273c-466b-bea2-95e3d2ce3eed,vector theta,theta,372,71,1.0
+853b22a5-bc3a-4d87-aedc-b63c63621426,Elbow Method,the Elbow Method,424,79,1.0
+36e0bbdc-6111-4b05-8b62-e40bc44a0807,distortion J,distortion,424,79,1.0
+f60376b7-5d23-4fc6-be90-ba7620ee5b96,eigenvectors,high in vectors,445,83,1.0
+055544a5-5857-485c-888a-1d1a6f9c0864,project data,projecting data,444,83,1.0
+ea7c20a9-07a8-4d23-9ae4-91ae1dcc85f9,running time,,459,86,1.0
+e1645d07-214b-4f1a-8300-008264f5589f,over-fitting,,462,86,1.0
+d8de90ba-a915-41b0-90db-4a6d77c39560,surface plot,3-D surface,480,89,1.0
+e8b51797-11fd-4d4c-85ed-1f20a46fe629,Gaussian fit,fit a Gaussian,498,92,1.0
+9c6877d7-3a76-4060-be12-5419baa860a1,correlations,correlated,507,93,1.0
+035894d7-ed2c-42f6-8580-b75c2be6c700,axis aligned,,512,94,1.0
+83a8e28a-9a20-4807-9de6-aad18d3095df,rating scale,1 to 5 star rating | 1 to 5 star scale,517,95,1.0
+3d745d76-b198-4460-8ae7-c2d389d15967,regularizing,regularized,537,98,1.0
+f5e27932-8402-4808-a9dd-0ad612f9d0ba,matrix theta,capital theta | matrix theta transpose,540,99,1.0
+21800a2d-7809-4caf-9953-14a3a0101ce9,partial sums,,580,106,1.0
+4f2d7c95-bab4-4c23-b7fe-4656f0441bec,aspect ratio,,586,108,1.0
+9ad96677-003b-4d06-9042-5cd02293b0be,photo tagging,,1,2,1.0
+bf2a4c10-0a34-45ba-b320-0519182dc58c,audio sources,,16,4,1.0
+b8f45b9a-558e-40d8-bfb5-9532e8ae0115,cost function,squared error function | squared error cost function | error function | squared error cost,26,6,1.0
+1dff2503-6d6d-4030-be6e-1f556c1f0ee1,local minimum,,39,9,1.0
+0df621bf-6cd7-4a99-9042-9112022e1db7,vertical axis,,39,9,1.0
+ac2af24c-aba8-4af6-8b01-5c4278b61139,learning rate,alpha,41,9,1.0
+953c3aa9-4363-4741-94e9-f2946b208901,3 by 1 matrix,3 dimensional vector,62,13,1.0
+db6fbc9f-4d59-461e-a8c3-e6479134318d,vectorization,,70,14,1.0
+d418590e-484b-4f0d-9240-b99bfa03224a,square matrix,m by m matrix,81,17,1.0
+bfdd1c85-17d3-487f-96dd-a2ed85607bfc,inner product,theta transpose X,90,18,1.0
+755c65ec-8eee-4b56-b12a-1dab1f772ee7,Octave prompt,default Octave prompt | PS1,125,26,1.0
+d5c78795-4647-4de4-893b-47a1a0a30955,column vector,,127,26,1.0
+13652c9d-50fe-420d-80a5-60ee563981e8,binary format,,133,27,1.0
+e05fa511-1d45-4adf-afae-ff13d7d40176,concatenation,concatenating,135,27,1.0
+c5494ec6-3d84-4e1f-8404-2c29ef8472e1,close command,close,146,29,1.0
+1707dc02-e558-457a-a3a4-af68d8129df1,figure number,figure 1 | figure two,146,29,1.0
+19b5af0c-8d34-4e1b-95f6-0973323bad08,function name,,152,30,1.0
+43019789-f35e-467c-8f02-b9d99d762941,design matrix,,154,30,1.0
+0a820c52-cf96-4207-8a50-5b0eb0e66f20,squared error,,155,30,1.0
+417f1392-4e2a-4abe-8af3-a75b8082299a,straight line,,175,34,1.0
+8615a50b-2f09-41e1-adf5-b810b6d870c2,-log(1- h(x)),,181,35,1.0
+35bfed66-78f8-4ade-bf75-5ea2d3ffb701,initial guess,initial theta,194,37,1.0
+16b3758f-0d3b-43e4-a936-2a0bc31d1160,X transpose X,X transpose X will be non-invertible | X transpose X is singular | X transpose X matrix,216,41,1.0
+c837f625-9491-4bae-bf13-4d8222e99376,feature space,,225,43,1.0
+859aac13-d54d-4820-8e71-6b43eb01465d,logistic unit,,233,45,1.0
+e19652ad-dd83-4406-b13b-e6db7dbac5df,parameterized,parameterized by parameters,236,45,1.0
+211d0f10-6222-47a4-8831-f1e8d5df4726,squared arrow,,267,52,1.0
+aca0cf0b-e867-4643-b14c-5e73f5975cf4,initial value,,282,55,1.0
+49df00d3-798a-4795-827e-00d7d2be87d6,input feature,features x,286,56,1.0
+eb94b750-381c-4688-bae1-1f1e5a93566e,hidden layers,,288,56,1.0
+92523bfa-1243-42da-8dc6-c85e726bc345,training data,,290,56,1.0
+fdbb2bdd-b465-4f2d-9806-e343b7a4fddd,visualization,,293,57,1.0
+9760c123-54a5-4678-b0d3-48efc87a4c1a,one lane road,,294,57,1.0
+2777e323-42bf-42e2-96e6-6f241413d3f7,two lane road,,294,57,1.0
+dd20d43c-2f24-4ec0-8616-2d79cdf97b4e,proxy avenues,,296,58,1.0
+c92481b5-4294-4961-9de3-6bced2ed1f27,email message,,335,65,1.0
+31281f7e-1199-451f-85d0-223ed4922bb8,true positive,,346,67,1.0
+70946cf9-6323-41ad-9302-ab0370b4529f,true negative,,346,67,1.0
+9c6a8093-82c7-4d33-aa67-a10d229737cd,norm of theta,squared norm of theta,376,71,1.0
+888ccf96-00d3-4b0d-81d2-84a7e2ac8e8b,linear kernel,"0 term linear kernel | kernel called linear | using kernel called linear | use linear kernel meaning | linear kernel second choice | linear kernel gaussian kernel | linear kernel gaussian | linear kernel want | linear kernel, meaning no kernel | linear kernel, or the Gaussian kernel | linear kernel and the Gaussian kernel",396,74,1.0
+c647dbe6-f85a-4247-b844-869d7bf09aa9,string kernel,,401,74,1.0
+0b93ab56-101b-42cf-8478-20ee565c899b,global optima,,420,78,1.0
+5d31e41e-f7a8-4995-8ceb-9ae5dd709b0c,sigma squared,sigma squared 1 | sigma squared 2,480,89,1.0
+050f8419-c298-4da2-9b8a-70f75dce28ff,manufacturing,,494,91,1.0
+6503a7c9-48d8-46cd-8faf-036d55b1cc08,extra feature,extra features,512,94,1.0
+47cddf46-ec75-4f78-bb3a-131c1a5d1ce1,scales better,scales less well,512,94,1.0
+945a7448-dd45-4b9f-bdf7-eef850e41f01,movie ratings,,517,95,1.0
+10424f59-26bf-45ba-b8dc-477d8e89b279,human learning,,3,2,1.0
+f8deb2a2-d072-4baa-b749-b92eb25f24d8,global minimum,,47,10,1.0
+9ffa9f78-ae1a-4747-a73c-9e1da973ca06,matrix element,entries,56,12,1.0
+15f7daa5-2716-45e5-b164-8156b3d01b10,number of rows,,65,14,1.0
+4da95282-330a-43f3-886e-99bb7046648e,linear algebra,linear algebra review,85,17,1.0
+5ddb77a4-ec86-47fc-aaf4-efca65edd6bf,feature vector,X superscript I | X | x,89,18,1.0
+9079e116-2aa9-4c1a-9533-02bdc102f8ac,matrix inverse,X inverse,110,23,1.0
+2f0b15fc-37a6-4fbb-b07c-bd3e2cbeaca4,regularization,,118,24,1.0
+c660dc2d-533f-4ff9-bbe0-d0c681c94c8d,magic function,magic(3),140,28,1.0
+20d8ccf8-71b4-428b-a417-163764e3cb3d,negative class,,164,32,1.0
+f0063757-06b8-4160-b6f0-9f729a48ad2e,positive class,,164,32,1.0
+e7b3d21e-64d0-4566-8a58-d6db447fc51d,pseudo inverse,pinv function,216,41,1.0
+a4fe6c50-f6f3-45e1-9338-22225ac0fe09,Neural Network,neural networks | Neutral networks,223,43,1.0
+84ae2dd3-8acf-4342-9af4-146cf6fb5925,symmetric ways,problem of symmetric ways | symmetry breaking,284,55,1.0
+387f0ba8-5231-4276-9189-8315ceba2b73,one-hot vector,vector like that,286,56,1.0
+5a76c956-0c80-48ea-9d2c-5c3aabdd0db1,global optimum,,290,56,1.0
+ea9aa282-c05a-4612-9bae-74aa6a323826,training error,,299,59,1.0
+2cdb7f6e-7a71-4f9c-a8bc-0e14b1c8190a,validation set,,308,60,1.0
+6bcb97bf-11c2-4189-b3cf-e23d48074339,test set error,J test,316,62,1.0
+1d501e8a-bbe6-469f-9093-024e8846ee6d,error analysis,,336,65,1.0
+9ae11f1a-53b9-409e-92fd-a01556dd2567,skewed classes,,344,67,1.0
+6c386c2e-d093-4ba9-bfe7-5f4cb0d00327,false negative,,346,67,1.0
+9c1fbca9-a30f-4f6d-8c48-0b6dea079d46,intercept term,X0,380,72,1.0
+9de571d0-69d2-4764-8fca-31836a194025,mu subscript k,mu-k | mu k,415,77,1.0
+c000dd8b-1851-4456-9eb6-8fdef76372cd,pilot aptitude,aptitude,430,80,1.0
+cb3fbcbd-ac40-4a65-be37-50b3d4d51b34,3D point cloud,,433,80,1.0
+64988d6d-479e-4acf-9d9a-9bc2b4ef5274,original model,,512,94,1.0
+c516a75b-0c0e-4918-95f6-044f6e3fafe6,missing values,,519,95,1.0
+8dee2659-db68-4349-acd9-eac9dec406f4,learn features,learning the features,536,98,1.0
+98efc717-a488-4471-8f73-c9f8929ffc85,vectorized way,,540,99,1.0
+49fa92ca-7709-4a78-8ae6-7fa5bd5e7ca6,average rating,,545,100,1.0
+d6ae9d95-8300-4604-8963-e87761d1fc77,learning curve,,565,104,1.0
+7a602995-37ff-491d-af30-950d02698174,product search,,570,105,1.0
+6726db60-0811-4344-9926-b9dfebd2d33f,MapReduce idea,map reduce idea | MapReduce technique,576,106,1.0
+d7c3adbd-ba89-4ac4-b15c-8ab6c9ac62ab,text detection,,584,107,1.0
+30e6b32d-ad4c-4674-a6ca-6ba707bb33ff,bounding boxes,rectangles,590,108,1.0
+3e293871-38fd-4a88-b3b6-0b6061a3905f,synthetic data,source synthetic data,595,109,1.0
+aecf46cf-6ec8-440f-bfda-4046764095e6,Gaussian noise,random Gaussian noise,598,109,1.0
+8afd9321-f384-4e92-a33f-4d91dde59eda,bias falsifier,low bias falsifier,598,109,1.0
+91bf66ae-1fc3-4d62-a059-ba3842fdaa42,crowd sourcing,crowd sourced data labeling,601,109,1.0
+50d2c3d9-fd97-41f2-9cc1-c81b1b1ff971,pre-processing,,607,110,1.0
+255f1979-e863-429c-abc2-d58e88e6cbaf,database mining,,2,2,1.0
+34059f59-30c1-4e70-bc90-4f1fb73e29d4,medical records,,2,2,1.0
+79c60eec-0261-4f0e-983e-17aeca4b423e,computer vision,,3,2,1.0
+33bb171d-d7e8-4a40-b4f0-4c842a669649,gene expression,,13,4,1.0
+ad7ab091-a6da-44a0-94c8-73b1780b76d7,linear function,straight line function,23,5,1.0
+25cdec3f-2283-4e09-902e-0eb5ab76a26f,horizontal axis,,29,7,1.0
+7cf3dca4-1f12-47c1-9351-3826b9e7273b,cost function J,,38,9,1.0
+9ee23cfb-f422-48fc-b045-844277aaa534,truth assertion,equal sign,41,9,1.0
+7247e7eb-e234-410c-ab54-294a8fec8c27,convex function,,52,11,1.0
+7c955a9e-7751-4e3a-9b7b-2cffe818d3fc,matrix notation,,58,12,1.0
+b198eee4-1254-4924-ae9f-4bccfc593e99,matrix addition,addition of matrices | add matrices,60,13,1.0
+5f9612f6-1007-4049-a577-0c642af03f41,same dimensions,same dimension,60,13,1.0
+4721a958-d227-4584-88d0-d3e5dc2ded55,vector addition,addition of vectors,62,13,1.0
+7723a6f2-12a3-4a27-8171-89a80785b855,matrix division,dividing a matrix by a number,61,13,1.0
+32860033-5580-4a15-9ee6-1de121899ef7,Identity Matrix,identity matrix | I | I subscript n x n | n x n identity matrix,78,16,1.0
+1f36d7a2-3f46-4382-adfd-0edcafb1fbfb,round off error,,83,17,1.0
+5ce92732-162d-4284-a0ec-2a0d441f13bc,singular matrix,degenerate matrix,84,17,1.0
+a8527934-b143-49c6-9bfb-690ec6ced589,feature scaling,feature skill,94,20,1.0
+bec4808e-b074-4aa5-aa8a-e0bc73538dbe,range of values,,102,21,1.0
+a4c501cd-a527-4f0f-bc1e-a0107060af53,quadratic model,quadratic function,105,22,1.0
+398645e4-57d1-4058-9cfb-be797ad49418,normal equation,normal equation method,108,23,1.0
+be94287e-f2e1-434e-93cd-df44716c493c,Sprintf command,sprintf,126,26,1.0
+bb99ed0f-6d7e-4e0f-9027-c55086062a41,break statement,break,150,30,1.0
+dbc34828-d346-4305-b0ad-e9613adf5d5e,multiple values,multiple arguments,153,30,1.0
+69c017a9-a07e-4aaf-84c6-e78f5ba7135c,quadratic terms,,223,43,1.0
+37525ae8-3bc0-4014-8066-f11189a60f6c,auditory cortex,,229,44,1.0
+34db8a79-2f72-46a3-8490-915866041227,number of units,number of neurons,255,50,1.0
+f363b6b4-d55b-4a4e-b085-bd4728782e3a,backpropagation,back prop | backpropagation algorithm,268,52,1.0
+1430f30c-65cb-44d8-acd3-23368c7e07cf,model selection,model selection process,303,60,1.0
+bdc006ae-c53f-4e09-b50d-fdc3642ff153,spam classifier,spam classification,332,65,1.0
+9db0ae85-e09e-469d-a5c8-ab59ea5f0b33,phishing emails,phishing emails basically emails trying to persuade you to give them your password,338,66,1.0
+63cd330a-d5fe-438c-b5f8-5b04da0a67d6,hypothesis form,,362,69,1.0
+897b77e1-ef6b-465e-9ab2-6d93feb06c8f,distance metric,,391,73,1.0
+cff273bd-f748-47d8-89b2-97307b6522ae,higher variance,lower bias,393,73,1.0
+d832c3e4-7b9f-4a73-8d51-aec2dc5c81d8,coherent groups,,407,75,1.0
+40b53317-7712-41d7-9298-5d7022100a01,mu subscript ci,,415,77,1.0
+f85793eb-9515-414e-88fc-cea31555a278,linear subspace,,440,82,1.0
+1c10d8f7-8c11-4e18-927b-c8223d15f7eb,random variable,,470,88,1.0
+dc59e3a7-19fd-4811-bca9-669aeb9e54ba,choose features,,478,89,1.0
+e5f06136-1124-4c79-80bf-528365f31f4b,false positives,,488,90,1.0
+bc668b03-7d9d-4391-aff5-537921fe8893,fraud detection,,493,91,1.0
+de6d2383-c48b-4514-95b9-a91360aa03ae,number of users,NU,518,95,1.0
+95f99bf6-2427-4400-980a-47dbca456f01,low rank matrix,,541,99,1.0
+44de9e10-5819-413b-a436-3e2c42555b3c,computer memory,,552,102,1.0
+835b820a-15d6-40ac-a71b-a913210462a8,parameter space,,554,102,1.0
+eb31b482-2adc-4a09-ab80-466853457910,mini batch size,mini batch size,558,103,1.0
+49933a0c-c95d-4cc2-85b7-63518389f37e,network latency,,580,106,1.0
+39611ca1-3365-4e40-a32e-585c44a4ec70,sliding windows,sliding windows.,586,108,1.0
+c6e57fc5-f87c-45aa-a279-e9e3eb7efecb,machine learning,,0,1,1.0
+923ba997-72d7-499d-ba2a-cb7c0f896337,state of the art,state-of-the-art,1,2,1.0
+b577efad-a263-47a5-a8a0-52b0f27b06d7,clickstream data,,2,2,1.0
+ae3384ef-22a8-4067-87ed-af1b1913843c,audio processing,,16,4,1.0
+679e50e7-b75c-4e44-ba56-90cb692490c7,training example,single training example | ith training example,21,5,1.0
+25760eb3-0aae-4b5e-a66f-7bc10771630a,output variables,target variable,21,5,1.0
+120e46d8-d8a5-4e92-af48-adeb3f7630ab,gradient descent,,38,9,1.0
+0a690adf-504c-46c3-ab4a-67fa514a8a67,one index vector,one index version,58,12,1.0
+926518be-31a1-4709-b036-acb4c83a9fe7,SIMD parallelism,,75,15,1.0
+c9846c2d-1e65-4ad4-bbc8-f782cf8446ac,slow convergence,,102,21,1.0
+cd968180-bae7-411e-9f4f-2d009ff0409d,third-order term,,105,22,1.0
+6e99eb43-2665-41c1-9575-25b8f3874b0a,parameter vector,n+1-dimensional parameter vector,109,23,1.0
+7ec2f64c-a5a7-403a-8739-c41e218e8a3a,linear dependent,linearly dependent,119,24,1.0
+ab076640-0c08-4367-8f38-03aee65b353d,warmUpExercise(),warmUpExercise.m,121,25,1.0
+8ba29e93-a746-4628-912e-fb497425b0c5,sigmoid function,logistic function,168,33,1.0
+a5280449-dc0f-4c26-a949-5ebf687a3d1f,polynomial terms,higher order polynomial terms,176,34,1.0
+3f400e9e-b75e-4ed5-9a3f-c6d1ba4f50b4,software library,,192,37,1.0
+b9b325ab-23a5-412d-a119-3acf198ff4b7,activation value,activation values,236,45,1.0
+a56a7a7e-3d8a-4016-8eb5-e5837a86b3a1,parameter matrix,parameter matrices,272,53,1.0
+417ba22b-a854-4938-9bb2-cdeee7ff524b,network training,,294,57,1.0
+1eff3c06-00d6-414a-bb09-4e57a97f7c84,m subscript test,,299,59,1.0
+46d280cb-bafb-4a6f-b8d1-bf9430fb2af0,polynomial model,fourth order polynomial model,308,60,1.0
+e9af9704-3f0d-4647-9f8e-c129aac45f26,Mercer's Theorem,Mercer's theorem,399,74,1.0
+985bb27f-cb78-43b1-b557-e9f39472b812,decision bounday,,401,74,1.0
+aa4d8d98-0367-4dec-ac96-7d207a4b007c,galaxy formation,,407,75,1.0
+17929dfd-7f1d-4956-8f0b-7bc789805217,squared distance,,411,76,1.0
+ac993039-4083-45be-8a6b-627387054be3,cluster centroid,centroid,412,76,1.0
+10e4af6c-b782-4787-95c6-1ed9973b5c41,data compression,,429,80,1.0
+3af45d4e-6af8-427d-a8b9-f721013f1841,project the data,projected the data | project it onto 2D,432,80,1.0
+c000ff9a-a708-4904-b241-5f3f01b079cd,projection error,,438,82,1.0
+8a0b7510-4906-475d-8f2d-00146b9bc16d,probability of x,,467,87,1.0
+e89f1fc4-4a36-4763-a84b-153131694bc2,computer cluster,,469,87,1.0
+337c38e8-3a91-48a4-9970-8ca871e9f7ce,product notation,product symbol | taking the product of a set of values,477,89,1.0
+f23478a4-ecd8-4ea5-a6e8-79eb9aae910d,number of movies,Nm,518,95,1.0
+69535853-3dee-41f3-9130-beb7f2ba1d05,feature learning,,529,97,1.0
+36fb55be-f9d8-46a1-afa3-4d1118a317ab,parameters theta,thetas,532,97,1.0
+284cc465-04ca-4a5f-95de-1e4fc72c7db0,learn parameters,,537,98,1.0
+dfb2ff65-4f75-45a0-b7da-94d583ac2693,predicted rating,predicted ratings,540,99,1.0
+139c29e4-94a3-4aa7-8057-bc674bac2820,running estimate,,563,104,1.0
+bfebe8cf-b128-4403-b1a9-c11d36960128,iteration number,,566,104,1.0
+ce5633e5-9d68-49ac-b733-edcd540a7e52,user preferences,,570,105,1.0
+7d4ddf4c-d58b-4903-9af0-93eaaa9f4bef,learning to rank,learning to rank phones,573,105,1.0
+0c71d347-535e-4558-b009-3d8ea2700fa4,ceiling analysis,,603,110,1.0
+a72c7683-80b6-4902-86cd-1049aacafe09,upside potential,,606,110,1.0
+962d583c-0126-4182-b4b7-5cee5e0a2d01,web search engine,web search,1,2,1.0
+2b67ec55-5b77-429b-97ce-a92653283319,linear regression,univariate linear regression,23,5,1.0
+c6bbbbf7-1501-423f-9c07-1e51166b6d23,straight line fit,straight line fits,28,7,1.0
+3a1c31a8-e90d-47cc-8e28-558dea3594a1,vertical distance,,30,7,1.0
+0d0135d1-fb0a-48a4-b0da-df40b65f5bca,linear hypothesis,,50,11,1.0
+f013eee8-9f50-4df7-bc67-775c2d162e30,zero index vector,zero index version,58,12,1.0
+a6508184-213f-4f41-9fa1-02afa75e5dd6,number of columns,,65,14,1.0
+e9084e66-59c2-4de5-9025-680aa1f11810,matrix dimensions,,72,15,1.0
+67224f80-f8a3-47df-a493-b595f4b62323,invertible matrix,invertible,117,24,1.0
+cac64b99-6a79-480f-9304-62ca2df372d1,submission system,,121,25,1.0
+7297ecef-2baf-4dc7-a2dd-0b5342e1f56f,one-vs-all method,,201,38,1.0
+a88e259f-5c97-4b72-8024-32bac9744545,non-invertibility,,215,41,1.0
+ee278779-2893-415a-abc1-2a07094c81bc,NOT x1 AND NOT x2,,248,48,1.0
+401ae375-b5b1-4f9b-92d7-f9904ee61c1d,gradient checking,numerical gradient checking,276,54,1.0
+2de7e84a-dc86-44b7-ad5e-2af3ec34bd91,steering response,,294,57,1.0
+20379e0b-b44b-430f-b3be-d12aecbbe37a,bias and variance,bias and various issue,310,61,1.0
+e4c9767e-2c77-435b-9dd4-8a42492685d2,training set size,,321,63,1.0
+07ee377d-2004-4809-abe8-ec6f111a6498,stemming software,stemming | stemming idea | porter stemmer,340,66,1.0
+78aed5e7-e4b9-4f63-83aa-93ac0b7be4cf,evaluation metric,evaluation metrics,344,67,1.0
+f2d464cf-0b1d-4e6a-8d26-1fe1171207a7,theta transpose f,,389,73,1.0
+069c5d1c-07ac-4be8-b955-0401b1c1c687,polynomial kernel,,400,74,1.0
+1b01ed35-685c-4593-bb32-eb0dcf2a3bec,chi-square kernel,,401,74,1.0
+2edac509-33bc-41df-827f-ba0f1b3bb04a,image compression,,427,79,1.0
+880b6383-fc3b-4e22-b4d9-b6e86d525d58,compress our data,compressing the data,433,80,1.0
+4659f96b-2a83-4eae-9cfc-b72870c30a7a,covariance matrix,covariance matrix sigma,455,85,1.0
+b7d68efd-39e4-4302-b4c6-639de1c713ab,variance retained,,456,85,1.0
+f16de003-9589-48cc-b3f6-c8b7b8fcfbfc,Anomaly Detection,,466,87,1.0
+ac4a7639-4c17-4d0e-b011-4cc86efa3ec3,bell shaped curve,,470,88,1.0
+c38509d1-8c43-4128-b2c5-4a6161e4cf6e,anomalous example,anomalous examples,481,89,1.0
+997a7fe6-dc6b-4fe4-bcaa-93a2fd781832,positive examples,,491,91,1.0
+82f66729-69c5-4750-bc40-2e7c3ad16ae7,negative examples,,491,91,1.0
+8cbc13b4-c156-46ee-8506-7562ca702921,parameter fitting,parameter estimation problem,509,94,1.0
+df9576a3-2a08-45fa-b4d2-7ca04be2c1d7,diagonal elements,,511,94,1.0
+6c5154bd-8a98-4e24-ace4-3127bdfe08b1,user search query,,571,105,1.0
+1936f847-f809-49d0-a97a-b4afb5ee418d,click on the link,,571,105,1.0
+97ff5459-aa48-4d51-9060-a927acd30b90,audio distortions,,597,109,1.0
+dda4fc97-5221-4951-8c6d-d0157a2591f6,background sounds,,597,109,1.0
+c24a4dd7-dc1a-482a-9664-7b4d959b88e4,learning algorithm,,1,2,1.0
+0cc97416-fc1f-4f83-8518-4b16682e459c,regression problem,regression,6,3,1.0
+79b1e9b2-93e4-4071-9980-fa678693ca6d,objective function,,26,6,1.0
+ff97d377-16db-4b6f-8da6-9b97ec08557b,squared error term,,29,7,1.0
+6b63f213-56d9-4bc7-9de1-e737b8225e99,matrix subtraction,subtract matrices,62,13,1.0
+cd2eb965-e83e-4f5a-8599-0415c9d66aff,vector subtraction,subtraction of vectors,62,13,1.0
+e9e05137-ee4e-4875-869b-24de4aad61d9,multiple variables,multiple features,87,18,1.0
+73680181-523b-457f-991c-97620cc2fef7,number of features,n,87,18,1.0
+cf8255f5-9108-4fa2-b640-c5ddd3cfab57,mean normalization,,96,20,1.0
+4feafb0c-ef2e-4091-baed-fbb35b69b320,threefold increase,3x bigger,103,21,1.0
+02a5c6b7-da22-437b-ab95-2c910ce7e665,redundant features,,118,24,1.0
+cc195f7d-9318-4dbc-988e-afc1ab608a7d,semicolon notation,,135,27,1.0
+4ed5c15d-6c90-42e4-83e5-dac0ec3a957d,load and save data,,138,28,1.0
+a361b473-194e-4db7-a5ce-51f2e3785e24,control statements,control statements octave programs,150,30,1.0
+33ad0a6c-04d0-4b6f-836e-6c65ffe724b6,continue statement,continue,150,30,1.0
+18cea54e-c748-485b-a37b-e268dd25e7b3,conjugate gradient,,191,37,1.0
+4a4cfa5a-1c7b-44ad-a4a7-6a1e67ef4099,convergence status,,195,37,1.0
+1805ed20-d9f8-4020-a5a8-95483af27549,smoother functions,,208,40,1.0
+517fcd63-bfd0-47d9-9148-6f10a02d4ec4,quadratic features,second order terms | quadratic feature | quadratic features,224,43,1.0
+83e11ad1-56d1-4e99-8351-90724384643e,label training set,,225,43,1.0
+e02fd1bf-6c54-4f3f-938f-4c0b2e66c945,computational unit,,232,45,1.0
+951d66e2-bd2b-4a56-895a-d0ce781318ec,linear combination,weighted linear combination,238,46,1.0
+cc3da792-443a-4d05-8eac-a74046c5d2ed,autonomous driving,autonomous navigation,293,57,1.0
+3b2bf3d4-c50d-4008-b29c-b190c15c5304,steering direction,,293,57,1.0
+3ca0a880-a972-41ce-bdb9-7efd2c65efb4,training procedure,,294,57,1.0
+8f0b61ac-3130-4db3-a7ba-f32e2c598d02,training set error,,328,64,1.0
+e1eff814-8363-460f-92e7-4bca2c761ced,email message body,email text,335,65,1.0
+04fc37a1-625e-47a5-b523-3c33b88680e0,low-bias algorithm,low-bias algorithms,353,68,1.0
+70e30eb2-95dd-46b5-83aa-63b8a572c9ea,cost zero function,cost0 of z | cost zero of z | cost0 of theta transpose x,360,69,1.0
+505f7de1-c7de-4564-a196-f4ed181fdb30,linearly separable,,365,70,1.0
+ebe08aac-5478-4103-964f-ab33cb1f9c1f,Pythagoras theorem,,369,71,1.0
+69d170b8-8b54-43fd-9eab-6b9caab5ade1,euclidean distance,,380,72,1.0
+a6e72c14-cb76-4e24-acb5-649606e6ae18,clustering problem,,408,76,1.0
+6c2ecd39-2a7b-4c80-9636-93a1e0feb3c1,move centroid step,,408,76,1.0
+7a339b1c-2435-467a-873f-e38a0daf473f,number of clusters,,409,76,1.0
+f5ab88ec-0bac-4570-88aa-6ec7b18810d5,downstream purpose,"later, downstream purpose | later downstream purpose",426,79,1.0
+d5f9f1d2-930a-4de3-96cf-298c4a6d706c,memory requirement,space requirement,431,80,1.0
+73473a6c-4d0a-4dc3-9265-6327e8f86b80,visualize the data,visualizing the data,435,81,1.0
+4a9a34d5-7a5e-4fe5-858d-385de15221d2,2 dimensional plot,2 dimensional,435,81,1.0
+a7145b76-b55e-44ff-a05a-b2a33b89df75,standard deviation,,443,83,1.0
+f2e46195-dbf4-4bb4-90c2-365f96d307c6,unlabeled examples,,466,87,1.0
+6500b956-7add-4782-bf5a-74a903408165,density estimation,problem of density estimation,477,89,1.0
+527e1423-4270-4e7c-8d0c-1bbf316975d8,fit the parameters,,478,89,1.0
+0c00a91c-deda-42d5-b40a-b5e34b95d28b,vectorized formula,vectorized versions,478,89,1.0
+f70e8ebd-f1be-4e26-a981-b10174759f13,weather prediction,,494,91,1.0
+455544e7-1f35-42f1-8854-fbfcc28389d1,log transformation,log transform | log of x | log x | log x plus 1,496,92,1.0
+4411dcf9-7d80-4781-a209-7499c61ab261,probability region,,503,93,1.0
+a0eecc9f-f40a-486c-937f-056c43567125,fixed training set,,570,105,1.0
+6b81fff3-2feb-471b-bf08-62caa1376acb,vectorized fashion,vectorizing implementation,581,106,1.0
+bfc5c9e9-e8d8-4249-bd21-de519ff67f25,photo OCR pipeline,Photo OCR pipeline | ocr pipeline,584,107,1.0
+0b84f35e-8534-45bf-bc5b-f9efd928ba75,expansion operator,,590,108,1.0
+788707e7-7530-4235-bf57-18f9ad81dada,speech recognition,,596,109,1.0
+0ea32287-ae0d-4b94-b136-1dac61b8cdec,large training set,"large, artificial training set",599,109,1.0
+c22edfa5-97a4-450b-89c4-87e9849b7b24,K-means clustering,,611,111,1.0
+c01f55ad-3757-4428-bb68-5c8a50b4ab0f,autonomous robotics,,2,2,1.0
+ed1263e7-06a2-4a77-bc50-8ba7de435902,supervised learning,,5,3,1.0
+c8e37a9c-37e1-47a0-9205-eb819599e64c,DNA microarray data,,13,4,1.0
+a1331d3e-8177-4ad1-b1d9-f1640718e1ee,market segmentation,,14,4,1.0
+0ba8ef53-515b-4025-8292-2f61ed88e0a5,spam folder problem,spam,18,4,1.0
+cb181e58-d598-4c0d-b189-26fe53b2dc20,bowl shaped surface,bow shaped function | bow shape | bow shaped,34,8,1.0
+176c2178-9ed5-48a1-9c42-cdf4ecd95b2a,concentric ellipses,ellipses,35,8,1.0
+5d492a61-795c-47b8-a752-686aab8fc719,simultaneous update,,51,11,1.0
+c5dde7b1-bff8-4920-90d1-3ae30496a32e,numerical precision,,83,17,1.0
+06b9aa95-248c-432d-ac83-d8cc3a19e238,scale factor of ten,,103,21,1.0
+e13e2360-52f0-4f0d-aab0-4d1d1996528f,logistic regression,,115,23,1.0
+b52218ab-5f88-42af-849c-aec96563032c,function definition,define functions,152,30,1.0
+ce0dccc4-37af-42b2-a982-6758bc136b00,classification task,,170,33,1.0
+d45beabd-3f7d-44bf-9bde-6f073623e61e,non-convex function,nonconvex function,180,35,1.0
+6c3b1dd0-ead2-4929-9ea7-ab8a4241af96,regularization term,,209,40,1.0
+22b2b1db-fe05-422c-9945-61aed1373aba,human echo location,human sonar,230,44,1.0
+fdf4659b-c6a2-4aca-bd63-fce7de3fe9e4,forward propagation,feed forward propagation | feed forward,240,46,1.0
+99560f47-f1f3-4e90-8199-3835df527891,non linear function,non linear hypotheses | non-linear division of boundary,244,47,1.0
+e324fd14-819f-4f4c-b950-fea6335c69b9,activation function,sigmoid activation function,259,51,1.0
+1a12c84b-35c8-4244-ab91-64484df92c10,zero initialization,initialize theta to the vector of all zeros | initializing all of your parameters to zero,282,55,1.0
+f955d8b9-fbff-4c58-be31-a2428c66e787,partial derivatives,,288,56,1.0
+41eebd57-9e6c-4d82-8208-d48c9838b317,polynomial features,product features,297,58,1.0
+e663787b-9350-422b-a426-c69efff01297,overfitting problem,,310,61,1.0
+f12eea8c-0ccd-4b96-9970-3c2481a95b5e,iterative algorithm,,408,76,1.0
+0e640e38-fa27-4c88-a39e-61aec66755ff,cluster assignments,,422,78,1.0
+4b341f83-f8a5-42c5-9518-4617c970845d,data pre-processing,,443,83,1.0
+ec8ce0fc-4d87-4327-9d61-e8826ec1b8b9,dimension reduction,"reducing the dimension of the data | reducing data from 2D to 1D | reducing data from 3 dimensional as in r3, to zi",444,83,1.0
+e4fa87dd-15e0-4adb-8bf4-3ea7ce12b851,mapping from x to z,map it through the same mapping | this mapping from x to z,460,86,1.0
+e5a40715-8c21-4da0-97cc-c774c22b35ce,probability density,,471,88,1.0
+1c1cb67c-787c-467d-889f-1319877f3c57,Gaussian parameters,,491,91,1.0
+e906eb11-811b-47c4-9dfb-98e5245a1f8a,transvalidation set,,493,91,1.0
+04812bf1-ead6-4d9e-92f9-5aeef2faada9,classifying cancers,,494,91,1.0
+5a57f881-758c-4d65-acf1-6c534666a2a9,recommender systems,,516,95,1.0
+9fa86bb9-02cc-4663-812e-175658de3ded,problem formulation,,517,95,1.0
+8ab11ddb-967d-4bd7-b5b0-2fd20808c524,small random values,,536,98,1.0
+1a405802-0c47-452e-bb43-81bbc0519edf,pre-processing step,,547,100,1.0
+d22067b8-a108-480e-ba33-d85456715ee6,spelling correction,,583,107,1.0
+1332fb40-01ce-401e-a1b3-5a9e822d1869,text detection step,,592,108,1.0
+709ac724-eb25-493b-9cdd-002e1ec73686,artificial warpings,artificial distortions,596,109,1.0
+3feab9d8-ac46-46b3-889c-776133125ded,ground truth labels,correct labels,604,110,1.0
+addbfeef-55bf-4423-a636-c1ae59ab5500,minimization problem,minimize over theta0 theta1,25,6,1.0
+49983c49-4152-4810-8ee5-92c1ce7c41e7,4-dimensional vector,R4,57,12,1.0
+6fa1b619-02e8-45e2-bf08-d3245b437274,parallel computation,,75,15,1.0
+9fedfdfa-119d-4ccb-9d89-ac24a39520fb,square root function,,106,22,1.0
+0a8669f5-1100-424c-ad7b-547ed250068d,polynomial functions,,107,22,1.0
+2132810a-5dc3-4ddc-9683-34a57aff4f2d,prototyping language,,123,26,1.0
+6a65742b-39f6-4258-b6c7-5e0c1ee51881,element-wise inverse,,138,28,1.0
+ac15d2a4-1d4f-48e0-9eec-7cfd707906e3,complex computations,computational operations,138,28,1.0
+ac054dd9-7e20-4fea-b354-fe8bbfaa6012,element-wise maximum,max(rand(3)),142,28,1.0
+9b16bb8e-8cee-4341-b4f9-596d84240970,element wise product,A .^ eye(9),143,28,1.0
+95ae41ba-ff43-4c57-ab03-0e4171b42c16,vectorizing notation,,159,31,1.0
+1ffb9dfb-2280-49c6-a4b6-7829ae5f770d,probability of y = 0,,171,33,1.0
+d9986b3b-6f7c-4419-bf3a-a509f317558d,circle of radius one,circle,177,34,1.0
+796c0201-491a-4bf2-a7a2-daef99b76076,single train example,,183,35,1.0
+1a107002-4aac-46fe-b099-530f536f8e63,somatosensory cortex,,229,44,1.0
+3b839ba3-3bfc-49b5-ba49-b50c55878071,matrix of parameters,matrix of weights,236,45,1.0
+0c37fa45-d39c-45ef-a83a-6e6f6d11fee1,nonlinear hypotheses,complex nonlinear hypotheses,243,46,1.0
+8bb38eb1-88cd-4d55-b360-9a34cee66d33,one-sided difference,,278,54,1.0
+eb7ef459-713c-4977-983c-689554603660,connectivity pattern,,286,56,1.0
+af63dd58-1141-4705-82f5-25a30de625e1,optimization process,,292,56,1.0
+3bd24b08-fc8b-4e52-b35c-4918d80f8263,randomly initialized,,293,57,1.0
+d6930e33-4ad5-4a67-9f8a-859dcdb438bf,squared error metric,,300,59,1.0
+5a434523-630e-4e9e-af1c-da86a5fe0ab7,generalization error,,303,60,1.0
+43620389-28bb-4f5e-8d25-5853a31fbe19,degree of polynomial,degree polynomial,303,60,1.0
+22937632-9408-4349-ac6a-4108b0a9a43d,cross-validation set,cross validation set | cross-validation data,308,60,1.0
+a3654a00-d544-4a67-9f3e-e5a56059da9d,underfitting problem,,310,61,1.0
+f1d48b96-f3be-49f4-8371-857dedaeb3dd,high variance regime,,319,62,1.0
+b9ba55de-9ccb-4228-953d-b23281990c71,numerical evaluation,single real number evaluation | single real number evaluation metric | number evaluation metric | real number evaluation metric,340,66,1.0
+9419b50b-4b7a-497a-8ab2-d1bc2b7a4bdb,precision and recall,,348,67,1.0
+11b93469-bc34-45fa-9111-a9e7946ea9a8,classification error,,349,67,1.0
+203d2454-d4f6-44c8-8a2c-4fee1510025a,optimization problem,,359,69,1.0
+50b5b1af-1937-475b-bbe4-a578e0402a2e,safety margin factor,safety factor,363,70,1.0
+6427b45a-e405-47d8-8881-6b3e2e89b7b3,approximation symbol,,382,72,1.0
+6d30683d-b9c9-4b1c-8fe4-032d0fd689ff,nonlinear classifier,complex nonlinear classifiers,386,72,1.0
+4b87effb-8d63-4e6b-bc48-115a41165278,orthogonal distances,,441,82,1.0
+844f12d9-1e44-46e5-814f-4bc3e2fa469b,unsupervised problem,,466,87,1.0
+e47edb7f-2f3e-4c23-abc8-6ab53aa1fd64,system administrator,,469,87,1.0
+5b8a9ee6-448d-408e-98b8-882b45e78386,Gaussian probability,,479,89,1.0
+f5b13078-5878-4948-8612-8d25634f3f05,specific application,,483,90,1.0
+ca220eb8-e779-4cfa-8cad-a1c749fd542b,determinant of sigma,determent of sigma,504,93,1.0
+88998617-7d47-4dff-b37c-d518dbf4e64e,pedestrian detection,,586,108,1.0
+ab1fbb29-f219-4c40-aabc-0977a630a8e1,connected components,,590,108,1.0
+158bfc7a-d618-45e1-aff2-c8d82132c940,massive training set,huge training set,594,109,1.0
+b0619499-66eb-4279-ae2b-dbb3f415c220,computational biology,,2,2,1.0
+c1763b4d-6ad9-4fef-8cf2-e9860d488f7d,autonomous helicopter,autonomous helicopters,2,2,1.0
+c184468d-dce6-4254-b6cc-a4d2a04395e9,discrete value output,,7,3,1.0
+a4b3c45f-4dda-40c0-9089-d5634f60e8b3,unsupervised learning,,11,3,1.0
+e4846d97-52a3-4e45-8759-838420148196,microphone recordings,second microphone recording,16,4,1.0
+c814a38a-ec8a-42c1-9a1d-028dc1ea691a,sum of squares errors,sum of square distances,36,8,1.0
+b1ac1dbe-ff41-4118-8f2a-32a66065769a,scalar multiplication,multiply a matrix by a number,60,13,1.0
+9fc012c7-6d44-455b-8234-2379af0b7587,matrix multiplication,matrix multiplication is not commutative | Matrix multiplication in not commutative,77,16,1.0
+270f0668-530d-4cd8-9c40-bfe2d6cb8422,overshoot the minimum,,101,21,1.0
+252247a7-2c6b-4c1e-a927-7974992ab250,Gaussian distribution,,128,26,1.0
+14577dfb-c9ee-475c-99a8-84b23f029c6b,element-wise squaring,,138,28,1.0
+83526c7c-d653-4a60-b537-6a64e82feb59,base E exponentiation,E to the V,139,28,1.0
+7765ade1-9dea-4fed-9b73-c615f0ec872c,estimated probability,,169,33,1.0
+05422a0d-9e9d-4942-9ed4-2291cecdc575,overall cost function,cost function j of theta | J of theta,184,35,1.0
+43bfa154-a6ec-479d-99e0-1f599bb74d86,vectorize computation,vectorized implementation,238,46,1.0
+3c5da2f1-6a50-4c98-a48a-3282bdaf76f4,single neuron network,single neurons,246,47,1.0
+75b54c38-4e5a-410f-af17-c41441b795c8,one versus all method,one versus all,253,49,1.0
+4ef0d6e2-be87-426b-9187-e3bd485cab30,binary classification,,255,50,1.0
+7f1b7b6e-6e4b-45a0-8825-eb42341edf7e,random initialization,,282,55,1.0
+a1611dae-80fb-4fbc-bbb8-1683af761bc3,minimizing j if theta,,292,56,1.0
+95c6aa86-670d-44fb-b5fe-d5bc2f21235f,three layered network,,294,57,1.0
+e2a4df77-71fc-4ecc-9043-e3383a488cd0,error of a prediction,,301,59,1.0
+971ec9c6-223a-48aa-b57a-a02a683e67bc,average squared error,,321,63,1.0
+c8cd813a-8e90-4a13-8913-2a496689ef7b,unusual email routing,,339,66,1.0
+896bc333-86dd-48d9-8d2c-73cfaa8f780d,naive based algorithm,,351,68,1.0
+44344c5e-bbb3-4935-bee8-7f0b3e920cc9,orthogonal projection,90 degree projection,370,71,1.0
+ce804c04-b8af-4dc6-8932-4f87925f4d17,theta transpose theta,,391,73,1.0
+dc5bde1f-8c50-4dc4-9d1e-55890799e673,RN dimensional vector,,410,76,1.0
+ba829e07-d9a5-4517-827a-1b4d9644257d,two dimensional plane,2D plane,432,80,1.0
+ea598e1a-5db5-44e3-b074-a4f5e9ebeb29,reconstruction errors,,439,82,1.0
+e13d4ea5-c655-4d01-8162-5912ab05f96b,compression algorithm,representation compression algorithm,451,84,1.0
+7026e936-1260-493b-8f75-6c6a601bfb84,high dimensional data,,458,85,1.0
+956768fe-dcc7-4f46-92ae-6438318d35aa,non-anomalous example,non-anomalous examples,481,89,1.0
+dc3a26ca-a9a7-4258-b1dd-647736ec9775,predict movie ratings,,519,95,1.0
+d77f73a8-0453-4d5b-b8f9-dc3679346e7e,gradient computations,,560,103,1.0
+a9309d05-dcf3-4520-ad27-d8de7f12ca83,gradient descent rule,,569,105,1.0
+abd770b8-6538-4507-8a2a-c6914cbbea88,MapReduce formulation,,581,106,1.0
+89a40e37-43b2-4841-ba86-6aa9255615bd,10 times as much data,,599,109,1.0
+eca23c2c-afcc-4cb0-b8f3-db5d5994a5da,character recognition,,603,110,1.0
+ac6179ac-3618-4031-9b8d-64039828c0fe,classification problem,,9,3,1.0
+3e11c1dd-be01-4639-b7d7-9cd1eaa24d5e,linear algebra routine,,17,4,1.0
+801c4496-dcb3-4e5d-971b-410d6a12b129,h subscript theta of x,hθ(x) | h of x,22,5,1.0
+7e025180-d215-4639-9c4f-f633268026b3,theta 0 plus theta 1 x,,23,5,1.0
+96446566-84f4-401e-ab34-ddeeb32be4b7,optimization objective,,28,7,1.0
+b8f5ca35-12f3-411f-aae8-9fd2a6a439ce,correct implementation,,42,9,1.0
+68f29e8d-f369-4e08-872e-af8b1bfc0756,batch gradient descent,,53,11,1.0
+937064b7-d396-4b9b-831f-11d20c6a1934,cost function J(theta),J(theta),99,21,1.0
+952b080a-c324-4f0b-bdbe-ca2852f2f4b5,optimal value of theta,,113,23,1.0
+9acfa16b-e072-41a6-af9f-1b857b8fd5f7,element-wise logarithm,log(v),139,28,1.0
+abcb96df-41b2-4e09-9205-96f46f4a9b40,optimization algorithm,advanced optimization algorithm | advanced optimization algorithms,193,37,1.0
+408f5999-0369-4d9b-b7c6-d487c374534b,pixel intensity values,pixel brightness,225,43,1.0
+1be8ed40-1909-4a92-aa0c-c59c1671a537,weighted sum of inputs,,266,52,1.0
+9d6c242a-de40-4d18-9cc7-729d23eee174,gradient checking code,,281,54,1.0
+93994113-1a18-4c55-8289-7e864424b88b,cross validation error,cause-validation error,311,61,1.0
+35e2e895-121a-41cc-89fd-33b8c50d1cc5,feature representation,,334,65,1.0
+a720a435-2725-48bb-99fa-1e84df7bfb46,premature optimization,,337,66,1.0
+131d440f-d769-490d-ab39-06ca60875f9e,linear algebra theorem,,370,71,1.0
+fa925b95-28c6-4e9e-a3ac-0f27c88193e4,large margin separator,,377,71,1.0
+2bc3cdf8-7a9f-4bc0-8f5d-4ac54f35d404,SVM learning algorithm,support vector machine learning algorithm,390,73,1.0
+695df99e-d59e-4227-8ca4-9142193b80c6,off the shelf software,,393,73,1.0
+9b6d6836-4512-4d67-87c8-249f6e51744e,numerical optimization,,395,74,1.0
+493fdb06-3fa8-4ca9-a72f-0d8f6b3f01d8,unlabeled training set,unlabeled data | unlabelled training set,406,75,1.0
+97628c03-7890-4297-8228-23e6f2df86ac,k dimensional subspace,,449,83,1.0
+cd36a5cf-0671-49c6-a62b-dc0f92c1d816,real number evaluation,,483,90,1.0
+e5018e09-6471-4938-8aea-af7608052062,character segmentation,,583,107,1.0
+df45b7f4-ada9-4f73-8b36-de3c69b3e884,synthetic training set,,595,109,1.0
+8da32505-1e8c-4ee1-a613-8ec11698447a,label training example,labeled training example,596,109,1.0
+0549672b-b2fe-4caa-9f0a-9117340bbef0,Amazon Mechanical Turk,,601,109,1.0
+5ab0a953-3f66-4824-85df-ac2da47bb174,artificial intelligence,AI,0,1,1.0
+b7c64d93-bb2f-4a52-97a2-03b624a396d7,handwriting recognition,,3,2,1.0
+6ecb73c7-3b83-4ff9-a39a-2fe1dec88fdb,continuous value output,,6,3,1.0
+11cdcb61-131f-4f6d-beef-db4c6c018057,social network analysis,,14,4,1.0
+4553c86f-401c-401e-950c-4d8779eb6c49,normal equations method,normal equations,54,11,1.0
+f45ccbbe-8e19-48aa-a517-aeab530e78e7,row-wise multiplication,multiply it elements-wise,66,14,1.0
+77fed4b2-cf26-4a42-bd48-0fa433cfe4dd,element-wise operations,element wise operations,138,28,1.0
+a178a27e-d7cd-461c-b73e-be1542643801,element-wise reciprocal,,138,28,1.0
+2c971d77-e95a-4dba-939c-82f6fe65cddb,linear regression model,,179,35,1.0
+dafc7e56-411f-4643-9a0d-43720d9164a9,predict the probability,estimate what is the probability,200,38,1.0
+6646c83f-bf8e-435c-83a0-015b3069fe3b,non-invertibility issue,invertibility issue | non invertibility issues,216,41,1.0
+45dc5834-c5d5-41b1-b106-241f5aaeab32,machine learning system,machine learning systems,296,58,1.0
+44a8aee0-1b3d-473b-ab4b-75cb6f04949f,misclassification error,zero one misclassification error | 0 1 misclassification metric,301,59,1.0
+044e84b3-843a-4001-ac84-9983d0e6be3d,deliberate misspellings,,335,65,1.0
+4e5a1e44-5eaf-4447-83f6-3c17d89e9485,upper versus lower case,upper and lower case | upper lower case | upper lowercase | lowercase,341,66,1.0
+9e540eb0-5bb2-4513-a06a-88252fccc7bc,classification accuracy,,349,67,1.0
+651a1b64-df75-4615-92fd-3c24406c67a9,rich class of functions,,354,68,1.0
+a276800e-968d-41f9-9e4d-fd1724bcbe10,large margin classifier,large margin classification | large margin classification setting,366,70,1.0
+c7524473-3e84-469a-846d-e0b9443a113f,bias variance trade-off,,387,73,1.0
+485f9dad-e097-4375-8a25-b9a0e463e476,cluster assignment step,,408,76,1.0
+06b15690-86f5-4f5f-94e0-6599012dfccb,square projection error,squared projection error,450,83,1.0
+5f0790b8-5a9f-4c59-a0fa-c05ed5c5bc93,compression application,,461,86,1.0
+34335738-65bb-421c-9fad-c3a446b94f37,independence assumption,independence assumptions,477,89,1.0
+ae6df880-462a-4c72-ae93-eb630b6a8cee,asymmetric distribution,,495,92,1.0
+dd68066c-a75a-4654-a233-f811de776bfe,high probability region,,503,93,1.0
+e274d6a4-8157-4369-8733-b4bd28d871c0,computationally cheaper,,512,94,1.0
+f919d1df-9ee1-4afa-bf3e-3518dc522d72,collaborative filtering,collaborative filtering algorithm,529,97,1.0
+bf6a961c-81ce-4263-a9de-0ddb4cb2e7ca,online learning setting,,568,105,1.0
+54936ee2-a641-4fee-a443-c5f53b7ef8e5,background segmentation,background,607,110,1.0
+985a6e9b-bc3d-4cab-9d7c-24591cd52c8b,cocktail party algorithm,,15,4,1.0
+8bb789a5-8d34-4216-908c-d0cc3cc32210,high dimensional figures,,37,8,1.0
+579c9611-2bf9-4284-8d2b-7c03048e3bda,incorrect implementation,,42,9,1.0
+dcf3e60e-30f9-4637-92b2-f328092956f0,linear algebra libraries,,75,15,1.0
+65825588-969b-46be-b8b8-f455226cdbfb,feature ranges of values,similar ranges of values,94,20,1.0
+a3be77fc-c25f-4272-91a8-7d283ac86010,largest reasonable value,largest possible value,103,21,1.0
+a407ef46-a193-411b-958a-5c596d7c107f,Gaussian random variable,normal random variable,128,26,1.0
+71cb7bac-215b-49d4-acd0-93872145ccce,transpose of my matrix A,,139,28,1.0
+e3c51cba-b8db-4ee1-a828-f705145c9650,classification algorithm,,167,32,1.0
+ce9d7564-4018-4de5-9a36-6dee41d728d5,multiple layers of units,multiple layers,247,47,1.0
+f5e4b681-c28d-4c60-9503-c7347fc29c38,partial derivative terms,,259,51,1.0
+0371613b-3d1e-4655-ad68-b9b923b4e55a,regularization parameter,,303,60,1.0
+88379edb-2f58-4d73-94f8-564d904d8da2,bias or variance problem,,326,63,1.0
+93996096-83b8-49f9-bf4c-b61bc1d7cacb,machine learning problem,,335,65,1.0
+742d3951-d9b0-47ba-bd5d-fe755cb169f2,training and test errors,,337,66,1.0
+29c582a0-1e02-46b0-aec6-0f3c7d514a1b,computational advantages,,359,69,1.0
+cd25b439-e8e6-4ddc-99d8-ebf8a1d750a8,computational efficiency,,392,73,1.0
+f612216c-213a-4ae9-98c8-7102999bf85a,dimensionality reduction,dimensionality,429,80,1.0
+818489b0-4d1c-4abc-90f0-e9d54c88fad4,Gaussian density formula,formula for the Gaussian distribution,471,88,1.0
+d20efe95-aa59-4fee-b476-c7fda04ad58a,probability distribution,,470,88,1.0
+079d7391-eac8-4670-b1c3-aca7c2a205d9,least squares regression,least squares regressions,524,96,1.0
+497473ef-2aa5-4c4f-913b-660cb0a984de,mean normalized data set,,546,100,1.0
+b9e39f04-b40f-4b82-b3a7-fc71eb332190,character classification,,583,107,1.0
+462c4f8e-a779-48de-ac59-e63fee606a7c,character level accuracy,,604,110,1.0
+a83e7b66-5e4e-4d42-9db9-79e89498db33,self-customizing programs,,3,2,1.0
+4d378cd2-a4f8-411b-ab4c-e4f0ef2cf82a,free open source software,,17,4,1.0
+ce852084-d9af-4975-95ec-ac77364b6955,hypothesis representation,,168,33,1.0
+9d23b188-c365-4795-9862-bc5040a82be9,regularized cost function,,209,40,1.0
+4b8072ab-8762-49ab-bfe2-21f475205cf5,penalizing the parameters,penalizing the parameters theta 1 theta 2 and so on up to theta N,218,42,1.0
+5874c32c-5137-435f-9182-883942eec142,artificial neural network,,236,45,1.0
+a6f01a4d-1521-4e9e-8c98-848bbf02090b,multiclass classification,neural network multiclass classification | multiclass classification problem,253,49,1.0
+beaa7d4a-026d-4018-8e28-31a59423cdce,email routing information,,335,65,1.0
+4a35c1a8-e345-4f4f-90e4-ac3d21bbacdf,lower dimensional surface,,438,82,1.0
+011fd6de-1627-44ed-8410-99f98b694d60,compressed representation,,452,84,1.0
+7b7710e3-9f42-402f-b126-b2cffd1d584b,visualization application,,462,86,1.0
+a53dbb01-4e48-4d50-956c-d5e65eb4f13b,quality assurance testing,QA,466,87,1.0
+c220a5ff-797d-4f6f-bcdf-05625bbb3602,anomaly detection problem,,466,87,1.0
+79452b9d-e10d-4e7b-aa94-a04bda516d86,parameters simultaneously,,536,98,1.0
+ccd6f79b-f374-4e45-a720-81accd2b2a01,online learning algorithm,,569,105,1.0
+3069764b-2631-4f2c-8b93-a737d7eafd1f,artificial data synthesis,,582,107,1.0
+d631c47b-6637-4e27-9d60-ecf34acf6071,machine learning pipeline,pipeline,584,107,1.0
+9c50e037-3746-444b-b2e8-ad0eed9fe4cb,sliding Windows crossfire,,607,110,1.0
+17d08efa-512b-4ba2-8a43-2f8c23a7b360,customized recommendations,,3,2,1.0
+3051cb5d-61df-4a4e-85bf-5b198c68a7fd,astronomical data analysis,,14,4,1.0
+91ff654b-c9bf-4603-b5cb-6f4c7324b9f0,synthesizer Java libraries,,16,4,1.0
+41dfbd97-744a-4f70-b04b-57b72336778b,machine learning developer,,18,4,1.0
+2d2fbe6f-b017-4407-a3e3-68d5d966e647,ith column of the matrix C,,73,15,1.0
+231ee8d4-4066-4a3d-bc5d-1e8cbf42cdcb,identity of multiplication,identity operation,78,16,1.0
+4ca3f87c-e89a-496c-bf7e-f754311bf9be,matrix transpose operation,transpose operation,81,17,1.0
+40660e29-3f8c-459d-9132-fe1859165971,gradient descent algorithm,gradient descent algorithms,92,19,1.0
+3032b92d-f053-4395-b7f9-d72ef52aa84f,automatic convergence test,,100,21,1.0
+69fef044-0abc-41fb-b909-2a763bfed711,comma chaining of commands,comma chaining of function calls | comma chaining,149,29,1.0
+f6f9e0b8-b5e2-4b0f-8d32-b335cc5eb177,vector rise implementation,,189,36,1.0
+aff6d048-5b98-4c8c-9d50-779337b4ab0c,model selection algorithms,,205,39,1.0
+a1eb43b1-32b6-4745-b824-97e6d138b646,state of the art technique,,228,44,1.0
+39b29f55-81a1-4426-b82e-85a3b81f8932,visual discrimination task,,229,44,1.0
+3934cdfd-d1e1-4ef5-9360-057d3a64fab1,neuro-rewiring experiments,,229,44,1.0
+f9a607fe-a7cd-4ca1-be8e-12e1d06bac66,back propagation algorithm,,259,51,1.0
+ad46fba4-db13-4026-b67f-b5dade5afeba,vectorized implementations,,275,53,1.0
+533ca622-3a49-4195-9e27-cb42a84b3250,large number of parameters,a lot of parameters,353,68,1.0
+5a020e13-85b6-434c-aeaa-cf18fe9e8bfa,approximate representation,,451,84,1.0
+21e1ba5f-0bc8-4b6f-a92b-988f54bae126,highly correlated features,,458,85,1.0
+7cd849bf-6efa-4b87-8f5f-fad8b93d0f19,recommender system problem,,519,95,1.0
+6ed539cf-dcaa-4fd3-95d1-34e68936425f,user rates multiple movies,,533,97,1.0
+3e9f2ee4-0c6a-4194-a8a9-376541fd9459,distance between xi and xj,distance between the features between these different movies,542,99,1.0
+aa6f2ec7-0275-415c-8e94-44cc2ea92aba,sliding windows classifier,sliding windows detector,588,108,1.0
+13ed4843-71fc-4936-982f-f9bcf1df9285,natural language processing,,3,2,1.0
+67f6ce1c-4d04-4f59-b4ba-3dc5edfc7b4c,infinite number of features,infinite number of attributes,9,3,1.0
+9f067a89-8b3e-47ff-abda-6da1b829322b,machine learning researcher,,18,4,1.0
+9fcf8981-9ebe-4780-8775-e11f246147f7,number of training examples,m | hash sign,26,6,1.0
+d207b75b-5899-40ec-a3a7-f10311c5dbce,element-wise multiplication,,138,28,1.0
+d423bad9-a878-43bd-8747-84ad89382dfa,element-wise absolute value,abs V,139,28,1.0
+219543c5-2573-4456-90f1-d13955b6b053,supervised learning problem,,179,35,1.0
+1f71ffb1-3bb9-4ac8-8852-696552f9c47f,convex optimization problem,,183,35,1.0
+3ca241f1-05c9-4562-9778-7d0140a08339,machine learning algorithms,,221,42,1.0
+fbfc61e7-b0b6-470a-b013-f5a1d194dd00,machine learning techniques,learning algorithms,296,58,1.0
+40211edc-349e-432a-8201-2fddfb4c3519,symmetric positive definite,,446,83,1.0
+d5cc73cf-6971-4c91-951b-73699a83705a,total variation in the data,,453,85,1.0
+c61a363a-d0c5-4cc6-890a-ed8b240db9cd,uncompressed representation,,452,84,1.0
+8876385e-2899-43b8-9a11-71f79c0539fc,anomaly detection algorithm,developed anomaly detection algorithm | develop an anomaly detection system | anomaly detection system,481,89,1.0
+f118a351-a127-43ac-909b-2b65adc8782e,p of x is less than epsilon,p of x is greater than or equal to epsilon,487,90,1.0
+a1e84d92-1c35-4d72-91f3-4d9356203f77,transformations of the data,transformations,495,92,1.0
+cd59e433-4dcc-487a-8ed1-551fa4dc4320,multivariate Gaussian model,multivariate Gaussian distribution | multivariate Gaussian,512,94,1.0
+0d004813-7d49-41e5-8b4f-c41dd31e40aa,inverse of the matrix sigma,,513,94,1.0
+abefdc68-e612-4c18-9b4f-42e388c0140b,low-bias learning algorithm,,548,101,1.0
+d6cdcb55-edaf-467d-a663-28b55bab04dc,stochastic gradient descent,Stochastic gradient descent | stochastic gradient,550,101,1.0
+d13533a9-2f84-4944-be02-743971e1bb7d,Mini-batch gradient descent,Mini-batch gradient descent,558,103,1.0
+4eab36d3-f79f-4305-814b-3be35282f156,matrix vector multiplication,multiplying a matrix together with a vector | matrix vector multiply | multiply a matrix by a vector,64,14,1.0
+6465b8a1-8563-463c-b6c4-b055c722700e,matrix-matrix multiplication,matrix matrix multiplication,71,15,1.0
+f837c2e7-690c-4af1-83cc-9f2959c8ee36,gradient descent update rule,,99,21,1.0
+cad14fc3-bf3f-45fc-89a9-07583b307bae,mathematical definition of y,,185,36,1.0
+8b4b6b83-82af-434a-bcda-b328e65c6b48,maximum number of iterations,maxIter,194,37,1.0
+8abca37e-23ee-44a9-ad26-f8f2486fc2fb,squared error cause function,,207,40,1.0
+8a1dffcf-08c4-4dfa-8a60-3eea98a96c50,non linear decision boundary,nonlinear decision boundary,249,48,1.0
+e3b7d954-533e-45c6-8482-b566e9c189c4,machine learning diagnostics,diagnostics,298,58,1.0
+918db990-4ee7-4f6b-8062-1372cfbe8fc4,unusual spamming punctuation,,339,66,1.0
+470c0b9b-4490-4361-8908-90ff0d56c456,bias and variance trade offs,,393,73,1.0
+cea9dbef-12ae-4a24-a28a-f9fd5356c612,square of construction error,,457,85,1.0
+932aad35-c3f3-496a-96a0-fa7beb97f02b,Gaussian probability density,Gaussian density,471,88,1.0
+12265a8a-b76d-4950-bbc6-3b9ce4b5aa37,probability density function,probability distribution function,511,94,1.0
+245f57db-b782-4c78-8382-11a6fe740199,large scale machine learning,scale machine learning | large-scale machine learning,548,101,1.0
+2bd49223-1dea-4af5-b8d7-8935f916147e,high-bias learning algorithm,classical high bias learning algorithm,549,101,1.0
+8c2c104d-3d54-4c35-b337-8a7b3570502f,predicted click-through rate,predicted CTR | click through rate | click through rate,572,105,1.0
+4425f0a4-7d64-4c76-ad49-b6864116a12b,character qualification step,,593,108,1.0
+b3739da7-ba50-48f0-86b6-135a2d7163b6,machine learning application,,599,109,1.0
+d947239d-1559-4927-a621-f59173e0d9bf,artificial training examples,,598,109,1.0
+ba761e9e-66c8-4207-a861-75ed8c8d93fc,cube of the size of the house,size cubed,105,22,1.0
+feb683d6-dfcf-46da-aaf7-6dc046bccc06,binary classification problem,two class,164,32,1.0
+1a73a63e-cf07-4236-9b49-d7b7abea83db,maximum likelihood estimation,principle of maximum likelihood estimation,186,36,1.0
+5635a721-d20f-4b18-90cf-4e63120736db,one-versus-all classification,one-vs-all classification | one-vs-rest,198,38,1.0
+de7daa23-b8e2-4a17-a8d9-dea1c53abed3,regularized linear regression,regularized linear regression | regularized linear regression,212,41,1.0
+0c0d8927-3b6c-4080-92d4-121d8fa3cc63,advanced optimization methods,optimization methods,218,42,1.0
+8a71ef6e-2d97-4d68-9f79-4fa77c36cffd,matrixes theta super script j,theta j,235,45,1.0
+e9a810c3-b245-4984-84a2-7017a413c3f9,activation of the first layer,a1,239,46,1.0
+29868975-d028-42af-881c-538564263402,handwritten digit recognition,,251,48,1.0
+95be7dde-1d56-404f-a5cd-db220b195b12,numerical derivative formulas,,280,54,1.0
+c4a0d37a-baa3-4e51-b69b-2546e92ddbcf,parameters learned by the SVM,parameters learned by the support vector machine,362,69,1.0
+e0dc5428-8647-4457-9333-a7047feb2303,histogram intersection kernel,,401,74,1.0
+6a24e98b-dd65-497d-bf14-dac6d345fcff,unsupervised learning problem,,483,90,1.0
+08e38fc1-316a-4685-b946-8642f05318b1,correlations between features,correlations between different features | positive and negative correlations between your different features,512,94,1.0
+3a6752c2-59be-4b16-b6a2-204ad21ba7cf,content based recommendations,content based recommendations,521,96,1.0
+dc4d66fe-d6f7-4ba3-ad2d-5f76b3da02f2,low rank matrix factorization,low rank matrix factorization,540,99,1.0
+00b500f1-937d-4487-a5ad-7d03c771a359,randomly shuffle the data set,randomly shuffle | randomly reorder,553,102,1.0
+bbfd159b-1152-4869-9c67-910a528a6959,supervised learning algorithm,,591,108,1.0
+60f46d1a-fd15-40ed-935d-74cad3d785a8,character recognition problem,,596,109,1.0
+8fe57a1a-7603-42eb-b779-f5d8c2bf26b4,simplified hypothesis function,simplified hypothesis,28,7,1.0
+29fdc0d1-c0d1-44b7-a3eb-526079f82293,multivariate linear regression,multivariable linear regression,90,18,1.0
+5624fc24-0fe5-4f70-aee6-bd2c9ad935d2,approximately a -1 to +1 range,-1 to +1 range,95,20,1.0
+83a7aef2-279c-47f3-af0e-11d305def9b5,logistic regression classifier,classifier h superscript i of x | logistic regression classifier h superscript i of x,200,38,1.0
+d53bccad-bf87-45a3-bd5f-27e7fcbded10,dimension of the feature space,dimension of our feature size,226,43,1.0
+50be1b21-eba5-4b71-bfdc-390547225ff2,parameters of a neural network,parameters of the network,255,50,1.0
+a9a2dc13-edc3-4ad9-ac8d-60ff762b0cf9,machine learning system design,machine learning design,332,65,1.0
+d9b2820b-2aea-4543-acc7-fc7e8239f5fc,quick and dirty implementation,quick dirty implementation | initial implementation,340,66,1.0
+ba2fa53b-b8f1-4da7-9c71-ef0744f5f77e,positive and negative examples,,377,71,1.0
+d06c3352-0c1d-4ee2-90d0-9cb5bdcc03b1,number of principal components,number of principle components | K | k,453,85,1.0
+b3d68f5b-7124-4b36-a02c-311ed0f4474d,low dimensional representation,lower-dimensional representation | reduced representation vector z | dimensional representation z,452,84,1.0
+2f32e84a-a6bb-40dc-9e80-bdebeeea1357,good machine learning practice,,486,90,1.0
+2a14f24b-3d7f-483e-9840-1f6e1c1aa289,anomaly detection applications,,491,91,1.0
+d22df89c-1fb1-4df1-a601-7ad87a7d9b62,converge to the global minimum,converges to the global minimum,566,104,1.0
+1b9c0b33-1fbe-4519-9016-28266057b0e5,square of the size of the house,size squared,105,22,1.0
+0dd74d88-dafe-472b-bc29-82d6d8a49c79,regularized logistic regression,logistic regression with regularization,220,42,1.0
+283b3808-3308-4382-9baa-1d4410e53f6c,four-dimensional feature vector,,239,46,1.0
+28852275-f69d-4aa7-9314-6e8ae0cda9b9,memory based learning algorithm,,351,68,1.0
+86a806dd-616f-4c1b-9359-0419ec6ab0b1,multiple random initializations,doing multiple random initializations | try multiple random initializations | having multiple random initializations,421,78,1.0
+d185c6ba-12ef-4dc4-b11b-ef385de8282c,highly redundant representation,highly redundant features,429,80,1.0
+ab632b51-7666-4d3e-85e1-bed240f72d09,99% of the variance is retained,variance is retained,454,85,1.0
+40859964-f887-415a-a3cf-27e23071b10b,percentage of variance retained,,457,85,1.0
+193e27f7-7aed-43c9-ad0f-913ab06d0f2a,predicting that y is equal to 1,predicting that y is equal to 0,487,90,1.0
+4a7a7ab4-1635-46e5-9616-c99e7090e706,one-dimensional sliding windows,1D sliding windows | 1d sliding windows | one dimensional sliding windows,592,108,1.0
+fd4f6274-cb9a-4cb0-8b43-dd2a8574a854,hypothesis for linear regression,h(x),157,31,1.0
+b108cef3-7363-4cdd-8e65-3cacc594d8b2,"train, validation, and test sets",train and test sets,303,60,1.0
+cd849998-f860-46aa-9f64-6ad574c1383f,numerical linear algebra library,,446,83,1.0
+9c5fc712-cbec-4fc3-9c52-e7e1512690a1,average squared projection error,,453,85,1.0
+beb9e837-62a8-4640-affe-396761133c46,high-dimensional feature vectors,,459,86,1.0
+6a200829-080a-4027-a107-b5b69768fa1e,reduced dimension representation,,459,86,1.0
+551b78d7-3c1d-4304-ae00-08a5fa76fbe9,movie is rated by multiple users,,533,97,1.0
+805f7ca3-df17-4ce2-8cb4-b9a3101a865d,high-variance learning algorithm,high variance learning algorithm,549,101,1.0
+110f6ded-5972-40e2-98e2-380fe0b58e49,matrix-matrix multiplication step,,75,15,1.0
+279cc029-327f-47fb-94fa-f5e3218389ba,gradient descent algorithm update,update theta J | update theta 0 | update theta 1 up to theta N,219,42,1.0
+d2a9d03d-2b18-4981-9c74-83966c50c8d7,Gaussian probability distribution,,476,89,1.0
+f4772a8f-3f94-454f-b3f9-b5eec01ff6d7,regularized optimization objective,,209,40,1.0
+a96e815e-bd7a-4890-8fea-fb680030038f,multi-class classification problem,,256,50,1.0
+1d6b19d7-042a-4edf-9fff-98bad302564e,dimensionality reduction algorithm,,449,83,1.0
+0d132e3b-9d31-4519-8a0e-9162809e9c92,parallelized and rapid-use systems,,611,111,1.0
+5734d4fa-99f8-40f0-9f27-ade991ffa07d,number of rows in the second matrix,,72,15,1.0
+dbc9a436-b294-4b95-8f7b-f29202fa42eb,back propagation learning algorithm,,294,57,1.0
+16c554fe-ffd6-4bae-a5c4-17447221b9d8,project all the data onto that line,project all the data onto that line which is true,430,80,1.0
+6c7eed14-4edd-4f24-b4fa-74685e17d65b,reconstruction of the original data,,452,84,1.0
+9b3c0ee5-25b1-48fe-a054-6626645c078f,support vector machine with a kernel,,392,73,1.0
+f4f453a6-e73d-4ce5-9317-3f9f02914aea,large scale machine learning systems,,611,111,1.0
+5e493028-a46c-4d6a-81f5-55a6cd9b550e,major category of learning algorithms,,11,3,1.0
+e36aa742-adec-42f2-9ef0-10764991211f,number of columns in the first matrix,,72,15,1.0
+196aaf62-a948-4ef5-8fc5-92c5174d46af,learning complex non-linear functions,,356,69,1.0
+00a8f8fc-6c4e-4cc2-9479-518bd404fa33,sliding windows object classification,,611,111,1.0
+cb93b7d2-d621-4a19-a0fc-2ce4c4e40fc7,matrix multiplication does not commute,"AB is not, in general, equal to BA",79,16,1.0
+67c9bc96-da55-4e81-8c08-5b1b8b872893,numerical estimates of the derivatives,,289,56,1.0
+ce91896b-0530-4b9b-a5b5-831f55abbf52,single rolled number evaluation metric,,603,110,1.0
+1c0b60d9-4e69-4bf5-b99a-ab1960fc3fbb,P of y=1 given x parameterized by theta,,169,33,1.0
+dd74a8ac-9d20-449b-8315-3d063032d2ff,partial derivative of the cost function,partial derivative of cost function | derivative of cost function,264,51,1.0
+e08b34b2-572c-4c2e-888a-65b702979f44,evaluate an anomaly detection algorithm,develop and evaluate an algorithm,486,90,1.0
+8749e107-b656-482d-8ebd-a506fb036c8e,linear regression with multiple features,linear regression multiple features,93,19,1.0
+da9e4fa7-cd82-4304-9a86-a19bc5e7f50b,modern day machine learning applications,,231,44,1.0
+f43e1adf-3dd7-47de-b0fc-99740c29e0cf,randomly initializes k cluster centroids,,410,76,1.0
+9ac22fc9-d83e-42a0-9791-f8fb701c12c6,"training, cross-validation and test sets",,611,111,1.0
+16098456-139c-407c-a3d1-61f6a6b904c4,linear regression with multiple variables,multivariant linear regression | linear regression multiple variables,104,22,1.0
+a975129b-7616-4167-9808-6b297fb977ff,X transpose X inverse times X transpose Y,,110,23,1.0
+196f8811-223e-47b5-af4a-0c614f58b596,cost function for the entire training set,,184,35,1.0
+77c300b5-7500-4243-817f-4452d6e550dd,average of the points assigned to cluster,,411,76,1.0
+e0e3f506-4b9e-4270-98f5-a83003d42bce,matrix multiplication with identity matrix,A times identity equals I times A equals A | I times A equals A times I equals A,79,16,1.0
+c998bea1-1f07-4939-acd0-46e952e74a59,supervised learning classification problem,,223,43,1.0
+a22690e4-b36b-49f0-ac5b-d882699fdde6,"training, testing, and cross validation sets",,489,90,1.0
+6530845a-33c2-442b-928e-d180b6b94520,associative property of matrix multiplication,matrix multiplication is associative | matrix multiplication thus enjoy the associative property,77,16,1.0
+8862cc62-32b9-4abb-beb1-45a6b11bc394,feature scaling before using the Gaussian kernel,,398,74,1.0
+e8e85af0-1fb9-463e-a2ee-c7d142c4f0b0,associative property of real number multiplication,associative property,77,16,1.0
+d8d7c73a-f29d-41c4-a0a5-f0d644fb32d7,steering direction selected by the learning algorithm,,293,57,1.0
+0cdf983d-00ba-4a9d-92f4-8e6140f4b501,commutative property of multiplication of real numbers,commutative property of multiplication,76,16,1.0
+cba63508-3d31-4827-a331-7ee761509d28,normalize each movie to have an average rating of zero,,545,100,1.0
+e6fd1e61-c269-45b7-834b-9cbc5474d0a5,plot J(theta) as a function of the number of iterations,plotting the cost function as we increase in number in iterations,102,21,1.0
+8e425944-b46b-4418-aac9-e62850373f6a,features have sufficient information to predict y accurately,features x have sufficient information with which we can use to predict y accurately | the features have sufficient information to predict the price to the desired level of accuracy | features have enough information to predict the value of y | features have sufficient information to predict the price,352,68,1.0
+381dbdfc-5825-45ee-90c6-77052a126c87,"split it into the training set, cross validation set and test set","60, 20, 20% split",485,90,1.0
+7c65b657-aba9-411e-a68f-fb89583f6df0,average squared projection error divided by the total variation of the data,,454,85,1.0

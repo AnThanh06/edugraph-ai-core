@@ -1,0 +1,7 @@
+﻿concept_id,canonical_name,aliases,first_chunk_index,first_video_ID,extraction_mode,max_keybert_score
+6aba6b88-4bca-4d61-9c6f-368b35ec0150,feature,attribute,8,3,full,
+0ce59e59-3d5d-458c-8fda-12b27bc1d118,regression,regression problem,9,3,full,
+1d35ba05-b895-409b-83d1-78a5a49e2658,classification,classification problem,9,3,full,
+4e686d35-9d44-4287-be36-eba89e521642,supervised learning,,9,3,full,
+adb75f93-3afc-4d57-b2ac-e5aa4b7c6612,unsupervised learning,,11,3,full,
+718e90e8-0a9a-441e-9493-04c1b08ea6c4,Support Vector Machine,,9,3,full,

@@ -1,0 +1,201 @@
+{
+  "run_id": "20261112_115512_783e00",
+  "mode": "full",
+  "course_tag": "stanford",
+  "jsonl_path": "data/benchmark/Captions_machine-learning_Stanford.json",
+  "num_videos": 3,
+  "num_chunks": 12,
+  "is_partial_preview": true,
+  "is_valid_run": false,
+  "invalid_reasons": [
+    "failed_calls=2"
+  ],
+  "config_snapshot": {
+    "run_id": "20261112_115512_783e00",
+    "mode": "full",
+    "use_keybert_hints": true,
+    "MODEL_MAIN": "dungcsnd113/DeepSeek-V4.1-Flash-1017",
+    "BASE_URL": "https://api.xah.io/v1",
+    "EXTRACT_PROMPT_VERSION": "v3-full-42103b25b568",
+    "PROMPT_SHA256_12": "42103b25b568",
+    "FAIR_CLEAN_NO_HINTS_PROMPT": false,
+    "TEMPERATURE": 0.0,
+    "MAX_TOKENS": 8192,
+    "RESPONSE_FORMAT": "json_object",
+    "FALLBACK_ENABLED": false,
+    "CHUNK_TOKENS": 500,
+    "CHUNK_OVERLAP": 50,
+    "CHUNKS_PER_LLM_CALL": 4,
+    "FUZZY_THRESHOLD": 90,
+    "MERGE_COSINE_MIN": 0.85,
+    "KEYBERT_TOP_N": 50,
+    "CONCURRENCY": 10,
+    "SEED": 42
+  },
+  "extraction_stats": {
+    "is_valid_run": false,
+    "invalid_reasons": [
+      "failed_calls=2"
+    ],
+    "total_returned_before_gate": 6,
+    "dropped_no_evidence": 0,
+    "dropped_format": 0,
+    "rejection_rate_no_evidence": 0.0,
+    "valid_before_merge": 6,
+    "unique_concepts_after_merge": 6,
+    "duration_s": 331.738,
+    "total_groups": 3,
+    "logical_groups_uncached": 1,
+    "logical_groups_cached": 0,
+    "http_200_attempts": 7,
+    "failed_calls": 2,
+    "truncated_calls": 0,
+    "prompt_tokens": 31066,
+    "completion_tokens": 55371,
+    "total_tokens": 86437,
+    "avg_output_tok_per_s": 135.03,
+    "observed_response_models": [
+      "dungcsnd113/DeepSeek-V4.1-Flash-1017"
+    ],
+    "model_mismatches_count": 0
+  },
+  "concept_coverage_eval_primary_strict_secondary_relaxed": {
+    "total_gold_concepts": 244,
+    "gold_concepts_present_in_text": 15,
+    "extracted_unique_concepts": 6,
+    "strict_hits_in_text": 6,
+    "strict_recall_in_text": 0.4,
+    "strict_recall_all_244": 0.02459016393442623,
+    "relaxed_hits_in_text": 6,
+    "relaxed_recall_in_text": 0.4,
+    "relaxed_recall_all_244": 0.02459016393442623,
+    "strict_matched_list": [
+      "classification problem",
+      "features",
+      "regression problem",
+      "supervised learning",
+      "support vector machine",
+      "unsupervised learning"
+    ],
+    "sample_missed_in_text": [
+      "computer vision",
+      "data set",
+      "learning method",
+      "learning problem",
+      "machine learning",
+      "machine learning algorithm",
+      "neural network",
+      "positive data",
+      "support vector"
+    ]
+  },
+  "strict_core_concepts_ml_reference": {
+    "total_gold_concepts": 244,
+    "gold_present_in_course_text": 15,
+    "strict_matched_in_course_text": 6,
+    "strict_matched_all_244": 6,
+    "strict_recall_in_course_text": 0.4,
+    "strict_recall_all_244": 0.0246,
+    "matched_gold_canonicals": [
+      "classification problem",
+      "features",
+      "regression problem",
+      "supervised learning",
+      "support vector machine",
+      "unsupervised learning"
+    ],
+    "present_gold_canonicals": [
+      "classification problem",
+      "features",
+      "computer vision",
+      "data set",
+      "learning method",
+      "learning problem",
+      "machine learning",
+      "machine learning algorithm",
+      "neural network",
+      "positive data",
+      "regression problem",
+      "supervised learning",
+      "support vector",
+      "support vector machine",
+      "unsupervised learning"
+    ]
+  },
+  "concept_name_in_text_eval": {
+    "total_extracted_unique_concepts": 6,
+    "concepts_with_name_or_alias_in_text": 6,
+    "concepts_name_out_of_text": 0,
+    "concepts_name_out_of_text_rate": 0.0,
+    "sample_name_out_of_text": []
+  },
+  "model_mismatches": [],
+  "errors": [
+    {
+      "group_idx": 0,
+      "error": "Invalid JSON schema (finish_reason=length)"
+    },
+    {
+      "group_idx": 1,
+      "error": "ReadTimeout: "
+    }
+  ],
+  "artifacts": {
+    "prompt_used": "benchmark_outputs/rq1_deepseek_fair\\stanford_preview3_20261112_115512_783e00\\full\\prompt_used.txt",
+    "raw_llm_responses": "benchmark_outputs/rq1_deepseek_fair\\stanford_preview3_20261112_115512_783e00\\full\\raw_llm_responses.jsonl",
+    "raw_llm_concepts": "benchmark_outputs/rq1_deepseek_fair\\stanford_preview3_20261112_115512_783e00\\full\\raw_llm_concepts.jsonl"
+  },
+  "raw_outputs": {
+    "concepts": [
+      {
+        "id": "6aba6b88-4bca-4d61-9c6f-368b35ec0150",
+        "name": "feature",
+        "aliases": [
+          "attribute"
+        ],
+        "order": 100008,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:8"
+      },
+      {
+        "id": "0ce59e59-3d5d-458c-8fda-12b27bc1d118",
+        "name": "regression",
+        "aliases": [
+          "regression problem"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      },
+      {
+        "id": "1d35ba05-b895-409b-83d1-78a5a49e2658",
+        "name": "classification",
+        "aliases": [
+          "classification problem"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      },
+      {
+        "id": "4e686d35-9d44-4287-be36-eba89e521642",
+        "name": "supervised learning",
+        "aliases": [],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      },
+      {
+        "id": "adb75f93-3afc-4d57-b2ac-e5aa4b7c6612",
+        "name": "unsupervised learning",
+        "aliases": [],
+        "order": 100011,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:11"
+      },
+      {
+        "id": "718e90e8-0a9a-441e-9493-04c1b08ea6c4",
+        "name": "Support Vector Machine",
+        "aliases": [],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      }
+    ],
+    "dropped_concepts": []
+  }
+}

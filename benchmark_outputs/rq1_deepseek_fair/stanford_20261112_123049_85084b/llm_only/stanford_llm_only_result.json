@@ -1,0 +1,5334 @@
+{
+  "run_id": "20261112_123049_85084b",
+  "mode": "llm_only",
+  "course_tag": "stanford",
+  "jsonl_path": "data/benchmark/Captions_machine-learning_Stanford.json",
+  "num_videos": 111,
+  "num_chunks": 614,
+  "is_partial_preview": false,
+  "is_valid_run": false,
+  "invalid_reasons": [
+    "failed_calls=3"
+  ],
+  "config_snapshot": {
+    "run_id": "20261112_123049_85084b",
+    "mode": "llm_only",
+    "use_keybert_hints": false,
+    "MODEL_MAIN": "dungcsnd113/DeepSeek-V4.1-Flash-1017",
+    "BASE_URL": "https://api.xah.io/v1",
+    "EXTRACT_PROMPT_VERSION": "v3-llm_only-0d0e0bb49cbc",
+    "PROMPT_SHA256_12": "0d0e0bb49cbc",
+    "FAIR_CLEAN_NO_HINTS_PROMPT": true,
+    "TEMPERATURE": 0.0,
+    "MAX_TOKENS": 24576,
+    "RESPONSE_FORMAT": "json_object",
+    "FALLBACK_ENABLED": false,
+    "CHUNK_TOKENS": 500,
+    "CHUNK_OVERLAP": 50,
+    "CHUNKS_PER_LLM_CALL": 4,
+    "FUZZY_THRESHOLD": 90,
+    "MERGE_COSINE_MIN": 0.85,
+    "KEYBERT_TOP_N": 0,
+    "CONCURRENCY": 5,
+    "SEED": 42
+  },
+  "extraction_stats": {
+    "is_valid_run": false,
+    "invalid_reasons": [
+      "failed_calls=3"
+    ],
+    "total_returned_before_gate": 1699,
+    "dropped_no_evidence": 5,
+    "dropped_format": 0,
+    "rejection_rate_no_evidence": 0.002942907592701589,
+    "valid_before_merge": 1694,
+    "unique_concepts_after_merge": 607,
+    "duration_s": 4151.258,
+    "total_groups": 154,
+    "logical_groups_uncached": 148,
+    "logical_groups_cached": 3,
+    "http_200_attempts": 149,
+    "failed_calls": 3,
+    "truncated_calls": 0,
+    "prompt_tokens": 506122,
+    "completion_tokens": 522782,
+    "total_tokens": 1028904,
+    "avg_output_tok_per_s": 36.3,
+    "observed_response_models": [
+      "dungcsnd113/DeepSeek-V4.1-Flash-1017"
+    ],
+    "model_mismatches_count": 0
+  },
+  "concept_coverage_eval_primary_strict_secondary_relaxed": {
+    "total_gold_concepts": 244,
+    "gold_concepts_present_in_text": 179,
+    "extracted_unique_concepts": 607,
+    "strict_hits_in_text": 142,
+    "strict_recall_in_text": 0.7932960893854749,
+    "strict_recall_all_244": 0.5819672131147541,
+    "relaxed_hits_in_text": 148,
+    "relaxed_recall_in_text": 0.8268156424581006,
+    "relaxed_recall_all_244": 0.6065573770491803,
+    "strict_matched_list": [
+      "activation function",
+      "activation values",
+      "anomalous example",
+      "anomaly detection",
+      "back prop",
+      "batch gradient descent",
+      "bias unit",
+      "bias variance trade-off",
+      "binary classification",
+      "character recognition",
+      "character segmentation",
+      "classification accuracy",
+      "classification approach",
+      "classification error",
+      "classification problem",
+      "cluster center",
+      "clustering algorithm",
+      "collaborative filtering",
+      "computer vision",
+      "conjugate gradient",
+      "convex function",
+      "covariance matrix",
+      "cross validation",
+      "cross validation error",
+      "cross validation sets",
+      "decision boundaries",
+      "derivative term",
+      "design matrix",
+      "dimensionality reduction",
+      "error analysis",
+      "evaluation metrics",
+      "f1 score",
+      "false negative",
+      "false positives",
+      "feature scaling",
+      "feature space",
+      "feature vector",
+      "features",
+      "forward propagation",
+      "gaussian density",
+      "gaussian kernel",
+      "gaussian random variable",
+      "generalization error",
+      "global minimum",
+      "global optimum",
+      "gradient checking",
+      "gradient descent",
+      "hidden layer",
+      "hidden unit",
+      "high order polynomial",
+      "hypothesis",
+      "identity matrics",
+      "inner product",
+      "input layer",
+      "input units",
+      "k means",
+      "labeled data",
+      "large margin classifier",
+      "learning curve",
+      "learning method",
+      "learning rate",
+      "linear algebra",
+      "linear classifier",
+      "linear kernel",
+      "linear regression",
+      "local minimum",
+      "local optima",
+      "logistic function",
+      "logistic regression",
+      "loss function",
+      "low rank matrix",
+      "machine learning",
+      "massive training set",
+      "matrix",
+      "matrix addition",
+      "matrix multiplication",
+      "matrix vector multiplication",
+      "maximum likelihood estimate",
+      "mean normalization",
+      "mini-batch gradient descent",
+      "mini-batch size",
+      "minimization problem",
+      "misclassification error",
+      "model selection",
+      "multi-class classification",
+      "multivariate gaussian distribution",
+      "multivariate gaussian model",
+      "negative example",
+      "neural network",
+      "neural network learning",
+      "non-anomalous examples",
+      "normal equation",
+      "online learning",
+      "optimal solution",
+      "optimization algorithms",
+      "optimization objective",
+      "optimization problem",
+      "output layer",
+      "output unit",
+      "overfitting",
+      "parameter estimation",
+      "parameter vector",
+      "partial derivative",
+      "pca algorithm",
+      "pedestrian detection",
+      "photo ocr",
+      "polynomial features",
+      "polynomial kernel",
+      "polynomial regression",
+      "polynomial terms",
+      "positive class",
+      "positive data",
+      "precision",
+      "random variable",
+      "recall",
+      "recommender system",
+      "regression problem",
+      "regularization",
+      "regularized linear regression",
+      "regularized logistic regression",
+      "sigmoid function",
+      "spam filtering",
+      "square distances",
+      "square matrix",
+      "square projection error",
+      "standard deviation",
+      "stochastic gradient algorithm",
+      "string kernel",
+      "supervised learning",
+      "support vector machine",
+      "symmetric matrix",
+      "test data",
+      "test data set",
+      "test error",
+      "training data",
+      "training data set",
+      "training error",
+      "true negatives",
+      "true positives",
+      "underfitting",
+      "unsupervised learning",
+      "validation set"
+    ],
+    "sample_missed_in_text": [
+      "bias problem",
+      "big data sets",
+      "cluster",
+      "convergence test",
+      "data set",
+      "error cost function",
+      "face detection",
+      "gaussian model",
+      "input data",
+      "iterative algorithm",
+      "kernel function",
+      "learning problem",
+      "learning system",
+      "least squares",
+      "machine learning application",
+      "matrix factorization",
+      "matrix transpose",
+      "maximum likelihood",
+      "ocr problem",
+      "output label",
+      "predicted class",
+      "predicted value",
+      "principle components",
+      "probability density",
+      "random numbers",
+      "regression model",
+      "support vector",
+      "svm optimization",
+      "svm packages",
+      "validation error"
+    ]
+  },
+  "strict_core_concepts_ml_reference": {
+    "total_gold_concepts": 244,
+    "gold_present_in_course_text": 179,
+    "strict_matched_in_course_text": 142,
+    "strict_matched_all_244": 142,
+    "strict_recall_in_course_text": 0.7933,
+    "strict_recall_all_244": 0.582,
+    "matched_gold_canonicals": [
+      "activation function",
+      "activation values",
+      "anomalous example",
+      "anomaly detection",
+      "back prop",
+      "batch gradient descent",
+      "bias unit",
+      "bias variance trade-off",
+      "binary classification",
+      "character recognition",
+      "character segmentation",
+      "classification accuracy",
+      "classification approach",
+      "classification error",
+      "classification problem",
+      "cluster center",
+      "clustering algorithm",
+      "collaborative filtering",
+      "features",
+      "computer vision",
+      "conjugate gradient",
+      "convex function",
+      "covariance matrix",
+      "cross validation",
+      "cross validation error",
+      "cross validation sets",
+      "decision boundaries",
+      "derivative term",
+      "design matrix",
+      "dimensionality reduction",
+      "error analysis",
+      "evaluation metrics",
+      "f1 score",
+      "false negative",
+      "false positives",
+      "feature scaling",
+      "feature space",
+      "feature vector",
+      "forward propagation",
+      "gaussian density",
+      "gaussian kernel",
+      "gaussian random variable",
+      "generalization error",
+      "global minimum",
+      "global optimum",
+      "gradient checking",
+      "gradient descent",
+      "hidden layer",
+      "hidden unit",
+      "high order polynomial",
+      "precision",
+      "recall",
+      "hypothesis",
+      "identity matrics",
+      "inner product",
+      "input layer",
+      "input units",
+      "k means",
+      "labeled data",
+      "large margin classifier",
+      "learning curve",
+      "learning method",
+      "learning rate",
+      "linear algebra",
+      "linear classifier",
+      "linear kernel",
+      "linear regression",
+      "local minimum",
+      "local optima",
+      "logistic function",
+      "logistic regression",
+      "loss function",
+      "low rank matrix",
+      "machine learning",
+      "massive training set",
+      "matrix addition",
+      "matrix multiplication",
+      "matrix vector multiplication",
+      "maximum likelihood estimate",
+      "mean normalization",
+      "mini-batch gradient descent",
+      "mini-batch size",
+      "minimization problem",
+      "misclassification error",
+      "model selection",
+      "multi-class classification",
+      "multivariate gaussian distribution",
+      "multivariate gaussian model",
+      "negative example",
+      "neural network",
+      "neural network learning",
+      "non-anomalous examples",
+      "normal equation",
+      "matrix",
+      "online learning",
+      "optimal solution",
+      "optimization algorithms",
+      "optimization objective",
+      "optimization problem",
+      "output layer",
+      "output unit",
+      "parameter estimation",
+      "parameter vector",
+      "partial derivative",
+      "pca algorithm",
+      "pedestrian detection",
+      "photo ocr",
+      "polynomial features",
+      "polynomial kernel",
+      "polynomial regression",
+      "polynomial terms",
+      "positive class",
+      "positive data",
+      "random variable",
+      "recommender system",
+      "regression problem",
+      "regularization",
+      "regularized linear regression",
+      "regularized logistic regression",
+      "sigmoid function",
+      "spam filtering",
+      "square distances",
+      "square matrix",
+      "square projection error",
+      "standard deviation",
+      "stochastic gradient algorithm",
+      "string kernel",
+      "supervised learning",
+      "support vector machine",
+      "symmetric matrix",
+      "test data",
+      "test data set",
+      "test error",
+      "training data",
+      "training data set",
+      "training error",
+      "true negatives",
+      "true positives",
+      "unsupervised learning",
+      "validation set",
+      "overfitting",
+      "underfitting"
+    ],
+    "present_gold_canonicals": [
+      "activation function",
+      "activation values",
+      "anomalous example",
+      "anomaly detection",
+      "back prop",
+      "batch gradient descent",
+      "bias problem",
+      "bias unit",
+      "bias variance trade-off",
+      "big data sets",
+      "binary classification",
+      "character recognition",
+      "character segmentation",
+      "classification accuracy",
+      "classification approach",
+      "classification error",
+      "classification problem",
+      "cluster center",
+      "cluster",
+      "clustering algorithm",
+      "collaborative filtering",
+      "features",
+      "computer vision",
+      "conjugate gradient",
+      "convergence test",
+      "convex function",
+      "covariance matrix",
+      "cross validation",
+      "cross validation error",
+      "cross validation sets",
+      "data set",
+      "decision boundaries",
+      "derivative term",
+      "design matrix",
+      "dimensionality reduction",
+      "error analysis",
+      "error cost function",
+      "estimated parameters",
+      "evaluation metrics",
+      "f1 score",
+      "face detection",
+      "false negative",
+      "false positives",
+      "feature scaling",
+      "feature space",
+      "feature vector",
+      "forward propagation",
+      "gaussian density",
+      "gaussian kernel",
+      "gaussian model",
+      "gaussian random variable",
+      "generalization error",
+      "global minimum",
+      "global optimum",
+      "gradient checking",
+      "gradient descent",
+      "hidden layer",
+      "hidden unit",
+      "high order polynomial",
+      "precision",
+      "recall",
+      "hypothesis",
+      "identity matrics",
+      "inner product",
+      "input data",
+      "input layer",
+      "input units",
+      "iterative algorithm",
+      "k means",
+      "kernel function",
+      "labeled data",
+      "large margin classifier",
+      "learning curve",
+      "learning method",
+      "learning problem",
+      "learning rate",
+      "learning system",
+      "least squares",
+      "linear algebra",
+      "linear classifier",
+      "linear kernel",
+      "linear regression",
+      "local minimum",
+      "local optima",
+      "logistic function",
+      "logistic regression",
+      "loss function",
+      "low rank matrix",
+      "machine learning",
+      "machine learning algorithm",
+      "machine learning application",
+      "machine learning system",
+      "massive training set",
+      "matrix addition",
+      "matrix factorization",
+      "matrix multiplication",
+      "matrix transpose",
+      "matrix vector multiplication",
+      "maximum likelihood",
+      "maximum likelihood estimate",
+      "mean normalization",
+      "mini-batch gradient descent",
+      "mini-batch size",
+      "minimization problem",
+      "misclassification error",
+      "model selection",
+      "multi-class classification",
+      "multivariate gaussian distribution",
+      "multivariate gaussian model",
+      "negative example",
+      "neural network",
+      "neural network learning",
+      "non-anomalous examples",
+      "nonlinear hypotheses",
+      "normal equation",
+      "matrix",
+      "ocr problem",
+      "online learning",
+      "optimal solution",
+      "optimization algorithms",
+      "optimization objective",
+      "optimization problem",
+      "output label",
+      "output layer",
+      "output unit",
+      "parameter estimation",
+      "parameter vector",
+      "partial derivative",
+      "pca algorithm",
+      "pedestrian detection",
+      "photo ocr",
+      "polynomial features",
+      "polynomial kernel",
+      "polynomial regression",
+      "polynomial terms",
+      "positive class",
+      "positive data",
+      "predicted class",
+      "predicted value",
+      "principle components",
+      "probability density",
+      "random numbers",
+      "random variable",
+      "recommender system",
+      "regression model",
+      "regression problem",
+      "regularization",
+      "regularized linear regression",
+      "regularized logistic regression",
+      "sigmoid function",
+      "spam filtering",
+      "square distances",
+      "square matrix",
+      "square projection error",
+      "squared error",
+      "standard deviation",
+      "stochastic gradient algorithm",
+      "string kernel",
+      "supervised learning",
+      "support vector",
+      "support vector machine",
+      "svm optimization",
+      "svm packages",
+      "symmetric matrix",
+      "test data",
+      "test data set",
+      "test error",
+      "training data",
+      "training data set",
+      "training error",
+      "true negatives",
+      "true positives",
+      "unsupervised learning",
+      "validation error",
+      "validation set",
+      "variance problem",
+      "vector multiplication",
+      "overfitting",
+      "underfitting"
+    ]
+  },
+  "concept_name_in_text_eval": {
+    "total_extracted_unique_concepts": 607,
+    "concepts_with_name_or_alias_in_text": 583,
+    "concepts_name_out_of_text": 24,
+    "concepts_name_out_of_text_rate": 0.039538714991762765,
+    "sample_name_out_of_text": [
+      "RGB image",
+      "input unit",
+      "eigenvector",
+      "cubic feature",
+      "phishing email",
+      "gradient matrix",
+      "product feature",
+      "parameter matrix",
+      "audio distortion",
+      "control statement",
+      "polynomial feature",
+      "Gaussian parameter",
+      "logistic classifier",
+      "nonlinear classifier",
+      "positive correlation",
+      "axis aligned contours",
+      "artificial distortion",
+      "deliberate misspelling",
+      "bias variance tradeoff",
+      "non-convex cost function",
+      "least squares regression",
+      "distance between features",
+      "non well separated cluster",
+      "bias and variance trade off"
+    ]
+  },
+  "model_mismatches": [],
+  "errors": [
+    {
+      "group_idx": 147,
+      "error": "HTTP 404: {\"error\":{\"code\":\"not_found_error\",\"message\":\"The model is not available.\",\"model\":\"dungcsnd113/DeepSeek-V4.1-Flash-1017\",\"param\":null,\"request_id\":\"req_49d2661ed53c24725c97f9c0\",\"type\":\"not_found_error\"}}"
+    },
+    {
+      "group_idx": 148,
+      "error": "HTTP 404: {\"error\":{\"code\":\"not_found_error\",\"message\":\"The model is not available.\",\"model\":\"dungcsnd113/DeepSeek-V4.1-Flash-1017\",\"param\":null,\"request_id\":\"req_c9e300838ca43e337720c2fd\",\"type\":\"not_found_error\"}}"
+    },
+    {
+      "group_idx": 152,
+      "error": "HTTP 404: {\"error\":{\"code\":\"not_found_error\",\"message\":\"The model is not available.\",\"model\":\"dungcsnd113/DeepSeek-V4.1-Flash-1017\",\"param\":null,\"request_id\":\"req_fb7fad79c65550ba0a89cace\",\"type\":\"not_found_error\"}}"
+    }
+  ],
+  "artifacts": {
+    "prompt_used": "benchmark_outputs/rq1_deepseek_fair\\stanford_20261112_123049_85084b\\llm_only\\prompt_used.txt",
+    "raw_llm_responses": "benchmark_outputs/rq1_deepseek_fair\\stanford_20261112_123049_85084b\\llm_only\\raw_llm_responses.jsonl",
+    "raw_llm_concepts": "benchmark_outputs/rq1_deepseek_fair\\stanford_20261112_123049_85084b\\llm_only\\raw_llm_concepts.jsonl"
+  },
+  "raw_outputs": {
+    "concepts": [
+      {
+        "id": "8d67aaba-03d3-4a89-8ebb-666d3f0486d0",
+        "name": "Mu",
+        "aliases": [],
+        "order": 100485,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:485"
+      },
+      {
+        "id": "e80c7e20-46fe-4c7d-a8f1-2e361ec3f474",
+        "name": "XOR",
+        "aliases": [],
+        "order": 100125,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:125"
+      },
+      {
+        "id": "2ac16c4a-9f56-43ac-ae3a-b262f2d32cd9",
+        "name": "bin",
+        "aliases": [
+          "buckets"
+        ],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "51ea5789-3514-4e7f-a9bb-e1f92ca31fdb",
+        "name": "PNG",
+        "aliases": [],
+        "order": 100146,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:146"
+      },
+      {
+        "id": "3232eefc-77e4-4add-b7d1-fc393fd693fb",
+        "name": "SVM",
+        "aliases": [
+          "support vector machine"
+        ],
+        "order": 100396,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:396"
+      },
+      {
+        "id": "48a6f153-a42c-4515-818b-3ec0866aa9e1",
+        "name": "PCA",
+        "aliases": [
+          "principle components analysis algorithm",
+          "PCA algorithm"
+        ],
+        "order": 100443,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:443"
+      },
+      {
+        "id": "9116d437-5e0d-44f4-aaa2-282c4ec102aa",
+        "name": "SVD",
+        "aliases": [
+          "singular value decomposition"
+        ],
+        "order": 100445,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:445"
+      },
+      {
+        "id": "42ccf666-fb46-459c-b93e-c7624cf12c94",
+        "name": "mean",
+        "aliases": [],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "3ae977ec-20a4-40dc-87da-59c903d97bc4",
+        "name": "BFGS",
+        "aliases": [],
+        "order": 100191,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:191"
+      },
+      {
+        "id": "60c4d14e-1673-41b9-aa8a-1cb952c1ab79",
+        "name": "bias",
+        "aliases": [],
+        "order": 100211,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:211"
+      },
+      {
+        "id": "74441a41-6909-48c3-9f09-d17128ff3f43",
+        "name": "axon",
+        "aliases": [
+          "output wire"
+        ],
+        "order": 100232,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:232"
+      },
+      {
+        "id": "63937802-9e7a-4155-b411-58ffa27aa1f7",
+        "name": "norm",
+        "aliases": [
+          "euclidean length"
+        ],
+        "order": 100369,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:369"
+      },
+      {
+        "id": "5d7e12eb-1b42-4ee2-9e92-f56e960cafda",
+        "name": "slope",
+        "aliases": [],
+        "order": 100028,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:28"
+      },
+      {
+        "id": "351b790e-906c-40a7-a3c0-c825c3e9c1e5",
+        "name": "colon",
+        "aliases": [],
+        "order": 100134,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:134"
+      },
+      {
+        "id": "d482244d-6b25-4f2d-81b3-a7168dd6279e",
+        "name": "label",
+        "aliases": [],
+        "order": 100179,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:179"
+      },
+      {
+        "id": "14a5b7f6-d464-46d3-84b3-643a3d3c92f2",
+        "name": "spike",
+        "aliases": [
+          "pulses of electricity"
+        ],
+        "order": 100232,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:232"
+      },
+      {
+        "id": "9c4981a9-9b7c-49e5-b895-f26180ea0abf",
+        "name": "layer",
+        "aliases": [],
+        "order": 100255,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:255"
+      },
+      {
+        "id": "a28fa344-b00f-42fc-9303-d192c4fe2090",
+        "name": "error",
+        "aliases": [],
+        "order": 100334,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:334"
+      },
+      {
+        "id": "b208237d-5f19-4773-bf96-d2e0038a8963",
+        "name": "LBFGS",
+        "aliases": [],
+        "order": 100527,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:527"
+      },
+      {
+        "id": "a757d8f2-6faa-4a4c-a05c-a37556765df5",
+        "name": "matrix",
+        "aliases": [
+          "two dimensional array"
+        ],
+        "order": 100055,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:55"
+      },
+      {
+        "id": "5a2281ad-1180-4fd6-b7bb-0ed7571fef39",
+        "name": "vector",
+        "aliases": [],
+        "order": 100057,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:57"
+      },
+      {
+        "id": "60d557e0-0a61-4f8b-8ee8-2fab21134959",
+        "name": "scalar",
+        "aliases": [],
+        "order": 100058,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:58"
+      },
+      {
+        "id": "a2c69843-dc42-4ecd-86aa-fbcd652bec3b",
+        "name": "string",
+        "aliases": [],
+        "order": 100132,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:132"
+      },
+      {
+        "id": "a9f2ba80-543a-4fb5-9734-9da7cb660592",
+        "name": "convex",
+        "aliases": [],
+        "order": 100186,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:186"
+      },
+      {
+        "id": "5cf22fc2-3fdf-4e19-90f9-34c4c6e25325",
+        "name": "L-BGFS",
+        "aliases": [],
+        "order": 100192,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:192"
+      },
+      {
+        "id": "c4d21c1a-d6c5-4a13-9c3f-a7014112e606",
+        "name": "neuron",
+        "aliases": [
+          "artificial neuron"
+        ],
+        "order": 100232,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:232"
+      },
+      {
+        "id": "b81b8b88-f3a1-44cc-b1c1-f93cf2545e19",
+        "name": "weight",
+        "aliases": [
+          "parameters"
+        ],
+        "order": 100245,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:245"
+      },
+      {
+        "id": "3e5dafe1-2947-4d3e-829c-35adf3f99e63",
+        "name": "ALVINN",
+        "aliases": [],
+        "order": 100294,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:294"
+      },
+      {
+        "id": "b2411f86-fdde-4ebb-b504-8c7e37ade0a0",
+        "name": "recall",
+        "aliases": [],
+        "order": 100347,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:347"
+      },
+      {
+        "id": "fa533e84-fa62-4b97-84aa-0e0bc4fe6221",
+        "name": "margin",
+        "aliases": [],
+        "order": 100365,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:365"
+      },
+      {
+        "id": "6821e06e-41ac-4b73-94a0-068c2742645d",
+        "name": "kernel",
+        "aliases": [],
+        "order": 100379,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:379"
+      },
+      {
+        "id": "3ea52d13-86d7-45a7-8718-534498bc69eb",
+        "name": "p of x",
+        "aliases": [
+          "model p of x"
+        ],
+        "order": 100485,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:485"
+      },
+      {
+        "id": "ca9198b2-a95c-4259-8edf-4b2345b63de7",
+        "name": "rating",
+        "aliases": [],
+        "order": 100523,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:523"
+      },
+      {
+        "id": "207fa97d-5c73-4a15-8eb7-6dc83b636117",
+        "name": "Hadoop",
+        "aliases": [],
+        "order": 100581,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:581"
+      },
+      {
+        "id": "44dc3e64-75d3-4f87-81e2-5217ecbec88b",
+        "name": "feature",
+        "aliases": [
+          "attribute"
+        ],
+        "order": 100008,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:8"
+      },
+      {
+        "id": "f918c30f-5425-4863-bae4-1668e3ce142d",
+        "name": "tangent",
+        "aliases": [],
+        "order": 100045,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:45"
+      },
+      {
+        "id": "a6af3006-7783-4c4f-9e68-8208d030f40e",
+        "name": "contour",
+        "aliases": [],
+        "order": 100094,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:94"
+      },
+      {
+        "id": "89c0c4d5-743c-4c95-aca2-b36388f3026b",
+        "name": "comment",
+        "aliases": [],
+        "order": 100124,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:124"
+      },
+      {
+        "id": "b54ab297-0ce0-4ab2-b22f-9565af907f24",
+        "name": "inverse",
+        "aliases": [],
+        "order": 100143,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:143"
+      },
+      {
+        "id": "a7b8fc9d-dedc-4caa-9b74-41323cddfe14",
+        "name": "fminunc",
+        "aliases": [
+          "function minimization unconstrained"
+        ],
+        "order": 100193,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:193"
+      },
+      {
+        "id": "f0e36aa5-0c78-426e-8472-efd268566b35",
+        "name": "sigmoid",
+        "aliases": [],
+        "order": 100248,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:248"
+      },
+      {
+        "id": "ee465331-ed94-499c-9b0f-6b5c15eab083",
+        "name": "overfit",
+        "aliases": [],
+        "order": 100354,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:354"
+      },
+      {
+        "id": "750763e0-2da2-4ed6-bdbb-4978d465a6bf",
+        "name": "outlier",
+        "aliases": [],
+        "order": 100366,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:366"
+      },
+      {
+        "id": "30f43f3a-0ad5-4367-99de-195fe62a29de",
+        "name": "K-means",
+        "aliases": [],
+        "order": 100420,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:420"
+      },
+      {
+        "id": "f9c2edb9-428e-4d09-b270-ed8b67219e25",
+        "name": "Epsilon",
+        "aliases": [
+          "epsilon"
+        ],
+        "order": 100480,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:480"
+      },
+      {
+        "id": "5f9a0f3d-99dc-4bde-8864-51bac0225a96",
+        "name": "diagonal",
+        "aliases": [],
+        "order": 100083,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:83"
+      },
+      {
+        "id": "788908b2-fc7e-46f6-ab02-ddf6e8be1fd6",
+        "name": "variance",
+        "aliases": [],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "29e523ce-0d40-46ea-8e23-0327082c3266",
+        "name": "indexing",
+        "aliases": [],
+        "order": 100133,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:133"
+      },
+      {
+        "id": "f81543ee-bb61-48d4-8ce2-80c2d683618a",
+        "name": "for loop",
+        "aliases": [
+          "for statement"
+        ],
+        "order": 100150,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:150"
+      },
+      {
+        "id": "1ebb71ca-42af-4181-8c2d-c2bc5b9dc037",
+        "name": "function",
+        "aliases": [],
+        "order": 100152,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:152"
+      },
+      {
+        "id": "2a24e0d1-76fe-4103-ab33-e17f3b7792ca",
+        "name": "argument",
+        "aliases": [],
+        "order": 100152,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:152"
+      },
+      {
+        "id": "8d53fa1e-ef1f-4ccb-aae2-f8d926fe4bc5",
+        "name": "gradient",
+        "aliases": [
+          "gradient vector"
+        ],
+        "order": 100193,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:193"
+      },
+      {
+        "id": "0c0b3645-c0c9-4a61-acc3-0f08e5abf96b",
+        "name": "dendrite",
+        "aliases": [
+          "input wires"
+        ],
+        "order": 100232,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:232"
+      },
+      {
+        "id": "f8c02f71-3e52-42e9-a250-98ac9533e94a",
+        "name": "negation",
+        "aliases": [
+          "not x1"
+        ],
+        "order": 100248,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:248"
+      },
+      {
+        "id": "94269603-527a-4997-a3bd-e8375d3aae37",
+        "name": "x1 OR x2",
+        "aliases": [
+          "OR function"
+        ],
+        "order": 100248,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:248"
+      },
+      {
+        "id": "65c4d13f-1009-4077-af7c-c5e1b15024b5",
+        "name": "test set",
+        "aliases": [],
+        "order": 100299,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:299"
+      },
+      {
+        "id": "5f01795f-da95-45d7-8e55-c742f7a94df7",
+        "name": "accuracy",
+        "aliases": [],
+        "order": 100334,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:334"
+      },
+      {
+        "id": "1cfcc6c4-1829-454e-b258-150166747ee2",
+        "name": "stemming",
+        "aliases": [],
+        "order": 100340,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:340"
+      },
+      {
+        "id": "bd1be569-a1bd-4d4c-93ea-b67680758396",
+        "name": "landmark",
+        "aliases": [],
+        "order": 100380,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:380"
+      },
+      {
+        "id": "6620efae-8dcc-437d-b76f-8fe783189fa2",
+        "name": "Gaussian",
+        "aliases": [],
+        "order": 100486,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:486"
+      },
+      {
+        "id": "b518868a-9e81-4cec-9611-2191171af293",
+        "name": "f1 score",
+        "aliases": [
+          "F1 score"
+        ],
+        "order": 100488,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:488"
+      },
+      {
+        "id": "c250f037-ef75-41e0-88c4-1e23ec9e4f4c",
+        "name": "low bias",
+        "aliases": [],
+        "order": 100598,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:598"
+      },
+      {
+        "id": "27ee0c43-33f3-484a-85f9-03545f2fe9cb",
+        "name": "parameter",
+        "aliases": [],
+        "order": 100028,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:28"
+      },
+      {
+        "id": "2e1f55a2-34f0-4aa1-9a8d-cc67a592065f",
+        "name": "transpose",
+        "aliases": [],
+        "order": 100112,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:112"
+      },
+      {
+        "id": "a95dbad4-3ff4-4cd2-b306-c7a35273673d",
+        "name": "histogram",
+        "aliases": [],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "a0a4478e-23bc-4991-85cf-bf01de857462",
+        "name": "workspace",
+        "aliases": [
+          "Octave workspace"
+        ],
+        "order": 100132,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:132"
+      },
+      {
+        "id": "69d2a902-98a4-4575-b02d-e13a3be96185",
+        "name": "subscript",
+        "aliases": [],
+        "order": 100134,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:134"
+      },
+      {
+        "id": "a09e340d-df16-462f-9a01-4d15a0d623c2",
+        "name": "exit flag",
+        "aliases": [],
+        "order": 100195,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:195"
+      },
+      {
+        "id": "9c8c6a81-0569-49bc-a20b-10d3ef62e1d1",
+        "name": "high bias",
+        "aliases": [],
+        "order": 100204,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:204"
+      },
+      {
+        "id": "9419503c-c7d6-46d1-8d0d-45b67ddf5af4",
+        "name": "RGB image",
+        "aliases": [],
+        "order": 100226,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:226"
+      },
+      {
+        "id": "cb45a616-5bb2-457e-b477-dc9507007f20",
+        "name": "bias unit",
+        "aliases": [
+          "bias neuron"
+        ],
+        "order": 100233,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:233"
+      },
+      {
+        "id": "4b1ddcee-2066-43a4-a621-09ec0521fd3f",
+        "name": "x1 AND x2",
+        "aliases": [],
+        "order": 100248,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:248"
+      },
+      {
+        "id": "1d6686a8-4166-479b-b13a-4df90001ebc0",
+        "name": "bias term",
+        "aliases": [],
+        "order": 100256,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:256"
+      },
+      {
+        "id": "47c4275d-45d1-4fb5-b1ac-8fabe0213968",
+        "name": "unrolling",
+        "aliases": [
+          "unrolling idea"
+        ],
+        "order": 100274,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:274"
+      },
+      {
+        "id": "aaf78052-d28c-4875-bcb5-fa9a1d116efc",
+        "name": "precision",
+        "aliases": [],
+        "order": 100346,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:346"
+      },
+      {
+        "id": "9e95e0e5-c600-4993-8530-73d607e8700f",
+        "name": "U reduced",
+        "aliases": [
+          "U reduce"
+        ],
+        "order": 100460,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:460"
+      },
+      {
+        "id": "78bf0836-cff7-45d1-88fd-1d48275cef7d",
+        "name": "MapReduce",
+        "aliases": [
+          "MapReduce idea",
+          "map reduce idea",
+          "MapReduce technique",
+          "Map Reduce"
+        ],
+        "order": 100578,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:578"
+      },
+      {
+        "id": "f567c40d-09f3-4e2d-ae69-b04fb124d060",
+        "name": "Photo OCR",
+        "aliases": [
+          "Photo Optical Character Recognition",
+          "Photo OCR problem"
+        ],
+        "order": 100582,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:582"
+      },
+      {
+        "id": "c27a023b-1f66-4389-b87f-12d5e2bbb4d3",
+        "name": "step size",
+        "aliases": [
+          "slide parameter"
+        ],
+        "order": 100587,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:587"
+      },
+      {
+        "id": "e3f01a1d-1b47-487c-93ba-55cc2f950a75",
+        "name": "regression",
+        "aliases": [
+          "regression problem"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:9"
+      },
+      {
+        "id": "89a7dc6d-78a8-4522-8818-63dcd78a61e6",
+        "name": "clustering",
+        "aliases": [],
+        "order": 100014,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:14"
+      },
+      {
+        "id": "dd1ffc1e-05e4-4135-bd43-5386c9ea9079",
+        "name": "hypothesis",
+        "aliases": [],
+        "order": 100022,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:22"
+      },
+      {
+        "id": "97653f48-b38b-44e0-b53a-9fb6b587392f",
+        "name": "derivative",
+        "aliases": [],
+        "order": 100045,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:45"
+      },
+      {
+        "id": "70847a62-6832-4102-bba2-c2b2cc60bf36",
+        "name": "i, j entry",
+        "aliases": [],
+        "order": 100056,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:56"
+      },
+      {
+        "id": "7c0b3729-8dc2-4a4a-b07f-cad9cfca5f5b",
+        "name": "row vector",
+        "aliases": [],
+        "order": 100090,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:90"
+      },
+      {
+        "id": "a8c75718-17d3-455a-ab83-227a45bf3b2b",
+        "name": "polynomial",
+        "aliases": [],
+        "order": 100107,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:107"
+      },
+      {
+        "id": "52b8799f-8e5b-47d0-8813-4b872cfd3f9e",
+        "name": "while loop",
+        "aliases": [
+          "while statement"
+        ],
+        "order": 100150,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:150"
+      },
+      {
+        "id": "53bf6e7c-ecff-4a37-85f4-207db630fd9e",
+        "name": "prediction",
+        "aliases": [],
+        "order": 100154,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:154"
+      },
+      {
+        "id": "7ee39591-724d-48d2-b759-bf5361867e82",
+        "name": "classifier",
+        "aliases": [],
+        "order": 100168,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:168"
+      },
+      {
+        "id": "cc29340e-ea8e-4694-86f7-e550d5c35600",
+        "name": "activation",
+        "aliases": [],
+        "order": 100235,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:235"
+      },
+      {
+        "id": "90cfe0ca-1c59-406f-9bd3-12e342fc0b3a",
+        "name": "delta term",
+        "aliases": [
+          "error term"
+        ],
+        "order": 100260,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:260"
+      },
+      {
+        "id": "72efbc08-20fb-4bb2-a316-2978bfae9d00",
+        "name": "input unit",
+        "aliases": [],
+        "order": 100266,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:266"
+      },
+      {
+        "id": "121bbfb8-4ee1-45c9-a1a1-a170f497d8a8",
+        "name": "confidence",
+        "aliases": [],
+        "order": 100294,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:294"
+      },
+      {
+        "id": "780bd24b-b76a-4636-a229-2b4387486871",
+        "name": "diagnostic",
+        "aliases": [
+          "machine learning diagnostics"
+        ],
+        "order": 100298,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:298"
+      },
+      {
+        "id": "ad7e0e77-06c6-4da6-875e-f2012903d4ac",
+        "name": "test error",
+        "aliases": [
+          "test set error"
+        ],
+        "order": 100300,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:300"
+      },
+      {
+        "id": "3616f6b1-5b93-416c-b5bb-024d57e285e7",
+        "name": "error rate",
+        "aliases": [],
+        "order": 100338,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:338"
+      },
+      {
+        "id": "2aa21c2b-4f5f-4cbf-86cf-10581801947e",
+        "name": "Perceptron",
+        "aliases": [],
+        "order": 100350,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:350"
+      },
+      {
+        "id": "e0fcdebb-fe2e-43e6-8fca-51db86826e4c",
+        "name": "projection",
+        "aliases": [],
+        "order": 100373,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:373"
+      },
+      {
+        "id": "f1f80eaa-2d2c-4be7-9e2e-a702fad41b1a",
+        "name": "distortion",
+        "aliases": [
+          "distortion J",
+          "cost function"
+        ],
+        "order": 100425,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:425"
+      },
+      {
+        "id": "cf405981-0030-4ad3-89da-98a3f39f2992",
+        "name": "convergence",
+        "aliases": [],
+        "order": 100051,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:51"
+      },
+      {
+        "id": "6da25da5-f779-447d-be7e-9caadba31ac1",
+        "name": "update rule",
+        "aliases": [],
+        "order": 100091,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:91"
+      },
+      {
+        "id": "e0ab1ee5-d79c-4d89-ac94-13100cb364a6",
+        "name": "logical AND",
+        "aliases": [],
+        "order": 100124,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:124"
+      },
+      {
+        "id": "cfb628e5-9d6f-4c56-9757-2e64e2a16834",
+        "name": "axis scales",
+        "aliases": [],
+        "order": 100147,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:147"
+      },
+      {
+        "id": "eb6cd242-53f4-43a7-ade5-998a1b6e0ef2",
+        "name": "search path",
+        "aliases": [],
+        "order": 100153,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:153"
+      },
+      {
+        "id": "3fca07ea-4d7d-4504-9c01-6cfbf3349232",
+        "name": "overfitting",
+        "aliases": [
+          "overfitting problem",
+          "high variance",
+          "over fitting"
+        ],
+        "order": 100203,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:203"
+      },
+      {
+        "id": "ca2205a2-8821-4642-a0cd-4d743d64bb75",
+        "name": "square norm",
+        "aliases": [],
+        "order": 100214,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:214"
+      },
+      {
+        "id": "33795682-c4cc-4ab7-8053-d9f57fb8514e",
+        "name": "input layer",
+        "aliases": [],
+        "order": 100234,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:234"
+      },
+      {
+        "id": "b56d37f4-277b-41e1-9940-12c5b80bf01b",
+        "name": "hidden unit",
+        "aliases": [],
+        "order": 100236,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:236"
+      },
+      {
+        "id": "518736a6-2ae4-46c6-b8d5-61a677c4dc1b",
+        "name": "output unit",
+        "aliases": [],
+        "order": 100236,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:236"
+      },
+      {
+        "id": "ea6acd22-9dbf-467d-925e-2757934bc4a0",
+        "name": "truth table",
+        "aliases": [],
+        "order": 100246,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:246"
+      },
+      {
+        "id": "5f4d0c96-0559-4244-9b9f-a648c68c44b4",
+        "name": "parameter C",
+        "aliases": [
+          "C"
+        ],
+        "order": 100361,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:361"
+      },
+      {
+        "id": "c4dd2349-8234-495f-b7c0-a2b5f4d202bb",
+        "name": "eigenvector",
+        "aliases": [],
+        "order": 100445,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:445"
+      },
+      {
+        "id": "f1f48222-fd06-4353-b6dd-839fb5e5099c",
+        "name": "square root",
+        "aliases": [],
+        "order": 100496,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:496"
+      },
+      {
+        "id": "6dfb1cb3-be07-4c43-a5a4-3ceb48a51b41",
+        "name": "correlation",
+        "aliases": [],
+        "order": 100507,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:507"
+      },
+      {
+        "id": "31391237-4e43-4d88-b72d-00d9e0568e6d",
+        "name": "star rating",
+        "aliases": [],
+        "order": 100517,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:517"
+      },
+      {
+        "id": "99b7d0f1-8126-490e-b234-494bc00ad418",
+        "name": "image patch",
+        "aliases": [],
+        "order": 100587,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:587"
+      },
+      {
+        "id": "2ea98471-c657-4b55-b710-64f30af4f433",
+        "name": "upper bound",
+        "aliases": [
+          "ceiling"
+        ],
+        "order": 100606,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:606"
+      },
+      {
+        "id": "e117025e-7d56-4be5-9a9d-afdb143d34ba",
+        "name": "benign tumor",
+        "aliases": [],
+        "order": 100006,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:6"
+      },
+      {
+        "id": "042a75ee-2880-4473-9fb5-3cb02e9ab587",
+        "name": "training set",
+        "aliases": [],
+        "order": 100020,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:20"
+      },
+      {
+        "id": "abcabd9f-6d23-4761-ab64-d7df0dbfb9ed",
+        "name": "contour plot",
+        "aliases": [
+          "contour figure",
+          "contour figures"
+        ],
+        "order": 100034,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:34"
+      },
+      {
+        "id": "f6d4800d-728b-40ed-b94f-1af8ea115e9c",
+        "name": "zero feature",
+        "aliases": [],
+        "order": 100089,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:89"
+      },
+      {
+        "id": "0ede0a0a-7d5a-4622-9c23-d9be397eb38e",
+        "name": "OR operation",
+        "aliases": [],
+        "order": 100125,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:125"
+      },
+      {
+        "id": "2c3e47a6-9ba2-4fe9-837a-d4c72df07c80",
+        "name": "ascii format",
+        "aliases": [],
+        "order": 100133,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:133"
+      },
+      {
+        "id": "42797eaf-c904-4d92-8aa8-4f74b64d2476",
+        "name": "magic square",
+        "aliases": [],
+        "order": 100140,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:140"
+      },
+      {
+        "id": "15a62b51-bea5-4389-b226-0075ad7451e2",
+        "name": "row wide sum",
+        "aliases": [],
+        "order": 100142,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:142"
+      },
+      {
+        "id": "c6848bfc-702a-4bbd-b9d0-89e0cdea25d6",
+        "name": "if statement",
+        "aliases": [
+          "if"
+        ],
+        "order": 100151,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:151"
+      },
+      {
+        "id": "aadbdf03-4614-4e98-b831-b3dfd7a1c06e",
+        "name": "nonlinearity",
+        "aliases": [],
+        "order": 100180,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:180"
+      },
+      {
+        "id": "75421c4e-d14d-4f36-bf09-e4ca9b84644e",
+        "name": "log function",
+        "aliases": [],
+        "order": 100181,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:181"
+      },
+      {
+        "id": "b210ea10-1919-4afb-b20e-c808aa7d13b8",
+        "name": "underfitting",
+        "aliases": [],
+        "order": 100204,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:204"
+      },
+      {
+        "id": "6a05bd6b-b987-453c-958d-8bdc18fce016",
+        "name": "output layer",
+        "aliases": [],
+        "order": 100234,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:234"
+      },
+      {
+        "id": "ba01d833-2345-4e99-b99b-5da12de70cf9",
+        "name": "hidden layer",
+        "aliases": [],
+        "order": 100235,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:235"
+      },
+      {
+        "id": "8db448e8-38ba-4ba3-a052-4c1f475f96ef",
+        "name": "architecture",
+        "aliases": [
+          "neural network architecture"
+        ],
+        "order": 100242,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:242"
+      },
+      {
+        "id": "294ce3c2-8b7f-4bb5-a7f1-1db25519ea57",
+        "name": "XOR function",
+        "aliases": [],
+        "order": 100246,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:246"
+      },
+      {
+        "id": "2dd25160-3033-4fac-ae6b-b1d33776e0c7",
+        "name": "weighted sum",
+        "aliases": [],
+        "order": 100266,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:266"
+      },
+      {
+        "id": "d8da906b-59b3-473d-92b0-5bd5ebac13bf",
+        "name": "test example",
+        "aliases": [],
+        "order": 100299,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:299"
+      },
+      {
+        "id": "45cf7d79-3264-4b43-902e-5f6c8607bf03",
+        "name": "email header",
+        "aliases": [],
+        "order": 100334,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:334"
+      },
+      {
+        "id": "7972effc-c2b2-4458-89b3-1cf5fe962013",
+        "name": "skewed class",
+        "aliases": [
+          "skewed classes"
+        ],
+        "order": 100344,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:344"
+      },
+      {
+        "id": "f396db03-6193-41e3-add2-f945aba32b11",
+        "name": "large margin",
+        "aliases": [],
+        "order": 100377,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:377"
+      },
+      {
+        "id": "f891d8ac-4db3-408e-b876-f9f96ccedd62",
+        "name": "Elbow Method",
+        "aliases": [],
+        "order": 100424,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:424"
+      },
+      {
+        "id": "d3e66ee9-b0c8-4dcf-b2bf-e4d4d517df69",
+        "name": "square error",
+        "aliases": [],
+        "order": 100441,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:441"
+      },
+      {
+        "id": "91448bc7-834e-4378-83da-ee72547c5216",
+        "name": "labeled data",
+        "aliases": [],
+        "order": 100483,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:483"
+      },
+      {
+        "id": "621dc460-a352-4fb4-9e23-a8ac7acf5bc8",
+        "name": "aspect ratio",
+        "aliases": [],
+        "order": 100586,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:586"
+      },
+      {
+        "id": "4bc95aad-cecd-4201-97fc-3640b7c49b04",
+        "name": "local minimum",
+        "aliases": [],
+        "order": 100039,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:39"
+      },
+      {
+        "id": "c312a4dc-9c6c-4299-8ab2-c6d1291f7034",
+        "name": "learning rate",
+        "aliases": [],
+        "order": 100041,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:41"
+      },
+      {
+        "id": "a2a9e21c-f498-47d0-9406-eee56d9dfa70",
+        "name": "local optimum",
+        "aliases": [
+          "local optima"
+        ],
+        "order": 100052,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:52"
+      },
+      {
+        "id": "24b8477d-c45c-4815-8999-d7d636ee240d",
+        "name": "vectorization",
+        "aliases": [],
+        "order": 100070,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:70"
+      },
+      {
+        "id": "a85f9336-fd28-4e6b-9a2a-4fcc84e659bd",
+        "name": "square matrix",
+        "aliases": [],
+        "order": 100081,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:81"
+      },
+      {
+        "id": "a0a4cda0-4728-4585-bfa1-35b074b1c359",
+        "name": "inner product",
+        "aliases": [],
+        "order": 100090,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:90"
+      },
+      {
+        "id": "7435f804-1b93-4290-9694-d3942ab76d84",
+        "name": "design matrix",
+        "aliases": [
+          "matrix X"
+        ],
+        "order": 100111,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:111"
+      },
+      {
+        "id": "a465429b-2810-4072-9b9e-3278d05656ac",
+        "name": "column vector",
+        "aliases": [],
+        "order": 100127,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:127"
+      },
+      {
+        "id": "ba3a3c71-08c4-44cc-a869-235fa212b9b6",
+        "name": "binary format",
+        "aliases": [],
+        "order": 100133,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:133"
+      },
+      {
+        "id": "bfc17079-8ba3-42f2-a9ee-ba204b0b2f3a",
+        "name": "concatenation",
+        "aliases": [
+          "concatenating"
+        ],
+        "order": 100135,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:135"
+      },
+      {
+        "id": "117c5984-55d4-4bea-9dd6-2f1e721b6038",
+        "name": "sine function",
+        "aliases": [],
+        "order": 100145,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:145"
+      },
+      {
+        "id": "20af7604-48ae-4bc4-949f-c9cd3e96a19c",
+        "name": "vertical axis",
+        "aliases": [],
+        "order": 100146,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:146"
+      },
+      {
+        "id": "ca6ef7de-6b18-43da-9ba2-cc612af59f50",
+        "name": "function body",
+        "aliases": [],
+        "order": 100152,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:152"
+      },
+      {
+        "id": "4fb7c74a-d3b8-479e-ac7c-6a2e7c1f9f83",
+        "name": "initial guess",
+        "aliases": [],
+        "order": 100194,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:194"
+      },
+      {
+        "id": "5802a358-e6d1-4b44-88a9-7c66363c57b8",
+        "name": "optimal value",
+        "aliases": [],
+        "order": 100194,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:194"
+      },
+      {
+        "id": "bf347c1a-a2f7-4e9c-8ca1-9be956f303be",
+        "name": "cubic feature",
+        "aliases": [],
+        "order": 100225,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:225"
+      },
+      {
+        "id": "b2ff6f9c-7829-438e-bedb-a6c4ff60643a",
+        "name": "feature space",
+        "aliases": [
+          "input feature space"
+        ],
+        "order": 100225,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:225"
+      },
+      {
+        "id": "c54c2f40-9cdb-4a7f-862c-b445cd896949",
+        "name": "logistic unit",
+        "aliases": [],
+        "order": 100233,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:233"
+      },
+      {
+        "id": "aa30f788-2298-428e-8606-0b16db20ed63",
+        "name": "edge strength",
+        "aliases": [],
+        "order": 100269,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:269"
+      },
+      {
+        "id": "8e5fa97a-b7cf-45c9-b9df-2232c5f83e82",
+        "name": "training data",
+        "aliases": [],
+        "order": 100296,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:296"
+      },
+      {
+        "id": "48ad51f8-7b24-451a-a518-c0a0a76cbce3",
+        "name": "under fitting",
+        "aliases": [],
+        "order": 100312,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:312"
+      },
+      {
+        "id": "6b5137ff-4de7-46ff-99a1-4416f40cfd68",
+        "name": "true positive",
+        "aliases": [],
+        "order": 100346,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:346"
+      },
+      {
+        "id": "c473746c-e684-478f-9e89-1dfa1aaf852a",
+        "name": "true negative",
+        "aliases": [],
+        "order": 100346,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:346"
+      },
+      {
+        "id": "345187a8-24cf-48db-9f3c-5d65806b5ec1",
+        "name": "norm of theta",
+        "aliases": [
+          "norm of the parameters theta"
+        ],
+        "order": 100376,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:376"
+      },
+      {
+        "id": "8f0691f0-1ca7-4de0-95ad-e1d4b4bff312",
+        "name": "sigma squared",
+        "aliases": [
+          "sigma square"
+        ],
+        "order": 100383,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:383"
+      },
+      {
+        "id": "35fb06dc-dec9-4c01-94b9-5590ceba90a2",
+        "name": "linear kernel",
+        "aliases": [
+          "no kernel"
+        ],
+        "order": 100395,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:395"
+      },
+      {
+        "id": "7772dbc0-5f69-415c-a57c-b7eab1d23a99",
+        "name": "string kernel",
+        "aliases": [],
+        "order": 100401,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:401"
+      },
+      {
+        "id": "7f558a95-0acb-490d-9178-91087a8f38b9",
+        "name": "neuro network",
+        "aliases": [],
+        "order": 100491,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:491"
+      },
+      {
+        "id": "8912c379-12ae-4214-8d58-0bf94e00e039",
+        "name": "neural network",
+        "aliases": [],
+        "order": 100000,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:0"
+      },
+      {
+        "id": "756caf75-9715-4c41-97b5-e787fcac4a76",
+        "name": "classification",
+        "aliases": [
+          "classification problem"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:9"
+      },
+      {
+        "id": "05c5de24-545f-487c-8779-76d178c5b5c9",
+        "name": "input variable",
+        "aliases": [
+          "features",
+          "input features"
+        ],
+        "order": 100021,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:21"
+      },
+      {
+        "id": "e0b0a3a1-3a66-4e89-8ce5-7aee7c7eb053",
+        "name": "global minimum",
+        "aliases": [],
+        "order": 100047,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:47"
+      },
+      {
+        "id": "f4dc4e46-a5bd-465c-8d17-4490b012a05d",
+        "name": "matrix element",
+        "aliases": [
+          "entries"
+        ],
+        "order": 100056,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:56"
+      },
+      {
+        "id": "91f51bfa-fd39-41d8-b9e7-5053ee3d35db",
+        "name": "matrix inverse",
+        "aliases": [
+          "inverse of a matrix"
+        ],
+        "order": 100081,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:81"
+      },
+      {
+        "id": "fcffcfbd-462c-413c-935d-19d716e4ac97",
+        "name": "linear algebra",
+        "aliases": [],
+        "order": 100085,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:85"
+      },
+      {
+        "id": "50bf9ca6-f1bb-4655-9b42-d40e3aabdd2d",
+        "name": "feature vector",
+        "aliases": [],
+        "order": 100089,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:89"
+      },
+      {
+        "id": "53dcc5f9-aff5-4d26-aa18-c089aabd84b8",
+        "name": "cubic function",
+        "aliases": [
+          "cubic model"
+        ],
+        "order": 100105,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:105"
+      },
+      {
+        "id": "cd34a7a8-142d-47b6-bd5a-1dc02121dbe3",
+        "name": "pseudo-inverse",
+        "aliases": [
+          "pseudo inverse function"
+        ],
+        "order": 100117,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:117"
+      },
+      {
+        "id": "806b87df-6f8a-4864-96c5-74a735fcddca",
+        "name": "regularization",
+        "aliases": [],
+        "order": 100118,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:118"
+      },
+      {
+        "id": "278121f4-8407-433d-a24f-35c6fac6d3eb",
+        "name": "number of rows",
+        "aliases": [],
+        "order": 100130,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:130"
+      },
+      {
+        "id": "1ec94af8-68a8-49d7-9594-4e336fcbc520",
+        "name": "per column sum",
+        "aliases": [],
+        "order": 100142,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:142"
+      },
+      {
+        "id": "0c620bc8-e8a0-4ba8-bc2f-fd9fa1fa29b0",
+        "name": "negative class",
+        "aliases": [],
+        "order": 100164,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:164"
+      },
+      {
+        "id": "94823b28-0a21-414a-b143-b1f2daaf866d",
+        "name": "positive class",
+        "aliases": [],
+        "order": 100164,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:164"
+      },
+      {
+        "id": "85fb4da5-f187-4bb1-a53c-12d60f86d2ff",
+        "name": "global optimum",
+        "aliases": [],
+        "order": 100290,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:290"
+      },
+      {
+        "id": "9808f12f-5e59-448c-bbd4-a6f46bd780a5",
+        "name": "training error",
+        "aliases": [],
+        "order": 100299,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:299"
+      },
+      {
+        "id": "07603099-f9ec-47bf-8d82-739cdd61f2f7",
+        "name": "validation set",
+        "aliases": [
+          "cross-validation set"
+        ],
+        "order": 100308,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:308"
+      },
+      {
+        "id": "4f84d3b6-312e-45db-b7cb-7304453e7797",
+        "name": "learning curve",
+        "aliases": [],
+        "order": 100321,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:321"
+      },
+      {
+        "id": "ff6dcf14-240c-44af-bdab-21022f26c434",
+        "name": "error analysis",
+        "aliases": [],
+        "order": 100339,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:339"
+      },
+      {
+        "id": "b402fb48-e954-4e3d-90fd-ad499e97cb23",
+        "name": "porter stemmer",
+        "aliases": [],
+        "order": 100340,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:340"
+      },
+      {
+        "id": "dbbf97e9-7acf-4a2a-9e7c-fc752888bd4a",
+        "name": "false positive",
+        "aliases": [],
+        "order": 100346,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:346"
+      },
+      {
+        "id": "8fce6fc1-fe34-4cab-823d-e057777c4a8c",
+        "name": "false negative",
+        "aliases": [],
+        "order": 100346,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:346"
+      },
+      {
+        "id": "490abffc-48eb-4d14-b40e-938d843b2b5c",
+        "name": "intercept term",
+        "aliases": [],
+        "order": 100381,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:381"
+      },
+      {
+        "id": "f245f4bb-3476-4576-9794-57cb7435b69a",
+        "name": "unlabeled data",
+        "aliases": [],
+        "order": 100406,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:406"
+      },
+      {
+        "id": "7a92c8b6-b8a5-470e-b912-a4cb6aaf52c3",
+        "name": "sum of squares",
+        "aliases": [],
+        "order": 100438,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:438"
+      },
+      {
+        "id": "3e55bc86-8dc0-4b35-bfb9-ee65cef0b279",
+        "name": "phishing email",
+        "aliases": [],
+        "order": 100493,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:493"
+      },
+      {
+        "id": "64860e85-097c-4e1b-9827-84c493dedbd9",
+        "name": "mean parameter",
+        "aliases": [],
+        "order": 100508,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:508"
+      },
+      {
+        "id": "fa4c0944-5d6b-404d-b811-5606f5208f9f",
+        "name": "original model",
+        "aliases": [
+          "old model"
+        ],
+        "order": 100512,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:512"
+      },
+      {
+        "id": "8643ff20-e914-4c76-b9e8-e23a8e8fb4eb",
+        "name": "average rating",
+        "aliases": [
+          "mean rating"
+        ],
+        "order": 100544,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:544"
+      },
+      {
+        "id": "fb0bc4d7-10b6-48f8-ac9d-4465c79bb508",
+        "name": "text detection",
+        "aliases": [],
+        "order": 100586,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:586"
+      },
+      {
+        "id": "f147aa88-4afc-42c1-a60e-5b6ccc3b5db2",
+        "name": "Gaussian noise",
+        "aliases": [
+          "Gaussian random noise",
+          "random Gaussian noise"
+        ],
+        "order": 100598,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:598"
+      },
+      {
+        "id": "41a2563f-6cbc-4256-aa20-ca3d64d3d89f",
+        "name": "crowd sourcing",
+        "aliases": [
+          "crowd sourced data labeling"
+        ],
+        "order": 100601,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:601"
+      },
+      {
+        "id": "0dd78885-a2ba-4bb7-b580-884724b9856b",
+        "name": "pre-processing",
+        "aliases": [],
+        "order": 100607,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:607"
+      },
+      {
+        "id": "311223f6-b1c8-47f5-98d7-a9783605e9a2",
+        "name": "computer vision",
+        "aliases": [],
+        "order": 100003,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:3"
+      },
+      {
+        "id": "ebee5854-29a6-4695-92b9-c916af455787",
+        "name": "malignant tumor",
+        "aliases": [],
+        "order": 100006,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:6"
+      },
+      {
+        "id": "d035430d-7c41-48e3-b83a-85e85af6fb64",
+        "name": "output variable",
+        "aliases": [
+          "target variable"
+        ],
+        "order": 100021,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:21"
+      },
+      {
+        "id": "ad43a8e0-aded-4487-9bc1-4b4778691c1b",
+        "name": "linear function",
+        "aliases": [
+          "straight line function"
+        ],
+        "order": 100023,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:23"
+      },
+      {
+        "id": "a92ec51d-8ebd-416d-8333-a01d07774839",
+        "name": "truth assertion",
+        "aliases": [],
+        "order": 100041,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:41"
+      },
+      {
+        "id": "f6d7a9f0-61a7-4849-a9dd-232175a57606",
+        "name": "derivative term",
+        "aliases": [],
+        "order": 100041,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:41"
+      },
+      {
+        "id": "878d6964-181f-46d3-9586-96c9d3a726e7",
+        "name": "convex function",
+        "aliases": [],
+        "order": 100052,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:52"
+      },
+      {
+        "id": "0036a999-73ae-403d-bc2b-43007130f410",
+        "name": "matrix addition",
+        "aliases": [
+          "addition of matrices"
+        ],
+        "order": 100060,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:60"
+      },
+      {
+        "id": "c39c3fe5-36c9-481b-b8d5-3b4befeb87fa",
+        "name": "vector addition",
+        "aliases": [],
+        "order": 100062,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:62"
+      },
+      {
+        "id": "7da5fe03-9296-477d-91d3-323fd931b40c",
+        "name": "scalar division",
+        "aliases": [],
+        "order": 100062,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:62"
+      },
+      {
+        "id": "e626164d-8125-4f4d-818d-02652f5b5f9e",
+        "name": "Identity Matrix",
+        "aliases": [
+          "identity matrix",
+          "I"
+        ],
+        "order": 100078,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:78"
+      },
+      {
+        "id": "f0260012-e50a-4db0-89b1-70fc3c9564c2",
+        "name": "round off error",
+        "aliases": [],
+        "order": 100083,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:83"
+      },
+      {
+        "id": "e6ecee76-29f8-4fd7-829b-e07d759768cb",
+        "name": "singular matrix",
+        "aliases": [
+          "degenerate matrix"
+        ],
+        "order": 100084,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:84"
+      },
+      {
+        "id": "7debc38a-cb67-4b6e-9a56-ba3d66ab3ef0",
+        "name": "feature scaling",
+        "aliases": [
+          "feature skill"
+        ],
+        "order": 100095,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:95"
+      },
+      {
+        "id": "a65eb0fa-2663-4ef5-8af9-6a7743f9b627",
+        "name": "range of values",
+        "aliases": [
+          "range"
+        ],
+        "order": 100097,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:97"
+      },
+      {
+        "id": "17193408-9891-4b32-99a5-d3177f7d9d0f",
+        "name": "normal equation",
+        "aliases": [],
+        "order": 100108,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:108"
+      },
+      {
+        "id": "1bbe2934-498b-452b-bc5c-fb4363714ef3",
+        "name": "parameter theta",
+        "aliases": [],
+        "order": 100115,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:115"
+      },
+      {
+        "id": "6b43ffce-036e-43c9-8d33-c2b41d7dfab7",
+        "name": "per row maximum",
+        "aliases": [],
+        "order": 100142,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:142"
+      },
+      {
+        "id": "29160159-0560-4237-a329-d70fc11868af",
+        "name": "cosine function",
+        "aliases": [],
+        "order": 100145,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:145"
+      },
+      {
+        "id": "58a7b281-b173-49d9-8cc4-b5baa4c42140",
+        "name": "horizontal axis",
+        "aliases": [
+          "X axis"
+        ],
+        "order": 100146,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:146"
+      },
+      {
+        "id": "0ae14a07-4606-424b-8345-d41bd71bd211",
+        "name": "break statement",
+        "aliases": [
+          "break"
+        ],
+        "order": 100151,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:151"
+      },
+      {
+        "id": "da042b57-16f6-4516-b234-35248b00dd8b",
+        "name": "multiple values",
+        "aliases": [],
+        "order": 100153,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:153"
+      },
+      {
+        "id": "b69b5f9f-5866-4ab2-96b3-0f9acc1b4093",
+        "name": "quadratic terms",
+        "aliases": [],
+        "order": 100204,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:204"
+      },
+      {
+        "id": "6705dd76-f721-4a90-8fa0-c8cf833f2787",
+        "name": "polynomial term",
+        "aliases": [
+          "polynomial terms"
+        ],
+        "order": 100223,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:223"
+      },
+      {
+        "id": "9110b773-a8f3-4505-bb2f-16f8b97bde7a",
+        "name": "grayscale image",
+        "aliases": [],
+        "order": 100226,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:226"
+      },
+      {
+        "id": "c982c44f-9876-4d5c-9f5d-eaee1d14e936",
+        "name": "auditory cortex",
+        "aliases": [],
+        "order": 100229,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:229"
+      },
+      {
+        "id": "309accd3-2792-455b-ab8c-15a29b48793a",
+        "name": "backpropagation",
+        "aliases": [
+          "back propagation",
+          "back prop",
+          "backpropagation algorithm",
+          "backpropagation calculation"
+        ],
+        "order": 100269,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:269"
+      },
+      {
+        "id": "11770a55-c2e3-419a-bca7-7b838d304567",
+        "name": "gradient matrix",
+        "aliases": [],
+        "order": 100272,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:272"
+      },
+      {
+        "id": "6612ea50-331f-4834-80c8-bbf7b8e0eaa3",
+        "name": "product feature",
+        "aliases": [],
+        "order": 100297,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:297"
+      },
+      {
+        "id": "b62b01e9-a4b4-431a-a07b-f07f1edd8cb8",
+        "name": "model selection",
+        "aliases": [
+          "model selection process"
+        ],
+        "order": 100303,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:303"
+      },
+      {
+        "id": "d4bd79b3-1717-4feb-8260-c904673da4b4",
+        "name": "spam classifier",
+        "aliases": [],
+        "order": 100332,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:332"
+      },
+      {
+        "id": "5673ab66-12e8-4275-8244-e9e6a414444e",
+        "name": "confusable word",
+        "aliases": [
+          "confusable words"
+        ],
+        "order": 100350,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:350"
+      },
+      {
+        "id": "acc194ac-f52d-4905-8e6c-3c715bea51fb",
+        "name": "Gaussian kernel",
+        "aliases": [],
+        "order": 100381,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:381"
+      },
+      {
+        "id": "deebbdf8-99c1-47c0-a3e7-60a7721f14e4",
+        "name": "distance metric",
+        "aliases": [],
+        "order": 100391,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:391"
+      },
+      {
+        "id": "2cdada6b-02cb-44d4-b22d-e08080606177",
+        "name": "square distance",
+        "aliases": [
+          "square of the distance"
+        ],
+        "order": 100416,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:416"
+      },
+      {
+        "id": "81b324a8-171b-4f82-a38f-153c306c2b27",
+        "name": "linear subspace",
+        "aliases": [],
+        "order": 100440,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:440"
+      },
+      {
+        "id": "3b96fe04-bef5-4545-a100-443b0e2a8157",
+        "name": "random variable",
+        "aliases": [],
+        "order": 100470,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:470"
+      },
+      {
+        "id": "1039cb51-b503-44e5-a1f2-fca807a86105",
+        "name": "low rank matrix",
+        "aliases": [],
+        "order": 100540,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:540"
+      },
+      {
+        "id": "e514ce3b-7a45-4516-9812-4c5765c73953",
+        "name": "mini batch size",
+        "aliases": [
+          "Mini-batch size"
+        ],
+        "order": 100558,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:558"
+      },
+      {
+        "id": "cadf4f02-e2e8-401c-820b-a9dce7d487ac",
+        "name": "online learning",
+        "aliases": [
+          "online learning algorithm"
+        ],
+        "order": 100573,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:573"
+      },
+      {
+        "id": "f5f1df01-9ccd-4675-9081-a13acf3c68de",
+        "name": "network latency",
+        "aliases": [],
+        "order": 100580,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:580"
+      },
+      {
+        "id": "800c7ed2-4abf-4903-9354-ac26a81d6730",
+        "name": "sliding windows",
+        "aliases": [],
+        "order": 100586,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:586"
+      },
+      {
+        "id": "76d74c12-99e6-40fb-b5bf-470631352b3c",
+        "name": "machine learning",
+        "aliases": [],
+        "order": 100000,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:0"
+      },
+      {
+        "id": "98855ad0-2a26-45dd-a6e6-60cce0c8bc61",
+        "name": "training example",
+        "aliases": [],
+        "order": 100021,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:21"
+      },
+      {
+        "id": "2a516e1c-0e96-40b5-9fc0-1d6d9ea50828",
+        "name": "3-D surface plot",
+        "aliases": [],
+        "order": 100033,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:33"
+      },
+      {
+        "id": "d8bf0de9-bc8e-476f-82bf-9e8a6a8297d2",
+        "name": "gradient descent",
+        "aliases": [],
+        "order": 100038,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:38"
+      },
+      {
+        "id": "8e5fce62-8d51-4708-9804-84820474f6e9",
+        "name": "one index vector",
+        "aliases": [
+          "one index version"
+        ],
+        "order": 100058,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:58"
+      },
+      {
+        "id": "c3330a99-320f-4872-a68b-f7f4c2d96e14",
+        "name": "SIMD parallelism",
+        "aliases": [],
+        "order": 100075,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:75"
+      },
+      {
+        "id": "bb73fd9c-d8e9-4bc6-b710-032259770137",
+        "name": "identity element",
+        "aliases": [],
+        "order": 100081,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:81"
+      },
+      {
+        "id": "b434e3ab-a0ad-4949-b863-4e45cd14d175",
+        "name": "parameter vector",
+        "aliases": [],
+        "order": 100089,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:89"
+      },
+      {
+        "id": "db19ee09-2bba-4687-9001-c1c188c0e3b7",
+        "name": "slow convergence",
+        "aliases": [],
+        "order": 100102,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:102"
+      },
+      {
+        "id": "df1cbb2f-2049-4893-8ecc-5b2717ed2431",
+        "name": "third-order term",
+        "aliases": [],
+        "order": 100105,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:105"
+      },
+      {
+        "id": "ad53e9e1-dbfe-4b39-ba3b-a71700bc1e98",
+        "name": "polynomial model",
+        "aliases": [],
+        "order": 100105,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:105"
+      },
+      {
+        "id": "d9cd05f3-367c-4559-8b4a-f8941126277c",
+        "name": "size of a matrix",
+        "aliases": [],
+        "order": 100130,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:130"
+      },
+      {
+        "id": "9a3bc55e-4f0f-4a26-8666-7841e872b5e3",
+        "name": "change directory",
+        "aliases": [
+          "CD command"
+        ],
+        "order": 100131,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:131"
+      },
+      {
+        "id": "b4a2b044-10b7-454d-b321-2d3c503a7903",
+        "name": "diagonal element",
+        "aliases": [
+          "diagonal entries"
+        ],
+        "order": 100143,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:143"
+      },
+      {
+        "id": "0a5a5f01-c288-4e18-b962-8253b39fb9ad",
+        "name": "sigmoid function",
+        "aliases": [
+          "logistic function"
+        ],
+        "order": 100168,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:168"
+      },
+      {
+        "id": "2411acce-1e16-449a-9dcd-1bb92fcdc685",
+        "name": "positive example",
+        "aliases": [],
+        "order": 100176,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:176"
+      },
+      {
+        "id": "79dd8844-051d-42fd-aaa6-d20ac30de6b1",
+        "name": "negative example",
+        "aliases": [],
+        "order": 100176,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:176"
+      },
+      {
+        "id": "d5c5e4d6-54e4-4020-8bc5-a30d7f6a05cd",
+        "name": "activation value",
+        "aliases": [],
+        "order": 100238,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:238"
+      },
+      {
+        "id": "5b3545a0-dd74-43ef-989c-dfccfae953cb",
+        "name": "logical function",
+        "aliases": [],
+        "order": 100246,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:246"
+      },
+      {
+        "id": "88ba09b7-93db-43e2-b4d7-b1d8ba2e40dd",
+        "name": "parameter matrix",
+        "aliases": [],
+        "order": 100272,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:272"
+      },
+      {
+        "id": "30f78a0a-3873-4db6-a1aa-6041c947ba2b",
+        "name": "cross validation",
+        "aliases": [],
+        "order": 100318,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:318"
+      },
+      {
+        "id": "f2e03241-c52e-4516-8ca5-abaeeea1d580",
+        "name": "Mercer's Theorem",
+        "aliases": [],
+        "order": 100399,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:399"
+      },
+      {
+        "id": "cd682d1b-b0c9-464e-8f6b-f3caddd06c89",
+        "name": "cluster centroid",
+        "aliases": [],
+        "order": 100408,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:408"
+      },
+      {
+        "id": "ebfdaf63-cdfe-4fbc-9cd9-21096fe5387e",
+        "name": "data compression",
+        "aliases": [],
+        "order": 100429,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:429"
+      },
+      {
+        "id": "79fc3a20-7244-4b12-84da-ad345a17a287",
+        "name": "projection error",
+        "aliases": [],
+        "order": 100438,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:438"
+      },
+      {
+        "id": "e5f05d0c-ed93-41a2-9e82-c39c3338d04d",
+        "name": "Gaussian density",
+        "aliases": [
+          "Gaussian probability density"
+        ],
+        "order": 100471,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:471"
+      },
+      {
+        "id": "c0799ac0-fbf2-497c-92a6-ca938955c929",
+        "name": "product notation",
+        "aliases": [],
+        "order": 100477,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:477"
+      },
+      {
+        "id": "dbb14302-79b0-4ee5-be5b-a0e6a6f05733",
+        "name": "symmetric matrix",
+        "aliases": [],
+        "order": 100513,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:513"
+      },
+      {
+        "id": "eff60c5e-8bb2-4253-bdf6-4b05738bded8",
+        "name": "feature learning",
+        "aliases": [],
+        "order": 100529,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:529"
+      },
+      {
+        "id": "dfd52908-4a22-4329-bef4-002189b21d6a",
+        "name": "predicted rating",
+        "aliases": [],
+        "order": 100540,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:540"
+      },
+      {
+        "id": "4e321ecc-f9db-41fc-9dfb-731c9e7e63ca",
+        "name": "iteration number",
+        "aliases": [
+          "number of iterations"
+        ],
+        "order": 100566,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:566"
+      },
+      {
+        "id": "1f2d0711-5a60-464d-bf7e-a8bb9b32d5c5",
+        "name": "learning to rank",
+        "aliases": [],
+        "order": 100572,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:572"
+      },
+      {
+        "id": "37dc4538-c6d7-4b9f-8df3-57ee5cc22055",
+        "name": "audio distortion",
+        "aliases": [],
+        "order": 100596,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:596"
+      },
+      {
+        "id": "b161f181-113a-4839-a12e-03bca86d8e5a",
+        "name": "ceiling analysis",
+        "aliases": [],
+        "order": 100603,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:603"
+      },
+      {
+        "id": "b88cb95b-3bb0-4963-b4ad-198d3ad97b0e",
+        "name": "overall accuracy",
+        "aliases": [],
+        "order": 100605,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:605"
+      },
+      {
+        "id": "3b99965f-85fd-44f5-99fe-cb2b38caa644",
+        "name": "face recognition",
+        "aliases": [],
+        "order": 100606,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:606"
+      },
+      {
+        "id": "f5cf4eba-107b-4654-bf38-53d2c53a7033",
+        "name": "linear regression",
+        "aliases": [
+          "linear regression with one variable",
+          "univariate linear regression"
+        ],
+        "order": 100023,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:23"
+      },
+      {
+        "id": "9d27a0ea-b071-4382-b606-93ec33f5435d",
+        "name": "straight line fit",
+        "aliases": [],
+        "order": 100031,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:31"
+      },
+      {
+        "id": "090464ed-93a2-4f69-b4b1-c7f164600bd5",
+        "name": "linear hypothesis",
+        "aliases": [],
+        "order": 100050,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:50"
+      },
+      {
+        "id": "90a4341c-e192-48ad-93e0-10c2d7d5ad11",
+        "name": "zero index vector",
+        "aliases": [
+          "zero index factor"
+        ],
+        "order": 100058,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:58"
+      },
+      {
+        "id": "187b5d4b-7e6e-482a-ab0f-2a125d0a678d",
+        "name": "matrix dimensions",
+        "aliases": [
+          "dimensions"
+        ],
+        "order": 100072,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:72"
+      },
+      {
+        "id": "2d003a2c-5912-4c0e-8da7-036999b9dbe4",
+        "name": "redundant feature",
+        "aliases": [],
+        "order": 100118,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:118"
+      },
+      {
+        "id": "a75788e4-6175-4231-b2dc-0b7a05dee844",
+        "name": "string assignment",
+        "aliases": [],
+        "order": 100125,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:125"
+      },
+      {
+        "id": "6a42115d-e74b-4bae-bca6-f796eaabd2df",
+        "name": "number of columns",
+        "aliases": [],
+        "order": 100130,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:130"
+      },
+      {
+        "id": "72bbe4b7-6e00-4520-a577-5f59e4ebfac6",
+        "name": "current directory",
+        "aliases": [
+          "current path"
+        ],
+        "order": 100131,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:131"
+      },
+      {
+        "id": "cf08c3e6-5838-4fa7-915c-133c37a46067",
+        "name": "opposite diagonal",
+        "aliases": [],
+        "order": 100143,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:143"
+      },
+      {
+        "id": "3d740f25-7b6f-4b06-b6e4-c64c5a062a44",
+        "name": "numeric round off",
+        "aliases": [],
+        "order": 100144,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:144"
+      },
+      {
+        "id": "ad2eb07a-411f-455d-9473-d40d73db4e71",
+        "name": "if-else statement",
+        "aliases": [
+          "if-else if-else statement"
+        ],
+        "order": 100151,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:151"
+      },
+      {
+        "id": "3992aa86-2202-49f3-b3a2-b68ca81b61cd",
+        "name": "control statement",
+        "aliases": [],
+        "order": 100155,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:155"
+      },
+      {
+        "id": "7fada1c0-7bcb-4ba9-a934-8c0c1da5d53b",
+        "name": "decision boundary",
+        "aliases": [],
+        "order": 100171,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:171"
+      },
+      {
+        "id": "91008840-a6e0-4e3e-bc09-225a856d9ac0",
+        "name": "local optima free",
+        "aliases": [],
+        "order": 100184,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:184"
+      },
+      {
+        "id": "9bfb1e08-cd41-46b5-b9b1-b03e4d0c79fe",
+        "name": "one-vs-all method",
+        "aliases": [],
+        "order": 100201,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:201"
+      },
+      {
+        "id": "69866e74-a81d-4d41-8340-e28284b28d68",
+        "name": "non-invertibility",
+        "aliases": [
+          "non-invertibility issue"
+        ],
+        "order": 100215,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:215"
+      },
+      {
+        "id": "4a733505-31fe-4350-92d7-08f82a025276",
+        "name": "quadratic feature",
+        "aliases": [
+          "second order terms"
+        ],
+        "order": 100224,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:224"
+      },
+      {
+        "id": "3d1ace67-79e2-4cf6-a304-d925bcc88cb7",
+        "name": "matrix of weights",
+        "aliases": [],
+        "order": 100235,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:235"
+      },
+      {
+        "id": "8574dd2d-25d3-4707-b75d-e59e910234b0",
+        "name": "NOT x1 AND NOT x2",
+        "aliases": [],
+        "order": 100248,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:248"
+      },
+      {
+        "id": "aa2ab813-d4e5-4d6b-9e1a-77efeeb350d6",
+        "name": "gradient checking",
+        "aliases": [
+          "numerical gradient checking"
+        ],
+        "order": 100276,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:276"
+      },
+      {
+        "id": "9b28f56f-6c99-4f4b-9ed0-91975589205c",
+        "name": "symmetry breaking",
+        "aliases": [],
+        "order": 100284,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:284"
+      },
+      {
+        "id": "3af5a373-8393-4b21-b89d-60c8ceb6dfda",
+        "name": "high bias problem",
+        "aliases": [
+          "underfitting problem"
+        ],
+        "order": 100310,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:310"
+      },
+      {
+        "id": "b54523ce-d62f-4dab-bdc3-395e73e19a57",
+        "name": "much greater than",
+        "aliases": [
+          "double greater than sign",
+          "much bigger than"
+        ],
+        "order": 100313,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:313"
+      },
+      {
+        "id": "0406e472-adb8-497e-b4ca-46bc8d32f72d",
+        "name": "training set size",
+        "aliases": [],
+        "order": 100322,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:322"
+      },
+      {
+        "id": "8098c07b-54ae-499c-b089-e371777ad16a",
+        "name": "evaluation metric",
+        "aliases": [
+          "error metrics",
+          "single real number evaluation metric"
+        ],
+        "order": 100344,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:344"
+      },
+      {
+        "id": "bb0da7a8-4cc9-473d-b35a-dd698ad39608",
+        "name": "linear classifier",
+        "aliases": [],
+        "order": 100396,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:396"
+      },
+      {
+        "id": "dca3b91d-1743-4436-8b0f-da88557822ab",
+        "name": "polynomial kernel",
+        "aliases": [],
+        "order": 100400,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:400"
+      },
+      {
+        "id": "ac4a5b87-d8ad-4718-92d6-0827fd59da2d",
+        "name": "chi-square kernel",
+        "aliases": [],
+        "order": 100401,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:401"
+      },
+      {
+        "id": "21cdad6a-6afd-4dce-a62a-3a52b20e4b45",
+        "name": "covariance matrix",
+        "aliases": [],
+        "order": 100445,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:445"
+      },
+      {
+        "id": "7ababcc8-2611-4e6b-8e0a-95b5dc639b5d",
+        "name": "variance retained",
+        "aliases": [
+          "variance is retained"
+        ],
+        "order": 100454,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:454"
+      },
+      {
+        "id": "e0dcac9d-6614-4337-8eea-8514f06ecdaf",
+        "name": "anomaly detection",
+        "aliases": [],
+        "order": 100467,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:467"
+      },
+      {
+        "id": "d08c1af1-8d3e-45de-8892-55a7a221fad9",
+        "name": "anomalous example",
+        "aliases": [
+          "anomaly"
+        ],
+        "order": 100481,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:481"
+      },
+      {
+        "id": "a15eb1f8-7ae0-4055-a8f9-ec5fe2ab4573",
+        "name": "unlabeled example",
+        "aliases": [],
+        "order": 100486,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:486"
+      },
+      {
+        "id": "7da5dfa6-4367-428b-95b0-72bea656d19b",
+        "name": "parameter fitting",
+        "aliases": [
+          "parameter estimation"
+        ],
+        "order": 100509,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:509"
+      },
+      {
+        "id": "28a62782-57e2-4902-8735-0b67c8ea774a",
+        "name": "learning algorithm",
+        "aliases": [],
+        "order": 100001,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:1"
+      },
+      {
+        "id": "3b1d47d1-024d-4694-b8b2-2cfe69cc6896",
+        "name": "quadratic function",
+        "aliases": [
+          "second-order polynomial"
+        ],
+        "order": 100005,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:5"
+      },
+      {
+        "id": "000eabaf-56e3-4289-92cc-bb67fbf42f1d",
+        "name": "objective function",
+        "aliases": [],
+        "order": 100026,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:26"
+      },
+      {
+        "id": "41e73b1e-a3f0-4569-9709-3ff9af99ca41",
+        "name": "squared error term",
+        "aliases": [],
+        "order": 100029,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:29"
+      },
+      {
+        "id": "ad1e5a22-3101-4cc6-9f3e-75db34ba1bd7",
+        "name": "partial derivative",
+        "aliases": [],
+        "order": 100044,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:44"
+      },
+      {
+        "id": "422fc33c-65ac-4f14-9988-29d6da33968b",
+        "name": "matrix subtraction",
+        "aliases": [],
+        "order": 100062,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:62"
+      },
+      {
+        "id": "07756c85-f2d9-4c38-a9ed-533c0ffebf33",
+        "name": "vector subtraction",
+        "aliases": [],
+        "order": 100062,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:62"
+      },
+      {
+        "id": "e6ae5397-d7fd-4535-bdf5-132413b31903",
+        "name": "number of features",
+        "aliases": [],
+        "order": 100087,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:87"
+      },
+      {
+        "id": "640ddae5-2f4b-4120-a27c-4f755971b25a",
+        "name": "mean normalization",
+        "aliases": [],
+        "order": 100096,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:96"
+      },
+      {
+        "id": "6557ae42-0527-4f44-9a23-e043c5ee03ff",
+        "name": "standard deviation",
+        "aliases": [],
+        "order": 100097,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:97"
+      },
+      {
+        "id": "5ee95654-23ff-4c3e-a657-876e9077fd01",
+        "name": "logical operations",
+        "aliases": [],
+        "order": 100124,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:124"
+      },
+      {
+        "id": "cf59e7de-323a-4f39-9694-745a9ba51a9c",
+        "name": "continue statement",
+        "aliases": [
+          "continue"
+        ],
+        "order": 100150,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:150"
+      },
+      {
+        "id": "03865c81-544f-4c5b-bdf2-39046f22ae9a",
+        "name": "multiple arguments",
+        "aliases": [],
+        "order": 100153,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:153"
+      },
+      {
+        "id": "8a7d6771-918b-4aec-bb22-1b7a3f61ac4f",
+        "name": "nonlinear function",
+        "aliases": [],
+        "order": 100180,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:180"
+      },
+      {
+        "id": "0bea4276-c2c9-4a23-a629-e929f775c030",
+        "name": "convexity analysis",
+        "aliases": [],
+        "order": 100183,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:183"
+      },
+      {
+        "id": "016384aa-5d63-46cc-9fd1-a0e43c192347",
+        "name": "conjugate gradient",
+        "aliases": [],
+        "order": 100191,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:191"
+      },
+      {
+        "id": "a016ed4e-b528-455e-876c-2024254d73c6",
+        "name": "convergence status",
+        "aliases": [],
+        "order": 100195,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:195"
+      },
+      {
+        "id": "4a51fa81-aa6e-4ae3-92d9-aebf7cb2ac79",
+        "name": "linear combination",
+        "aliases": [
+          "weighted linear combination"
+        ],
+        "order": 100238,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:238"
+      },
+      {
+        "id": "ba74de00-f447-439d-9f0c-3bc11315b50b",
+        "name": "autonomous driving",
+        "aliases": [],
+        "order": 100293,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:293"
+      },
+      {
+        "id": "7d8239fc-0a98-47bb-84e5-c127521e5b3c",
+        "name": "steering direction",
+        "aliases": [],
+        "order": 100294,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:294"
+      },
+      {
+        "id": "fc6cc6c0-63e2-4fa0-bd4d-f4242239017d",
+        "name": "polynomial feature",
+        "aliases": [],
+        "order": 100297,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:297"
+      },
+      {
+        "id": "b4c0b377-0e02-4e3c-81e0-cf66fa70239e",
+        "name": "training set error",
+        "aliases": [],
+        "order": 100328,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:328"
+      },
+      {
+        "id": "271661e5-ac3e-464d-99bf-d39cab197c28",
+        "name": "email message body",
+        "aliases": [
+          "email text"
+        ],
+        "order": 100335,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:335"
+      },
+      {
+        "id": "b9df218b-6013-4cb3-98a9-971b2981b558",
+        "name": "low-bias algorithm",
+        "aliases": [
+          "low-bias algorithms",
+          "low bias alorithm"
+        ],
+        "order": 100353,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:353"
+      },
+      {
+        "id": "501c6057-2554-4296-a323-a2ab4d3aa68d",
+        "name": "linearly separable",
+        "aliases": [],
+        "order": 100365,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:365"
+      },
+      {
+        "id": "bface70b-de26-4984-b008-d7c6206a0db3",
+        "name": "Pythagoras theorem",
+        "aliases": [],
+        "order": 100369,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:369"
+      },
+      {
+        "id": "dba2f0ad-2c27-47a7-91b6-6877daf4bd49",
+        "name": "euclidean distance",
+        "aliases": [],
+        "order": 100380,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:380"
+      },
+      {
+        "id": "b7ef62c1-b475-4057-afcf-3187d40460bf",
+        "name": "clustering problem",
+        "aliases": [],
+        "order": 100408,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:408"
+      },
+      {
+        "id": "ea74d4f0-e851-43fc-8a2d-4ce5d08198a7",
+        "name": "move centroid step",
+        "aliases": [],
+        "order": 100408,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:408"
+      },
+      {
+        "id": "a49c7cb5-edf1-4560-b334-53fdd2891f27",
+        "name": "number of clusters",
+        "aliases": [],
+        "order": 100422,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:422"
+      },
+      {
+        "id": "065b24c5-5c5f-468d-a295-40523d74cae1",
+        "name": "cluster assignment",
+        "aliases": [
+          "cluster assignments"
+        ],
+        "order": 100422,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:422"
+      },
+      {
+        "id": "8d68bfb7-fc2d-47e2-b610-d96af568e9fe",
+        "name": "unlabeled data set",
+        "aliases": [],
+        "order": 100452,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:452"
+      },
+      {
+        "id": "b2c22661-42a0-41b0-8217-e2f432c2de91",
+        "name": "summation notation",
+        "aliases": [],
+        "order": 100477,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:477"
+      },
+      {
+        "id": "87de699a-bf41-42cb-bc29-8a974f7f10f8",
+        "name": "density estimation",
+        "aliases": [],
+        "order": 100477,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:477"
+      },
+      {
+        "id": "7c1c73af-bbfb-41bb-8283-4709353c8617",
+        "name": "Gaussian parameter",
+        "aliases": [],
+        "order": 100491,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:491"
+      },
+      {
+        "id": "7a10ab62-ad70-4af0-86ac-ca3187b092c5",
+        "name": "log transformation",
+        "aliases": [
+          "log transform"
+        ],
+        "order": 100496,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:496"
+      },
+      {
+        "id": "c9ab5a34-3126-4d80-ab85-b26a82bacd8e",
+        "name": "recommender system",
+        "aliases": [
+          "recommender systems"
+        ],
+        "order": 100516,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:516"
+      },
+      {
+        "id": "edf1ef19-6bd2-40c7-9334-3e092a97fdc0",
+        "name": "fixed training set",
+        "aliases": [],
+        "order": 100570,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:570"
+      },
+      {
+        "id": "fdfc6d90-3018-4876-a320-1c160e29cbfa",
+        "name": "learned hypothesis",
+        "aliases": [],
+        "order": 100574,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:574"
+      },
+      {
+        "id": "265aec72-9b0a-48ee-a6b0-69c2c272e03d",
+        "name": "multi-core machine",
+        "aliases": [],
+        "order": 100580,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:580"
+      },
+      {
+        "id": "2f2075ae-9fc9-478c-9cdf-bbaffacc198b",
+        "name": "photo OCR pipeline",
+        "aliases": [],
+        "order": 100584,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:584"
+      },
+      {
+        "id": "8ba8f8cf-3664-4416-8888-fcb698e6a694",
+        "name": "speech recognition",
+        "aliases": [],
+        "order": 100596,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:596"
+      },
+      {
+        "id": "5e9f626e-0831-4ead-8df4-234725fbf185",
+        "name": "supervised learning",
+        "aliases": [],
+        "order": 100005,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:5"
+      },
+      {
+        "id": "8aa1156b-93e2-42c7-8e07-c3fe443be4c7",
+        "name": "assignment operator",
+        "aliases": [],
+        "order": 100040,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:40"
+      },
+      {
+        "id": "c3958f32-4938-4b28-b4e0-1910ae9368a8",
+        "name": "simultaneous update",
+        "aliases": [
+          "simultaneous updates"
+        ],
+        "order": 100042,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:42"
+      },
+      {
+        "id": "b6a65c48-cc6b-4639-9a0a-e8446e51e187",
+        "name": "learning rate alpha",
+        "aliases": [
+          "alpha"
+        ],
+        "order": 100048,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:48"
+      },
+      {
+        "id": "e2e3f554-48bb-4d50-821c-0d806d7effed",
+        "name": "numerical precision",
+        "aliases": [],
+        "order": 100083,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:83"
+      },
+      {
+        "id": "009ae82d-e021-45ee-8efb-dc7453dcf2bc",
+        "name": "area of a rectangle",
+        "aliases": [],
+        "order": 100104,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:104"
+      },
+      {
+        "id": "298f390d-d8f6-4803-b292-51d4f8c35a8b",
+        "name": "logistic regression",
+        "aliases": [
+          "logistic regression algorithm"
+        ],
+        "order": 100115,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:115"
+      },
+      {
+        "id": "4a22d9e9-d018-4564-84fd-cb65245f6452",
+        "name": "high level language",
+        "aliases": [],
+        "order": 100123,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:123"
+      },
+      {
+        "id": "f19b73a6-0859-4f95-9404-3900f35ceadc",
+        "name": "semi colon notation",
+        "aliases": [],
+        "order": 100135,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:135"
+      },
+      {
+        "id": "7e2d5a43-09ab-4d3f-8a05-5fcf1a2b88c6",
+        "name": "column wise maximum",
+        "aliases": [],
+        "order": 100140,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:140"
+      },
+      {
+        "id": "9e030c6e-28e3-4690-baed-c7285f119d52",
+        "name": "hypothesis function",
+        "aliases": [],
+        "order": 100171,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:171"
+      },
+      {
+        "id": "4383cd35-e91b-4a5b-a556-d8a237e2be17",
+        "name": "non-convex function",
+        "aliases": [
+          "nonconvex function"
+        ],
+        "order": 100180,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:180"
+      },
+      {
+        "id": "64557a61-80f4-410c-b748-7c141915f271",
+        "name": "regularization term",
+        "aliases": [
+          "regularization objective"
+        ],
+        "order": 100210,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:210"
+      },
+      {
+        "id": "87d41c76-fc21-4dbe-a8d0-81663fb6603e",
+        "name": "human echo location",
+        "aliases": [
+          "human sonar"
+        ],
+        "order": 100230,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:230"
+      },
+      {
+        "id": "129b3b19-0152-47cf-adb7-e9ba45c62cb6",
+        "name": "activation function",
+        "aliases": [
+          "logistic activation function"
+        ],
+        "order": 100234,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:234"
+      },
+      {
+        "id": "7b522508-8752-4896-b953-38c1bc85dc92",
+        "name": "forward propagation",
+        "aliases": [
+          "feed forward propagation step"
+        ],
+        "order": 100240,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:240"
+      },
+      {
+        "id": "5eed5840-f44c-4249-80c3-28b1dc364dd1",
+        "name": "non linear function",
+        "aliases": [],
+        "order": 100244,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:244"
+      },
+      {
+        "id": "be705589-b5fe-40ab-b42c-24cc788b2649",
+        "name": "logistic classifier",
+        "aliases": [],
+        "order": 100251,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:251"
+      },
+      {
+        "id": "0e9e60c3-e634-4daa-abac-304accc95e24",
+        "name": "spam classification",
+        "aliases": [],
+        "order": 100334,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:334"
+      },
+      {
+        "id": "eeb4ca3f-6232-4a87-869b-728c3187d0b2",
+        "name": "similarity function",
+        "aliases": [
+          "similarity"
+        ],
+        "order": 100389,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:389"
+      },
+      {
+        "id": "46c8cd83-dfd6-4a09-b2cc-102b545cb698",
+        "name": "market segmentation",
+        "aliases": [],
+        "order": 100414,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:414"
+      },
+      {
+        "id": "6fc97569-2ae7-488c-a1ad-658dd488b7f6",
+        "name": "data pre-processing",
+        "aliases": [
+          "data pre-processing step"
+        ],
+        "order": 100443,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:443"
+      },
+      {
+        "id": "6e29aeb8-57df-4a8c-ab02-57bfcfaa2da0",
+        "name": "spelling correction",
+        "aliases": [],
+        "order": 100583,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:583"
+      },
+      {
+        "id": "c4e1b5b3-bfbe-4c60-80f1-6023ca4fc4ad",
+        "name": "labeler reliability",
+        "aliases": [],
+        "order": 100601,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:601"
+      },
+      {
+        "id": "33033af8-d90c-47f0-8e90-2bc6594e0dbf",
+        "name": "ground truth labels",
+        "aliases": [],
+        "order": 100604,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:604"
+      },
+      {
+        "id": "0c1f31be-7736-4725-8462-d40ae61a63d0",
+        "name": "clustering algorithm",
+        "aliases": [],
+        "order": 100012,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:12"
+      },
+      {
+        "id": "fb76100b-dc6b-4be3-a271-fcf045a36c5c",
+        "name": "minimization problem",
+        "aliases": [],
+        "order": 100025,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:25"
+      },
+      {
+        "id": "5dd4ca1a-33c8-420c-91bb-e13b759d3994",
+        "name": "n-dimensional vector",
+        "aliases": [],
+        "order": 100073,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:73"
+      },
+      {
+        "id": "098b14e5-9eec-4994-a009-c7da15520ac4",
+        "name": "parallel computation",
+        "aliases": [],
+        "order": 100075,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:75"
+      },
+      {
+        "id": "bc94beee-d21a-4152-a81e-680837c83154",
+        "name": "commutative property",
+        "aliases": [
+          "commutative property of multiplication of real numbers"
+        ],
+        "order": 100076,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:76"
+      },
+      {
+        "id": "667b21a9-033b-41e9-af3d-459b50f2b8ea",
+        "name": "associative property",
+        "aliases": [
+          "associative property of real number multiplication"
+        ],
+        "order": 100077,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:77"
+      },
+      {
+        "id": "49c1af10-d67e-463a-bd35-7efa6ddcb067",
+        "name": "square root function",
+        "aliases": [],
+        "order": 100106,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:106"
+      },
+      {
+        "id": "18faede5-48f1-4caa-8607-5347380b9d2e",
+        "name": "programming language",
+        "aliases": [],
+        "order": 100123,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:123"
+      },
+      {
+        "id": "e7cf84d4-fd8d-4064-b34f-b0d3f9e0e6d4",
+        "name": "prototyping language",
+        "aliases": [],
+        "order": 100123,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:123"
+      },
+      {
+        "id": "8d9d5927-b661-41fb-b55d-cce3f77881f5",
+        "name": "uniform distribution",
+        "aliases": [],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "235c3aea-38ef-4749-897e-732d5fa2434e",
+        "name": "element wise inverse",
+        "aliases": [],
+        "order": 100138,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:138"
+      },
+      {
+        "id": "bbd6198b-65d7-4e1a-9c88-2c7934b48b32",
+        "name": "element-wise maximum",
+        "aliases": [],
+        "order": 100141,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:141"
+      },
+      {
+        "id": "2e25ffdf-820e-4b24-84e7-02e115b68b05",
+        "name": "element wise product",
+        "aliases": [],
+        "order": 100143,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:143"
+      },
+      {
+        "id": "4cd59c8a-6ae0-4faa-b167-6a5ef7f74e49",
+        "name": "square cost function",
+        "aliases": [],
+        "order": 100180,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:180"
+      },
+      {
+        "id": "c022c88b-d62b-4bfc-bb9a-91ceeac9d6c2",
+        "name": "nonlinear hypothesis",
+        "aliases": [
+          "non-linear hypotheses"
+        ],
+        "order": 100226,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:226"
+      },
+      {
+        "id": "780a3a9e-51db-4637-a648-658407db257b",
+        "name": "somatosensory cortex",
+        "aliases": [],
+        "order": 100229,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:229"
+      },
+      {
+        "id": "a0776cfa-556f-4ebb-bc18-d0539a556c9e",
+        "name": "one-sided difference",
+        "aliases": [
+          "one sided difference"
+        ],
+        "order": 100278,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:278"
+      },
+      {
+        "id": "115f4adc-2268-4ae2-a071-cd80435439b1",
+        "name": "numerical derivative",
+        "aliases": [],
+        "order": 100280,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:280"
+      },
+      {
+        "id": "87480c29-338e-43d6-8e19-3ad1a7454747",
+        "name": "squared error metric",
+        "aliases": [
+          "average squared error"
+        ],
+        "order": 100300,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:300"
+      },
+      {
+        "id": "576ca51b-27c4-446c-8bcc-6e89397045a5",
+        "name": "generalization error",
+        "aliases": [],
+        "order": 100303,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:303"
+      },
+      {
+        "id": "28aa52f6-eb09-4182-af71-e16b628b7ed2",
+        "name": "degree of polynomial",
+        "aliases": [
+          "degree polynomial"
+        ],
+        "order": 100303,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:303"
+      },
+      {
+        "id": "52646438-99da-443a-8156-37948fb6bdc4",
+        "name": "connectivity pattern",
+        "aliases": [],
+        "order": 100329,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:329"
+      },
+      {
+        "id": "2670a7e0-aa8b-4a26-aa77-5b63d1a744d2",
+        "name": "labeled training set",
+        "aliases": [],
+        "order": 100332,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:332"
+      },
+      {
+        "id": "0ab76e7e-ea3b-4087-9346-2dfec20820f9",
+        "name": "numerical evaluation",
+        "aliases": [],
+        "order": 100340,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:340"
+      },
+      {
+        "id": "9b72c518-c215-418d-981a-e81d0274f901",
+        "name": "classification error",
+        "aliases": [],
+        "order": 100349,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:349"
+      },
+      {
+        "id": "049fef61-641b-4bef-a90a-ab8240ff58f4",
+        "name": "massive training set",
+        "aliases": [
+          "huge training set",
+          "large training set"
+        ],
+        "order": 100354,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:354"
+      },
+      {
+        "id": "59a8814a-d090-4ceb-bfa6-5f5b42205424",
+        "name": "optimization problem",
+        "aliases": [],
+        "order": 100359,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:359"
+      },
+      {
+        "id": "dde684bc-c2c4-4bb9-9813-c3d6ab5f5ee1",
+        "name": "cost 1 of z function",
+        "aliases": [
+          "cost one function",
+          "cost1 of z"
+        ],
+        "order": 100363,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:363"
+      },
+      {
+        "id": "bfd90bf2-5773-4a51-bd01-6b9ab536b31f",
+        "name": "safety margin factor",
+        "aliases": [
+          "safety factor"
+        ],
+        "order": 100363,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:363"
+      },
+      {
+        "id": "2adf5311-dcdd-4c8b-8ac8-a923988e1088",
+        "name": "nonlinear classifier",
+        "aliases": [],
+        "order": 100379,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:379"
+      },
+      {
+        "id": "a74bfde2-76f9-4562-acda-35dddcfe0823",
+        "name": "number of clusters K",
+        "aliases": [],
+        "order": 100428,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:428"
+      },
+      {
+        "id": "9ffe4108-e65d-4bbe-b26b-9532c78bb1e0",
+        "name": "area under the curve",
+        "aliases": [],
+        "order": 100472,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:472"
+      },
+      {
+        "id": "ca968a40-12a5-4304-96c8-e5ac64d89fb7",
+        "name": "negative correlation",
+        "aliases": [],
+        "order": 100508,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:508"
+      },
+      {
+        "id": "08b97a4c-1c74-4235-b8d3-9cc62094120a",
+        "name": "positive correlation",
+        "aliases": [],
+        "order": 100508,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:508"
+      },
+      {
+        "id": "5939073d-dc9d-4525-91a9-1328aa130198",
+        "name": "average square error",
+        "aliases": [],
+        "order": 100551,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:551"
+      },
+      {
+        "id": "0bff354b-b0e3-4ad0-b5a7-2a1fe740ee05",
+        "name": "pedestrian detection",
+        "aliases": [],
+        "order": 100586,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:586"
+      },
+      {
+        "id": "c1e8f0a6-e978-4bbb-aeb2-fbbbd7e1214f",
+        "name": "discrete value output",
+        "aliases": [],
+        "order": 100007,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:7"
+      },
+      {
+        "id": "9f8aafc6-3ae1-4188-a808-f075888001e7",
+        "name": "unsupervised learning",
+        "aliases": [],
+        "order": 100011,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:11"
+      },
+      {
+        "id": "7972e8e7-1957-42b2-a51b-cf23b16428c2",
+        "name": "sum of squares errors",
+        "aliases": [],
+        "order": 100036,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:36"
+      },
+      {
+        "id": "46dd134d-3a25-4a08-9667-22b6885795d0",
+        "name": "multivariate calculus",
+        "aliases": [],
+        "order": 100051,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:51"
+      },
+      {
+        "id": "409e9990-01fb-4dae-8d72-8b5f270f5c96",
+        "name": "element of the vector",
+        "aliases": [],
+        "order": 100057,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:57"
+      },
+      {
+        "id": "e5a9c3a1-2ea5-4ea9-b39b-591d984192ee",
+        "name": "scalar multiplication",
+        "aliases": [
+          "Scalar Multiplication"
+        ],
+        "order": 100060,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:60"
+      },
+      {
+        "id": "2a59ed57-6eed-444e-943b-773d3957b681",
+        "name": "matrix multiplication",
+        "aliases": [
+          "matrix-matrix multiplication"
+        ],
+        "order": 100072,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:72"
+      },
+      {
+        "id": "0b9929eb-f067-4991-a344-340809b3e8db",
+        "name": "polynomial regression",
+        "aliases": [],
+        "order": 100107,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:107"
+      },
+      {
+        "id": "e33bdc96-ad48-4a49-9769-58cdc7c5b6b7",
+        "name": "non-invertible matrix",
+        "aliases": [
+          "singular matrices",
+          "degenerate matrices"
+        ],
+        "order": 100117,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:117"
+      },
+      {
+        "id": "ace6f9d6-1e02-4061-bb53-fd99817621c0",
+        "name": "Gaussian distribution",
+        "aliases": [],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "ef7a83b2-6980-4b28-97fa-1904b70b845f",
+        "name": "element wise squaring",
+        "aliases": [],
+        "order": 100138,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:138"
+      },
+      {
+        "id": "38ff4e54-a382-4296-bfd5-309137d4de4e",
+        "name": "base E exponentiation",
+        "aliases": [],
+        "order": 100139,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:139"
+      },
+      {
+        "id": "3ee8dd0c-259c-435e-af4d-c2c488e81b2a",
+        "name": "estimated probability",
+        "aliases": [],
+        "order": 100169,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:169"
+      },
+      {
+        "id": "373a9c1b-0f24-4900-82bd-5103767ba141",
+        "name": "line search algorithm",
+        "aliases": [],
+        "order": 100191,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:191"
+      },
+      {
+        "id": "f1a8f9a1-86e0-4f52-ba8e-c234b39e1875",
+        "name": "binary classification",
+        "aliases": [
+          "binary classification problem"
+        ],
+        "order": 100198,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:198"
+      },
+      {
+        "id": "d83874a6-19a2-4932-876b-d47484b0ec7c",
+        "name": "high-order polynomial",
+        "aliases": [],
+        "order": 100204,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:204"
+      },
+      {
+        "id": "287d592c-306f-4ddb-a228-cf97a320dca7",
+        "name": "pixel intensity value",
+        "aliases": [
+          "pixel brightness"
+        ],
+        "order": 100225,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:225"
+      },
+      {
+        "id": "a78f27e9-832f-48a2-994e-855c83cb0153",
+        "name": "non linear hypothesis",
+        "aliases": [],
+        "order": 100244,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:244"
+      },
+      {
+        "id": "d7af7eae-7b1f-41ac-995e-9891635d15b2",
+        "name": "single neuron network",
+        "aliases": [
+          "one-unit network"
+        ],
+        "order": 100245,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:245"
+      },
+      {
+        "id": "69413314-2d43-4375-a7c2-f1c6ed1d5652",
+        "name": "one versus all method",
+        "aliases": [
+          "one versus all"
+        ],
+        "order": 100253,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:253"
+      },
+      {
+        "id": "387fd2a2-ba02-4fd9-904d-1052de27efdf",
+        "name": "matrix representation",
+        "aliases": [],
+        "order": 100275,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:275"
+      },
+      {
+        "id": "bb56af44-943a-44f5-9207-5f433ff899d8",
+        "name": "vector representation",
+        "aliases": [],
+        "order": 100275,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:275"
+      },
+      {
+        "id": "1e5f9cef-156a-403a-b32e-c48477ac2f40",
+        "name": "random initialization",
+        "aliases": [],
+        "order": 100282,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:282"
+      },
+      {
+        "id": "fc02d49d-30e7-4e6a-bf89-cef59acf95da",
+        "name": "autonomous navigation",
+        "aliases": [],
+        "order": 100294,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:294"
+      },
+      {
+        "id": "d79f627e-f772-4215-b788-998ebcf8d05e",
+        "name": "error of a prediction",
+        "aliases": [
+          "error function"
+        ],
+        "order": 100301,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:301"
+      },
+      {
+        "id": "ac3473a0-2cec-4903-9524-21eb2822bb53",
+        "name": "naive based algorithm",
+        "aliases": [],
+        "order": 100351,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:351"
+      },
+      {
+        "id": "3a6b8d3b-2734-493e-84fb-b7c0f7ca35b2",
+        "name": "cost subscript 0 of z",
+        "aliases": [
+          "cost0 of z"
+        ],
+        "order": 100359,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:359"
+      },
+      {
+        "id": "d6ddfac6-c0a8-4aea-bda2-b7fbc28fc8ef",
+        "name": "orthogonal projection",
+        "aliases": [
+          "90 degree projection"
+        ],
+        "order": 100370,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:370"
+      },
+      {
+        "id": "8e88307c-b985-44dd-9612-9cf2a5ea0eac",
+        "name": "non-anomalous example",
+        "aliases": [
+          "normal example"
+        ],
+        "order": 100481,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:481"
+      },
+      {
+        "id": "52587c1a-013c-4552-bfa5-028a706e6e1d",
+        "name": "axis aligned contours",
+        "aliases": [],
+        "order": 100511,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:511"
+      },
+      {
+        "id": "ba4fbdf1-36e7-41bb-a7c1-e105326de994",
+        "name": "off diagonal elements",
+        "aliases": [
+          "off diagonal entries"
+        ],
+        "order": 100511,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:511"
+      },
+      {
+        "id": "d6ab02a6-87f1-4781-9578-1cdaeb38d98b",
+        "name": "gradient descent rule",
+        "aliases": [],
+        "order": 100569,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:569"
+      },
+      {
+        "id": "31dd728e-d000-4ba8-8903-41a546af04b6",
+        "name": "artificial distortion",
+        "aliases": [],
+        "order": 100596,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:596"
+      },
+      {
+        "id": "a94c3e16-4196-4522-baeb-2db4136b3d3d",
+        "name": "character recognition",
+        "aliases": [],
+        "order": 100596,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:596"
+      },
+      {
+        "id": "1dfe2684-fbec-4ae2-bc57-eeca79aeedee",
+        "name": "cocktail party problem",
+        "aliases": [],
+        "order": 100014,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:14"
+      },
+      {
+        "id": "99fe5e4b-02f6-45f3-a10b-e15840b17dc1",
+        "name": "optimization objective",
+        "aliases": [],
+        "order": 100028,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:28"
+      },
+      {
+        "id": "4b2ae081-2043-488b-835a-7dd700d60d53",
+        "name": "batch gradient descent",
+        "aliases": [],
+        "order": 100053,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:53"
+      },
+      {
+        "id": "1108efbf-9d86-41e3-9842-1e5aa7522deb",
+        "name": "four dmensional vector",
+        "aliases": [],
+        "order": 100057,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:57"
+      },
+      {
+        "id": "59eb4d80-3cfc-43c5-865d-37398eb3ab72",
+        "name": "parameter vector theta",
+        "aliases": [],
+        "order": 100099,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:99"
+      },
+      {
+        "id": "b8b8a8ca-04f3-4f01-a0fd-770ccc21d06b",
+        "name": "element-wise operation",
+        "aliases": [
+          "element-wise operations",
+          "element wise operations"
+        ],
+        "order": 100139,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:139"
+      },
+      {
+        "id": "eacc6a88-277e-46f0-ba7c-6f0aea41350f",
+        "name": "element-wise logarithm",
+        "aliases": [],
+        "order": 100139,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:139"
+      },
+      {
+        "id": "6f0e7139-f93a-44cb-ae99-ce0423533573",
+        "name": "optimization algorithm",
+        "aliases": [],
+        "order": 100289,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:289"
+      },
+      {
+        "id": "a7c6d1d9-55ad-4c5e-95cb-86164b8d0343",
+        "name": "cross validation error",
+        "aliases": [],
+        "order": 100307,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:307"
+      },
+      {
+        "id": "7a35c4b9-6a0f-4e52-9d78-1df266d60bd9",
+        "name": "feature representation",
+        "aliases": [],
+        "order": 100334,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:334"
+      },
+      {
+        "id": "e07b3f06-0f22-469d-8060-39a801993b1a",
+        "name": "deliberate misspelling",
+        "aliases": [],
+        "order": 100335,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:335"
+      },
+      {
+        "id": "1fae156e-4e16-4c5a-8c70-3244ac799559",
+        "name": "premature optimization",
+        "aliases": [],
+        "order": 100337,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:337"
+      },
+      {
+        "id": "c50ad87d-d492-4e19-8494-9a6fe9b37f7f",
+        "name": "sufficient information",
+        "aliases": [
+          "features have sufficient information",
+          "features have enough information"
+        ],
+        "order": 100352,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:352"
+      },
+      {
+        "id": "60a392bb-bdb0-41c1-ae06-2d9b25f6c539",
+        "name": "large margin separator",
+        "aliases": [],
+        "order": 100377,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:377"
+      },
+      {
+        "id": "799bae25-3b4a-476f-a9f7-e5f2b4d375f9",
+        "name": "SVM learning algorithm",
+        "aliases": [
+          "support vector machine learning algorithm"
+        ],
+        "order": 100390,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:390"
+      },
+      {
+        "id": "3919e68b-9e69-4c71-97a6-79e143aee97f",
+        "name": "numerical optimization",
+        "aliases": [],
+        "order": 100395,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:395"
+      },
+      {
+        "id": "f9b26eda-1873-4333-bef8-b57e3105be4d",
+        "name": "bias variance tradeoff",
+        "aliases": [],
+        "order": 100396,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:396"
+      },
+      {
+        "id": "e8d5cb93-8a84-44f1-8ba7-a162c7caa5f8",
+        "name": "unlabeled training set",
+        "aliases": [],
+        "order": 100476,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:476"
+      },
+      {
+        "id": "0afbb180-555b-4fdb-a07c-d43494a8be41",
+        "name": "real number evaluation",
+        "aliases": [],
+        "order": 100483,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:483"
+      },
+      {
+        "id": "2174cbd3-9b78-4a90-abae-7d79f0cb3b08",
+        "name": "character segmentation",
+        "aliases": [],
+        "order": 100583,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:583"
+      },
+      {
+        "id": "63fbd632-7427-4f23-bc77-114fdb34e826",
+        "name": "artificial intelligence",
+        "aliases": [
+          "AI"
+        ],
+        "order": 100001,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:1"
+      },
+      {
+        "id": "e2345924-0aac-4d4d-a5d0-693c692b2e24",
+        "name": "continuous value output",
+        "aliases": [],
+        "order": 100006,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:6"
+      },
+      {
+        "id": "7dd84180-fef7-4741-b9c5-41387ec550bb",
+        "name": "normal equations method",
+        "aliases": [
+          "normal equation method"
+        ],
+        "order": 100054,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:54"
+      },
+      {
+        "id": "f7346b08-94e8-40e3-a64e-ff7297c056d1",
+        "name": "dimension of the matrix",
+        "aliases": [],
+        "order": 100055,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:55"
+      },
+      {
+        "id": "2e5fa598-ff73-40d8-944a-ac187fcf1b41",
+        "name": "element-wise reciprocal",
+        "aliases": [],
+        "order": 100138,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:138"
+      },
+      {
+        "id": "9b199a1f-29dc-4c57-bdd9-212671e1f474",
+        "name": "element-wise comparison",
+        "aliases": [],
+        "order": 100140,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:140"
+      },
+      {
+        "id": "e36e2ee1-4c50-46be-b857-5f8872380939",
+        "name": "neural network learning",
+        "aliases": [],
+        "order": 100292,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:292"
+      },
+      {
+        "id": "980f594d-4ede-4c55-8617-8a15dcc01817",
+        "name": "misclassification error",
+        "aliases": [
+          "zero one misclassification error",
+          "0 1 misclassification metric"
+        ],
+        "order": 100301,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:301"
+      },
+      {
+        "id": "3f3ee24e-6376-416f-8386-d7316eae9837",
+        "name": "classification accuracy",
+        "aliases": [],
+        "order": 100349,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:349"
+      },
+      {
+        "id": "eb1b729f-4f74-44d8-981c-70cecfdf500a",
+        "name": "rich class of functions",
+        "aliases": [],
+        "order": 100354,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:354"
+      },
+      {
+        "id": "71e0a96b-c6b8-4a25-bbe8-370705482142",
+        "name": "large margin classifier",
+        "aliases": [
+          "large margin classifiers"
+        ],
+        "order": 100363,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:363"
+      },
+      {
+        "id": "005c8cf8-306d-4900-bd30-73426e62437d",
+        "name": "cluster assignment step",
+        "aliases": [],
+        "order": 100408,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:408"
+      },
+      {
+        "id": "e3af9386-f95d-486d-a0db-af05038a3091",
+        "name": "independence assumption",
+        "aliases": [],
+        "order": 100477,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:477"
+      },
+      {
+        "id": "5a4e2bd6-67ad-41ac-aa57-6a5e9a71d3d6",
+        "name": "asymmetric distribution",
+        "aliases": [],
+        "order": 100495,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:495"
+      },
+      {
+        "id": "e91919f9-4da1-4140-91c7-075104fb4666",
+        "name": "high probability region",
+        "aliases": [],
+        "order": 100503,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:503"
+      },
+      {
+        "id": "b6b83a0a-46e0-4b56-910a-7e0675a13803",
+        "name": "determinant of a matrix",
+        "aliases": [],
+        "order": 100504,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:504"
+      },
+      {
+        "id": "f449723e-b394-4d80-b943-e9b787495585",
+        "name": "collaborative filtering",
+        "aliases": [],
+        "order": 100529,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:529"
+      },
+      {
+        "id": "b9226aca-a9e7-4342-8a5d-f8c43ffc28ca",
+        "name": "neural network training",
+        "aliases": [],
+        "order": 100536,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:536"
+      },
+      {
+        "id": "7ed6fd80-f700-4220-9682-d5c1ca758f82",
+        "name": "linear regression model",
+        "aliases": [],
+        "order": 100552,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:552"
+      },
+      {
+        "id": "970f4630-dd57-4b8c-89ad-7d7456ec20b2",
+        "name": "online learning setting",
+        "aliases": [],
+        "order": 100568,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:568"
+      },
+      {
+        "id": "67b0103a-70a0-4716-8e3e-61029676ec22",
+        "name": "background segmentation",
+        "aliases": [],
+        "order": 100607,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:607"
+      },
+      {
+        "id": "16c7e7a2-28b9-417d-a857-89faca74abf3",
+        "name": "cocktail party algorithm",
+        "aliases": [],
+        "order": 100015,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:15"
+      },
+      {
+        "id": "116a4ea7-6ba6-4396-97d9-29084621e68c",
+        "name": "classification algorithm",
+        "aliases": [],
+        "order": 100115,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:115"
+      },
+      {
+        "id": "fb8a03bd-f112-4fd8-b85d-dc727dac5cc6",
+        "name": "Gaussian random variable",
+        "aliases": [
+          "normal random variable"
+        ],
+        "order": 100128,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:128"
+      },
+      {
+        "id": "a3c2b588-af8a-4d39-a738-123e00ea88ef",
+        "name": "regularization parameter",
+        "aliases": [
+          "lambda"
+        ],
+        "order": 100210,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:210"
+      },
+      {
+        "id": "ff20f905-bf27-4c3f-b44e-fa4f9efdcc39",
+        "name": "non-convex cost function",
+        "aliases": [],
+        "order": 100290,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:290"
+      },
+      {
+        "id": "d66e8e95-5a3e-4cf9-9cce-c4090dc9fa3c",
+        "name": "length of the projection",
+        "aliases": [
+          "magnitude of the projection"
+        ],
+        "order": 100370,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:370"
+      },
+      {
+        "id": "fa1073ec-9600-4b97-8ba5-6d8229da3559",
+        "name": "SVM optimization problem",
+        "aliases": [],
+        "order": 100395,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:395"
+      },
+      {
+        "id": "06ed3410-857a-4e67-9f5e-dfacecdc0bcc",
+        "name": "dimensionality reduction",
+        "aliases": [],
+        "order": 100429,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:429"
+      },
+      {
+        "id": "06f265cb-00f9-4f5b-a3a7-74a0fdf880be",
+        "name": "redundant representation",
+        "aliases": [],
+        "order": 100429,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:429"
+      },
+      {
+        "id": "c67e5d4b-763e-4f73-990f-38877a972260",
+        "name": "squared projection error",
+        "aliases": [
+          "square projection error"
+        ],
+        "order": 100449,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:449"
+      },
+      {
+        "id": "b988a435-cf6d-4b7f-8f3a-ec6b688af946",
+        "name": "probability distribution",
+        "aliases": [],
+        "order": 100470,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:470"
+      },
+      {
+        "id": "df53539d-d0d8-4367-aee1-9e832f062ce8",
+        "name": "least squares regression",
+        "aliases": [],
+        "order": 100524,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:524"
+      },
+      {
+        "id": "93e2c028-fe3b-4f22-b223-a1c65328ded9",
+        "name": "character classification",
+        "aliases": [],
+        "order": 100583,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:583"
+      },
+      {
+        "id": "cc645de6-7c80-416f-ad66-6e8a24f624c8",
+        "name": "labeled training example",
+        "aliases": [
+          "labelled example"
+        ],
+        "order": 100596,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:596"
+      },
+      {
+        "id": "e64a1b32-2807-451c-b91e-bb4b34456563",
+        "name": "character level accuracy",
+        "aliases": [],
+        "order": 100604,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:604"
+      },
+      {
+        "id": "094e4cc9-93c6-4d77-9b69-e8d41c06d3b2",
+        "name": "vectorized implementation",
+        "aliases": [],
+        "order": 100158,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:158"
+      },
+      {
+        "id": "a0443864-9c72-4909-a2a2-3ef3c9f8b93d",
+        "name": "hypothesis representation",
+        "aliases": [],
+        "order": 100168,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:168"
+      },
+      {
+        "id": "54b7211b-f6f1-4c08-bc3e-94be8c005a82",
+        "name": "regularized cost function",
+        "aliases": [
+          "regularized optimization objective"
+        ],
+        "order": 100209,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:209"
+      },
+      {
+        "id": "e0d9eed7-69d0-4303-a2fa-8a233112a960",
+        "name": "neuro-rewiring experiment",
+        "aliases": [
+          "neuro-rewiring experiments"
+        ],
+        "order": 100229,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:229"
+      },
+      {
+        "id": "f3713608-01eb-4082-ae8d-1cf5617d6f8f",
+        "name": "multiclass classification",
+        "aliases": [],
+        "order": 100253,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:253"
+      },
+      {
+        "id": "236e9fde-a228-49f3-93e1-e27e9b75eed7",
+        "name": "problem of symmetric ways",
+        "aliases": [],
+        "order": 100284,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:284"
+      },
+      {
+        "id": "d7d1f062-cc59-4132-b899-acd685e9eca4",
+        "name": "email routing information",
+        "aliases": [],
+        "order": 100334,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:334"
+      },
+      {
+        "id": "b5a34494-c43c-4a5d-92d5-1f8138190aac",
+        "name": "lower dimensional surface",
+        "aliases": [
+          "lower dimensional sub-space"
+        ],
+        "order": 100442,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:442"
+      },
+      {
+        "id": "2dc7c349-a7ac-4db7-8610-b75a922673bb",
+        "name": "distance between features",
+        "aliases": [],
+        "order": 100542,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:542"
+      },
+      {
+        "id": "d557a0bf-9da2-41fe-b402-b0cc2dad2721",
+        "name": "centralized master server",
+        "aliases": [
+          "centralized server",
+          "master"
+        ],
+        "order": 100577,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:577"
+      },
+      {
+        "id": "0a86af3a-bd0a-409a-8dc7-64438b31e07d",
+        "name": "artificial data synthesis",
+        "aliases": [],
+        "order": 100582,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:582"
+      },
+      {
+        "id": "2b2b268f-ae35-45aa-8936-2af40129e237",
+        "name": "machine learning pipeline",
+        "aliases": [],
+        "order": 100584,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:584"
+      },
+      {
+        "id": "3c03c377-47e2-4d9e-91f8-79e951487a40",
+        "name": "sliding Windows crossfire",
+        "aliases": [
+          "crossfire"
+        ],
+        "order": 100607,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:607"
+      },
+      {
+        "id": "51df4d40-a24f-4872-b740-de85ff339662",
+        "name": "identity of multiplication",
+        "aliases": [
+          "identity operation"
+        ],
+        "order": 100078,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:78"
+      },
+      {
+        "id": "d4ce132e-ac4d-4593-99c1-adea66269f17",
+        "name": "matrix transpose operation",
+        "aliases": [],
+        "order": 100081,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:81"
+      },
+      {
+        "id": "f1224c91-3b09-4358-8683-209b51cc0105",
+        "name": "automatic convergence test",
+        "aliases": [],
+        "order": 100100,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:100"
+      },
+      {
+        "id": "0cf207c5-35a9-48df-86c3-80ba01bd0326",
+        "name": "elementary math operations",
+        "aliases": [
+          "elementary operations"
+        ],
+        "order": 100124,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:124"
+      },
+      {
+        "id": "c50327b7-b026-4acf-bbb0-aff2f7852645",
+        "name": "comma chaining of commands",
+        "aliases": [
+          "comma chaining of function calls"
+        ],
+        "order": 100149,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:149"
+      },
+      {
+        "id": "719740c8-c17e-4347-a9bd-942817631649",
+        "name": "vector rise implementation",
+        "aliases": [],
+        "order": 100189,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:189"
+      },
+      {
+        "id": "4d309642-9a5b-4ba8-8626-b948a706987e",
+        "name": "visual discrimination task",
+        "aliases": [],
+        "order": 100229,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:229"
+      },
+      {
+        "id": "752e97f5-598a-4cf5-b65d-37237bdae4f3",
+        "name": "back propagation algorithm",
+        "aliases": [],
+        "order": 100259,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:259"
+      },
+      {
+        "id": "4a2fedc8-8182-40b2-9c18-2b8d0ae2018b",
+        "name": "element y's multiplication",
+        "aliases": [
+          "element y's multiplication operation"
+        ],
+        "order": 100261,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:261"
+      },
+      {
+        "id": "1a508d8b-bef0-428d-b9af-44ea7326d380",
+        "name": "non well separated cluster",
+        "aliases": [],
+        "order": 100413,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:413"
+      },
+      {
+        "id": "3f697bf6-ce0d-41c5-b525-16b7ed87319c",
+        "name": "transformation of the data",
+        "aliases": [],
+        "order": 100495,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:495"
+      },
+      {
+        "id": "37916320-9743-484b-ac2f-4c7e0074e089",
+        "name": "m greater than n condition",
+        "aliases": [
+          "m greater than n"
+        ],
+        "order": 100513,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:513"
+      },
+      {
+        "id": "ac70247e-2763-4b46-827d-a079a11ff5fc",
+        "name": "recommender system problem",
+        "aliases": [],
+        "order": 100519,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:519"
+      },
+      {
+        "id": "3db49e20-0d6f-4669-bb17-6acd3920add5",
+        "name": "natural language processing",
+        "aliases": [],
+        "order": 100003,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:3"
+      },
+      {
+        "id": "1b99396e-d4e8-40b4-9705-e3df320c655d",
+        "name": "infinite number of features",
+        "aliases": [
+          "infinite number of attributes"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:9"
+      },
+      {
+        "id": "32c36bb0-8935-4d7b-8f47-132fef12df54",
+        "name": "sum of square of error term",
+        "aliases": [],
+        "order": 100091,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:91"
+      },
+      {
+        "id": "b5d3535c-6f6d-496c-ba83-47d715ce0895",
+        "name": "element-wise multiplication",
+        "aliases": [],
+        "order": 100138,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:138"
+      },
+      {
+        "id": "9217c6f7-f63f-4553-bf56-a2fd41b9e514",
+        "name": "element-wise absolute value",
+        "aliases": [],
+        "order": 100139,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:139"
+      },
+      {
+        "id": "e9f655ab-58bd-4dfa-9469-0ddb4db63ba1",
+        "name": "unvectorized implementation",
+        "aliases": [],
+        "order": 100158,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:158"
+      },
+      {
+        "id": "0a998f71-2174-4aaa-b7e1-9f3561d1eac9",
+        "name": "convex optimization problem",
+        "aliases": [],
+        "order": 100183,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:183"
+      },
+      {
+        "id": "1284821c-1e9a-4967-8b15-cc6f5e4a59df",
+        "name": "sigmoid activation function",
+        "aliases": [],
+        "order": 100241,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:241"
+      },
+      {
+        "id": "3463826f-a670-44aa-abb4-b79179afbe72",
+        "name": "squared error cost function",
+        "aliases": [],
+        "order": 100268,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:268"
+      },
+      {
+        "id": "b8078fda-05a3-4031-ab65-8d4ec0c322a1",
+        "name": "large margin classification",
+        "aliases": [],
+        "order": 100369,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:369"
+      },
+      {
+        "id": "6fc623e9-0f4e-466a-904e-1325c2d8fb5c",
+        "name": "nonlinear decision boundary",
+        "aliases": [],
+        "order": 100379,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:379"
+      },
+      {
+        "id": "592c0444-f9e2-487c-a3a0-3888dca4f3d4",
+        "name": "bias and variance trade off",
+        "aliases": [],
+        "order": 100393,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:393"
+      },
+      {
+        "id": "2382c7e6-a2fa-4458-88b1-e7b7291ca73b",
+        "name": "symmetric positive definite",
+        "aliases": [],
+        "order": 100446,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:446"
+      },
+      {
+        "id": "2a5eb743-84e6-4798-bb64-170943339ff1",
+        "name": "total variation in the data",
+        "aliases": [
+          "total variation",
+          "total variation of the data"
+        ],
+        "order": 100453,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:453"
+      },
+      {
+        "id": "6338d97b-3027-4755-b06e-d8428eaf8ad2",
+        "name": "anomaly detection algorithm",
+        "aliases": [],
+        "order": 100475,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:475"
+      },
+      {
+        "id": "5aa10f51-6ab4-4d00-b0ed-79e998be858f",
+        "name": "multivariate Gaussian model",
+        "aliases": [
+          "multivariate Gaussian distribution"
+        ],
+        "order": 100512,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:512"
+      },
+      {
+        "id": "816a3755-3932-4b77-b40a-07496945820e",
+        "name": "low-bias learning algorithm",
+        "aliases": [],
+        "order": 100548,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:548"
+      },
+      {
+        "id": "070968f5-5ab8-47ad-a038-cdc455962575",
+        "name": "stochastic gradient descent",
+        "aliases": [],
+        "order": 100551,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:551"
+      },
+      {
+        "id": "5784291b-d0d4-4da6-a9fe-516153ad34db",
+        "name": "Mini-batch gradient descent",
+        "aliases": [],
+        "order": 100558,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:558"
+      },
+      {
+        "id": "7ccc1a24-468d-400e-934d-730ed4f53dfb",
+        "name": "matrix vector multiplication",
+        "aliases": [
+          "multiplying a matrix by a vector"
+        ],
+        "order": 100064,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:64"
+      },
+      {
+        "id": "4fd12131-4729-4f3a-8f11-c531ef78a973",
+        "name": "gradient descent update rule",
+        "aliases": [],
+        "order": 100099,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:99"
+      },
+      {
+        "id": "80fbed5b-43a4-48aa-8e04-710b8e0bc629",
+        "name": "cost of inverting the matrix",
+        "aliases": [],
+        "order": 100114,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:114"
+      },
+      {
+        "id": "2a827069-05a9-4864-bb7f-163a85ae2cee",
+        "name": "maximum number of iterations",
+        "aliases": [],
+        "order": 100193,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:193"
+      },
+      {
+        "id": "88c3deca-c4eb-42e0-a81d-fb8d39c2f977",
+        "name": "square of construction error",
+        "aliases": [],
+        "order": 100457,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:457"
+      },
+      {
+        "id": "79d3921f-339e-4cc3-8384-eee85a160444",
+        "name": "probability density function",
+        "aliases": [
+          "probability distribution function"
+        ],
+        "order": 100511,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:511"
+      },
+      {
+        "id": "8850806e-6c98-48ff-b295-75f20efbdf6a",
+        "name": "correlation between features",
+        "aliases": [
+          "correlations between features",
+          "correlations between different features"
+        ],
+        "order": 100512,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:512"
+      },
+      {
+        "id": "1f445ada-85a8-4f43-a7d3-a5fd4871a263",
+        "name": "large scale machine learning",
+        "aliases": [
+          "large-scale machine learning"
+        ],
+        "order": 100548,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:548"
+      },
+      {
+        "id": "14203273-492d-4540-8e05-b936b5eb7f66",
+        "name": "high-bias learning algorithm",
+        "aliases": [],
+        "order": 100549,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:549"
+      },
+      {
+        "id": "ec3c0ff5-0953-4462-bd8b-2402ac27cbe2",
+        "name": "predicted click-through rate",
+        "aliases": [
+          "predicted CTR",
+          "CTR",
+          "click through rate"
+        ],
+        "order": 100572,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:572"
+      },
+      {
+        "id": "f98f4022-b422-4561-addf-6ac812ade91e",
+        "name": "size of the longest dimension",
+        "aliases": [],
+        "order": 100130,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:130"
+      },
+      {
+        "id": "3669f6b8-f656-488e-ab7d-432610bbc692",
+        "name": "maximum likelihood estimation",
+        "aliases": [
+          "principle of maximum likelihood estimation"
+        ],
+        "order": 100186,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:186"
+      },
+      {
+        "id": "71f1af06-149c-4ecb-b48f-bf31d43a7012",
+        "name": "one-versus-all classification",
+        "aliases": [
+          "one-vs-all classification",
+          "one-vs-rest"
+        ],
+        "order": 100198,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:198"
+      },
+      {
+        "id": "f6343468-be28-4a62-aca2-4b903d069693",
+        "name": "regularized linear regression",
+        "aliases": [],
+        "order": 100210,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:210"
+      },
+      {
+        "id": "5c9b8ebc-6950-4485-83e5-1e0f930d0044",
+        "name": "advanced optimization methods",
+        "aliases": [],
+        "order": 100218,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:218"
+      },
+      {
+        "id": "c12a4738-5a93-4974-968c-440f89dbecb0",
+        "name": "handwritten digit recognition",
+        "aliases": [],
+        "order": 100251,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:251"
+      },
+      {
+        "id": "6cca4ad9-dbbf-46b0-bfaa-a930757ee133",
+        "name": "histogram intersection kernel",
+        "aliases": [],
+        "order": 100401,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:401"
+      },
+      {
+        "id": "1faf7ffe-e925-4bd4-9cbe-5ff967355333",
+        "name": "content based recommendations",
+        "aliases": [],
+        "order": 100521,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:521"
+      },
+      {
+        "id": "c503b70c-cc73-4a23-ae2f-0f814a0d24cb",
+        "name": "optical character recognition",
+        "aliases": [
+          "OCR"
+        ],
+        "order": 100583,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:583"
+      },
+      {
+        "id": "854a088b-27d3-4218-bfef-e56c9bfa94bf",
+        "name": "simplified hypothesis function",
+        "aliases": [
+          "simplified hypothesis"
+        ],
+        "order": 100028,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:28"
+      },
+      {
+        "id": "151cebfa-2eb9-47de-8f3e-8e3b4dc17151",
+        "name": "multivariate linear regression",
+        "aliases": [
+          "multivariable linear regression"
+        ],
+        "order": 100090,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:90"
+      },
+      {
+        "id": "c4cd5aed-7e1a-4c87-89e7-c0d0a231a691",
+        "name": "double position floating point",
+        "aliases": [],
+        "order": 100132,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:132"
+      },
+      {
+        "id": "451b02ab-485d-4417-9466-815a26dbcf89",
+        "name": "high order polynomial features",
+        "aliases": [],
+        "order": 100218,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:218"
+      },
+      {
+        "id": "44ba36b1-394d-4eb0-ab61-ebeccdb93274",
+        "name": "parameters of a neural network",
+        "aliases": [],
+        "order": 100255,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:255"
+      },
+      {
+        "id": "61ec59fa-5e23-4621-aeaf-e531f10e86da",
+        "name": "machine learning system design",
+        "aliases": [],
+        "order": 100332,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:332"
+      },
+      {
+        "id": "b998d06d-a080-4317-9ac4-4c293b54692f",
+        "name": "quick and dirty implementation",
+        "aliases": [],
+        "order": 100340,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:340"
+      },
+      {
+        "id": "3f3e5966-f9dd-4231-8f7f-842b8b99e270",
+        "name": "number of principal components",
+        "aliases": [
+          "number of principle components"
+        ],
+        "order": 100453,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:453"
+      },
+      {
+        "id": "ed290426-e159-4d94-8ab5-f95cf252e17a",
+        "name": "low dimensional representation",
+        "aliases": [
+          "lower-dimensional representation",
+          "compressed representation"
+        ],
+        "order": 100452,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:452"
+      },
+      {
+        "id": "3d44e19e-aa46-40c1-877d-4b25429136fd",
+        "name": "logistic regression classifier",
+        "aliases": [],
+        "order": 100607,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:607"
+      },
+      {
+        "id": "6c990d25-7dd3-4770-bdb6-ac3e0404034f",
+        "name": "advanced optimization algorithm",
+        "aliases": [],
+        "order": 100192,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:192"
+      },
+      {
+        "id": "9edb0b22-d630-4d93-a5a3-a17a1eb82029",
+        "name": "regularized logistic regression",
+        "aliases": [],
+        "order": 100218,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:218"
+      },
+      {
+        "id": "a25b703d-b806-4c2e-8578-7615ddbba486",
+        "name": "non-linear division of boundary",
+        "aliases": [],
+        "order": 100244,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:244"
+      },
+      {
+        "id": "2c38be89-1d9c-4931-9dc6-9fb58b0f5934",
+        "name": "regularization parameter lambda",
+        "aliases": [],
+        "order": 100315,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:315"
+      },
+      {
+        "id": "99162803-3613-4a1e-9d2a-14b4672d3efe",
+        "name": "memory based learning algorithm",
+        "aliases": [],
+        "order": 100350,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:350"
+      },
+      {
+        "id": "d17e2a00-42b0-4a18-80b4-df7bf25124d3",
+        "name": "multiple random initializations",
+        "aliases": [],
+        "order": 100422,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:422"
+      },
+      {
+        "id": "2a59b540-6f6b-4c9c-9b00-fc03cd21733b",
+        "name": "percentage of variance retained",
+        "aliases": [],
+        "order": 100461,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:461"
+      },
+      {
+        "id": "70193dd1-63eb-4753-b19f-4752503f9f98",
+        "name": "combined optimization objective",
+        "aliases": [],
+        "order": 100535,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:535"
+      },
+      {
+        "id": "b99698a4-ad47-41c2-a98d-a386327cbe29",
+        "name": "summation over the training set",
+        "aliases": [],
+        "order": 100578,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:578"
+      },
+      {
+        "id": "1eb127e1-f547-46a6-af12-0aa0957121a6",
+        "name": "numerical linear algebra library",
+        "aliases": [
+          "numerical linear algebra libraries",
+          "linear algebra libraries"
+        ],
+        "order": 100157,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:157"
+      },
+      {
+        "id": "f4282395-1944-4a70-98a7-7f1d0a23a4f3",
+        "name": "hypothesis for linear regression",
+        "aliases": [],
+        "order": 100157,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:157"
+      },
+      {
+        "id": "709af32f-789f-41c4-ae40-2d7f316a428f",
+        "name": "average squared projection error",
+        "aliases": [
+          "average square projection error"
+        ],
+        "order": 100453,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:453"
+      },
+      {
+        "id": "6c174bd2-6a82-40fb-8db3-0b880a9eac39",
+        "name": "high-variance learning algorithm",
+        "aliases": [],
+        "order": 100549,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:549"
+      },
+      {
+        "id": "f7f76842-2b1c-4479-901c-6e54b7c38a29",
+        "name": "multiclass classification problem",
+        "aliases": [
+          "multi class problems"
+        ],
+        "order": 100164,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:164"
+      },
+      {
+        "id": "e405886a-c6b5-49db-ae83-4225dd7e9532",
+        "name": "neural network learning algorithm",
+        "aliases": [],
+        "order": 100286,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:286"
+      },
+      {
+        "id": "8629c8f6-fe70-40ee-b81c-1a6bf7c13037",
+        "name": "large margin certification effect",
+        "aliases": [],
+        "order": 100376,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:376"
+      },
+      {
+        "id": "00657b73-14df-4e76-87ad-c8c5b97d39e2",
+        "name": "collaborative filtering algorithm",
+        "aliases": [],
+        "order": 100536,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:536"
+      },
+      {
+        "id": "100fe6a8-a5c3-473d-9595-f4df7ab48204",
+        "name": "support vector machine with kernels",
+        "aliases": [],
+        "order": 100394,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:394"
+      },
+      {
+        "id": "88d049e6-ee32-43ef-ad9d-92921a6cb30a",
+        "name": "reconstruction of the original data",
+        "aliases": [
+          "reconstruction"
+        ],
+        "order": 100452,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:452"
+      },
+      {
+        "id": "2c61626e-b47d-4d92-8562-2c4b3627d9c2",
+        "name": "gradient descent for linear regression",
+        "aliases": [
+          "linear regression algorithm"
+        ],
+        "order": 100051,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:51"
+      },
+      {
+        "id": "1de3bcbd-0a5e-4525-9a32-d8795b1dd972",
+        "name": "single rolled number evaluation metric",
+        "aliases": [],
+        "order": 100603,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:603"
+      },
+      {
+        "id": "8adacbfb-ae5c-4435-9b6d-cbc53e46c9f9",
+        "name": "learning algorithm with many parameters",
+        "aliases": [
+          "learning algorithm with a large number of parameters",
+          "learning algorithm with a lot of parameters"
+        ],
+        "order": 100354,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:354"
+      },
+      {
+        "id": "4b51a787-ab1f-4d02-8d74-7a5627e92a5b",
+        "name": "supervised learning classification problem",
+        "aliases": [],
+        "order": 100223,
+        "evidence_chunk_id": "__bench_doc_stanford_llm_only__:223"
+      }
+    ],
+    "dropped_concepts": [
+      {
+        "concept": {
+          "canonical": "local minimum",
+          "aliases": [
+            "local optimum"
+          ],
+          "type": "other",
+          "language": "en",
+          "chunk": 4,
+          "evidence": "So, suppose you initialize theta 1 at a local minimum."
+        },
+        "reason": "No evidence found in chunks"
+      },
+      {
+        "concept": {
+          "canonical": "dimension",
+          "aliases": [],
+          "type": "property",
+          "language": "en",
+          "chunk": 1,
+          "evidence": "It turns out you can add only two matrices that are of the same dimensions."
+        },
+        "reason": "No evidence found in chunks"
+      },
+      {
+        "concept": {
+          "canonical": "number of training examples",
+          "aliases": [],
+          "type": "metric",
+          "language": "en",
+          "chunk": 4,
+          "evidence": "M is the number of rows on this table or the number of training examples."
+        },
+        "reason": "No evidence found in chunks"
+      },
+      {
+        "concept": {
+          "canonical": "multiclass classification",
+          "aliases": [
+            "multi-class classification"
+          ],
+          "type": "other",
+          "language": "en",
+          "chunk": 3,
+          "evidence": "And so in all of these examples, y can take on a small number of values, maybe one to three, one to four and so on, and these are multiclass classification problems."
+        },
+        "reason": "No evidence found in chunks"
+      },
+      {
+        "concept": {
+          "canonical": "training set",
+          "aliases": [],
+          "type": "other",
+          "language": "en",
+          "chunk": 1,
+          "evidence": "And we're going to figure out if we can get a neural network to fit to this sort of training set."
+        },
+        "reason": "No evidence found in chunks"
+      }
+    ]
+  }
+}

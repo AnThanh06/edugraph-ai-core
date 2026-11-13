@@ -1,0 +1,2227 @@
+﻿concept_id,canonical_name,first_chunk_index,first_video_ID,n_chunks_mentioned,max_keybert_score,mean_keybert_score
+8c2efa6b-9752-5163-a00d-89108c00d4bd,your learning algorithm,9,3,9,0.9049,0.6406
+1f2b3e8a-540f-5031-9832-13b3e5cf39a2,implementations of linear,120,24,1,0.8578,0.8578
+5ccd1cf6-fb6d-527f-acf6-6afdf12bfca4,ed learning instead,490,90,1,0.832,0.832
+c0103717-bd63-5b42-8609-14c73a8e4d4a,of your learning,327,63,1,0.7954,0.7954
+28601792-4fa4-5860-9f55-ef631b24091e,learning algorithm,3,2,43,0.7856,0.6218
+af3099b5-526b-58e2-acdf-dcf05b90c690,to improve,314,61,1,0.7823,0.7823
+999f8ecd-9cc0-5f12-a60a-6b5cebcb979a,your learning,327,63,1,0.7808,0.7808
+6b5b737d-cc7c-5c9d-9d4b-9faa0e4fb8fe,implementations of,120,24,1,0.7755,0.7755
+ba226294-0df7-59a2-8992-44a60ba98daa,learning instead and,490,90,1,0.7723,0.7723
+8f6bf475-6a07-520d-bbfd-4ecff805f251,implementations,120,24,1,0.77,0.77
+0f08bbd2-35ca-5211-8b51-bdc279d163a5,improve the performance,314,61,2,0.7699,0.7393
+9d3ae640-9598-5748-ba44-8cdd0995d898,of linear regression,87,18,2,0.7686,0.6805
+f89ea3ac-64c7-55f2-bce1-eb32598d7b3e,to improve the,314,61,1,0.7623,0.7623
+28e05d67-74c4-5337-a8dd-f4c262cbd7be,rate different movies,538,98,1,0.7497,0.7497
+77cd9f75-9c49-5bde-be96-20398d62552e,learning instead,490,90,1,0.7486,0.7486
+d354196a-7baf-56c7-85af-241587b61672,linear regression,23,5,8,0.7376,0.6222
+562a1a3a-b9f8-5ef7-9e08-d8ecc715e5d4,ceiling analysis process,607,110,1,0.7351,0.7351
+62cafa97-037e-5397-886c-013b203ce9cb,mini batch gradient,558,103,3,0.7277,0.6851
+33db65e1-ee21-5f37-9545-c42b58d8f716,online learning setting,568,105,1,0.7258,0.7258
+5193d0dd-edb2-5c20-84b1-1150d1630cf2,order to improve,314,61,1,0.7249,0.7249
+db259f97-ea73-5b0c-9e48-9065653f76aa,the learning algorithm,5,3,7,0.7244,0.6217
+ce0a9173-1b6c-5f51-b8f4-46657ffffa6b,users will rate,538,98,1,0.7224,0.7224
+cebe2fcb-1b80-5234-b68f-41c64197e455,plot learning curve,321,63,1,0.7205,0.7205
+3d547052-50c8-58f0-a960-49fe69845033,learning algorithms run,434,80,1,0.72,0.72
+3a77473c-ffe1-5c66-b041-7af58a5c9f47,about multiplying matrices,60,13,1,0.7188,0.7188
+d167ea2d-dfeb-5d76-a15e-a182b9d324a5,about matrix inverse,81,17,1,0.7177,0.7177
+e4fc3507-122a-52a7-b9b7-31dea2e5e774,using clustering algorithms,407,75,1,0.7174,0.7174
+eedc79be-3b86-5f9f-86ba-16c99c6d3f61,multiplying matrix together,64,14,1,0.7172,0.7172
+dc6141c1-0cb2-526e-a9aa-44baa970d0bd,about recommender systems,516,95,2,0.7168,0.6996
+7265d322-8d11-5792-871e-c3f7ee32b548,on using clustering,407,75,1,0.7145,0.7145
+82c855c2-e8ab-5b6d-8dde-b1da18f3e3b3,learning curves learning,321,63,1,0.7142,0.7142
+9bbff062-2070-5601-936e-d5bd97846426,algorithm,327,63,1,0.7137,0.7137
+611aafbd-9d47-5e57-84ab-ecd68e8a58dd,maybe clustering algorithm,407,75,1,0.7128,0.7128
+4a4827d5-fdd7-5722-a15c-586447a72b8e,neural networks are,228,44,1,0.7115,0.7115
+74444025-dc8f-519a-8d90-9d883eaa8291,anomaly detection,466,87,26,0.7103,0.6393
+eb297bb8-4ac9-5ca9-8588-cc0095322ff4,problem called overfitting,202,39,1,0.71,0.71
+1d721978-246f-57c1-9a79-bae30c0d6160,about matrix addition,60,13,1,0.7092,0.7092
+f6c18520-555d-5468-859e-f5ba60b22717,about ceiling analysis,603,110,1,0.709,0.709
+db873085-8bcd-5327-8393-a17df1454f87,gradient descent algorithm,40,9,16,0.7076,0.6606
+f7066378-69f7-53b3-8b47-3b34317e6d7c,ceiling analysis,603,110,5,0.7072,0.675
+2d423621-2d72-52be-a141-92d7bcc4d969,matrix multiplication,70,14,6,0.7068,0.6552
+67de111e-9b79-5235-97a5-df0c6cb08209,recommender systems there,516,95,1,0.7065,0.7065
+cad1ce10-037e-5735-abf3-723ab56ae234,anomaly detection in,469,87,1,0.7063,0.7063
+6bbd072c-58e4-5de5-8f34-84d69b99dd01,for ceiling analysis,607,110,1,0.7063,0.7063
+a7bff554-7d45-5d05-a834-b95ceb77e690,anomaly detection algorithm,469,87,18,0.7054,0.6486
+b88893f4-2a7f-5d9a-b573-e2b148ebf1a7,the backpropagation algorithm,265,52,2,0.7053,0.6778
+2e88c641-600d-50ab-b46c-80a997c34a61,vector is matrix,57,12,1,0.7047,0.7047
+a486a196-e3a6-5759-990a-35f323a43e44,using clustering,407,75,1,0.7042,0.7042
+8d093a5e-f850-5a07-869b-0d70e9f59a1c,batch gradient descent,53,11,14,0.7041,0.6413
+64d1ad34-22fd-5fe3-ae61-66184280ef23,neural networks came,228,44,1,0.7038,0.7038
+562a6e16-3a90-56c5-ad3f-07aa793c9d0f,about learning curves,321,63,1,0.7037,0.7037
+27f4dd0e-fe8b-5c0d-a6af-7bf7e2ab3a5f,code gradient checking,280,54,2,0.7037,0.6788
+5a9b2c2d-600c-5abb-b9f1-a6d13ed378f4,getting gradient descent,99,21,1,0.7032,0.7032
+2225ee6b-bdd7-5ca8-80e6-624a900529df,matrix vector multiplication,64,14,4,0.7026,0.6709
+4fe7e4b9-95a5-5d94-8882-efc159ae3cc4,how neural networks,228,44,1,0.7025,0.7025
+c37d948c-158b-56b3-ae89-c72a17b35a2f,regularization parameter lambda,211,40,6,0.7025,0.6159
+82a3dddd-3f89-5174-b914-0b814bf805f8,learning curves,320,62,6,0.7019,0.637
+62f9aad9-3aab-59a7-ba06-31580ecb217f,recommender systems,516,95,3,0.701,0.6647
+2b1e4b99-b488-5a4d-b939-2c6cec2dfa60,better clustering,423,78,1,0.7008,0.7008
+cad571ac-6ac7-5f8c-bb55-9dfb524bd3ee,fixing high bias,328,64,2,0.7006,0.6465
+8742c22a-8afa-5785-9590-95647b38cbd3,an inverse matrix,84,17,1,0.7001,0.7001
+ddac0f8d-e8b5-54e2-8615-5b3d44fbc029,curves learning curves,321,63,1,0.6997,0.6997
+9c18d865-3790-5c4a-bb50-76d210f5fa41,plotting learning curves,326,63,2,0.6997,0.6923
+e60c6af2-a3f9-5932-8530-f97017b3c8b3,collaborative filtering algorithm,533,97,5,0.6996,0.6417
+8f3c98f9-43cb-596a-a8d7-0048fa2f6d1c,to multiply matrices,63,13,1,0.6996,0.6996
+7e7218a1-d294-5f60-b494-27d6a66bdf3f,about unsupervised learning,11,3,3,0.6986,0.6869
+314804d4-4665-5966-ae11-18e9ba9feb40,matrix matrix multiplication,70,14,4,0.6984,0.6388
+be5c5a33-44d5-5334-8f61-24e814fc71f3,our data set,528,96,1,0.6981,0.6981
+716264a2-19d6-5852-b422-fda5ab13d401,simulating neurons,232,45,1,0.6973,0.6973
+57ba0c77-d6e6-5e21-9ae2-e2cab288c06e,to multiply matrix,60,13,4,0.6968,0.6809
+ffc2507a-760a-5fb5-b4f7-27da68459650,gradient checking,276,54,3,0.6967,0.6868
+05536d04-a618-51b8-bbc3-501ae9f42ced,the cost function,24,6,29,0.6965,0.6214
+61bed112-34e7-5bcd-aee8-cd7936098c70,clustering algorithms,13,4,3,0.6963,0.647
+334f9e0b-bac0-565b-988b-e3323606e6a2,neurons communicate,232,45,1,0.6954,0.6954
+0a319b73-7f05-595f-b25b-2fce0db9f308,use gradient checking,281,54,1,0.6954,0.6954
+3283b518-478d-57f8-86f9-5c2c7330503d,anomaly detection problem,466,87,3,0.6945,0.6431
+62bfd462-74b9-58f8-9f37-ddfe0363415d,my submission password,121,25,2,0.6935,0.6707
+db17cd6e-9bd1-539c-b64e-ad57e8169050,matrices and multiplying,63,13,1,0.6928,0.6928
+6b11c65f-2421-5ced-888b-ef58981e2424,multiplying matrices by,60,13,1,0.6928,0.6928
+40be7cc6-0ff2-5e7a-8ff6-10a41a666867,better recommender systems,516,95,1,0.6922,0.6922
+915f4f09-586e-55cd-91ee-356293430602,batch gradient,552,102,8,0.692,0.6318
+1209c9ee-ccbf-5cf5-86c1-79893233ec45,multiplying matrix by,64,14,2,0.692,0.6873
+65a2ac67-fef2-5d15-a90f-6caa8eac2504,programming environment octave,16,4,2,0.692,0.6522
+ab02b411-ca39-5b77-b1f9-0e63443be2c9,better clustering of,423,78,1,0.6906,0.6906
+00d475b6-e568-5369-b61d-f0fed65f902d,octave programming,16,4,2,0.6905,0.66
+f23cb188-491e-5cf9-a7e5-dfe27612c819,matrix times three,61,13,1,0.6901,0.6901
+0ad85db5-5219-5751-868c-ddc9c5a3a9e9,plotting the learning,145,29,1,0.6895,0.6895
+2ea3ebc8-1f54-5d76-a9be-92ec00c993a7,about learning algorithms,223,43,1,0.6894,0.6894
+b6340212-5747-5318-8d5c-a8a12659cd46,ceiling analysis so,607,110,1,0.6892,0.6892
+034ca837-360d-5acb-9289-5f5e1f563dd3,skewed classes precision,348,67,2,0.6892,0.659
+f74a3b9f-ff5d-50c6-83b1-199e52ac464a,optical character recognition,582,107,2,0.6888,0.6565
+6ef0d45b-ecfb-52fa-8042-15247096be9b,feature scaling,95,20,7,0.6886,0.6495
+c4b985b6-ccbd-5205-8718-a2cb53cf6808,online learning algorithms,568,105,1,0.6884,0.6884
+a644679f-3e6e-5b3f-be73-22f58ba9d4d4,matrix multiplication when,76,16,1,0.6882,0.6882
+bef5d8bb-0eac-5b1e-bd21-7c630a64dd78,is machine learning,0,1,3,0.688,0.6616
+b20a00c5-2c74-5ba1-9a28-ac213b5681e4,multiply matrices and,63,13,1,0.6878,0.6878
+2c807315-d8b3-5b7c-aa45-75c7c403cc3c,adding two matrices,60,13,1,0.6877,0.6877
+9fdec8a6-ee59-54ea-8609-7d8fd82e48b7,algorithm to learn,492,91,4,0.6877,0.6411
+215b3616-9a65-572f-810a-db3512b5f242,collaborative filtering,529,97,7,0.687,0.6269
+8bc1bcca-b392-5916-96ef-fff999736ecc,through ceiling analysis,607,110,1,0.6867,0.6867
+5fcf5907-49aa-5877-80e7-51dbd8bb0cde,octave programming environment,17,4,1,0.6864,0.6864
+413a3040-1355-5e34-b93e-54e688c8be4f,submission password is,122,25,1,0.6863,0.6863
+0d03c154-e5d5-5f97-a91d-5c1c2615d34b,approximating the derivative,277,54,1,0.6859,0.6859
+bda98ce3-2d91-505c-9dfd-1a44e391a99c,ed learning,490,90,1,0.6856,0.6856
+5116395b-08b9-5788-acbb-6e4e2c76698d,online learning algorithm,568,105,5,0.6856,0.67
+3e42bc84-daad-5674-9b52-60100c7181ea,multiplying matrices,63,13,1,0.6849,0.6849
+72de5e39-22c8-5498-823e-5dddcc858ff4,the recommender system,517,95,3,0.6848,0.6688
+0d9ad8a0-e61a-59a0-bc58-0169454da87d,about learning algorithm,223,43,2,0.6847,0.6586
+b81896ef-0ec4-503b-80aa-84ddce38eafb,learning algorithms,9,3,18,0.6847,0.624
+31e67ada-7ad8-5a5e-855f-c0e1e58f897a,matrices have inverses,81,17,2,0.6842,0.6682
+857b38b6-113f-59c1-8434-a24bdb05aa80,the regularization parameter,209,40,7,0.6842,0.6322
+7bcebd3f-fc0a-57c1-9ec2-42c13405ef91,an online learning,568,105,3,0.684,0.6523
+4938873e-bf86-58f1-86b2-a756c04fad3d,neurons doing computations,232,45,1,0.684,0.684
+06623250-42b9-548f-bee5-f2e501b68b31,the feature scaling,97,20,1,0.6837,0.6837
+4151177d-3046-552b-8818-7082f8d08a29,delta is vector,160,31,1,0.6829,0.6829
+18ffaed7-9ee7-5275-b2b6-201bf7a5ac2b,photo ocr problem,582,107,1,0.6829,0.6829
+15d8bc75-3f9c-5a83-98ea-6e09fd2e5cd0,about backpropagation,265,52,1,0.6828,0.6828
+9a332f56-a392-507b-991b-c75b916882b3,gradient descent,38,9,41,0.6828,0.6324
+4299cc8a-ef9c-55f6-aea3-0f74b5b19781,better understand backpropagation,265,52,1,0.6827,0.6827
+cade941d-9b64-5a31-b77e-9a33a1dfbb0c,neurons are,232,45,1,0.6823,0.6823
+ff379dd4-ae33-5c2a-966e-19c3c126236f,neurons communicate with,232,45,1,0.682,0.682
+5f36cac5-1edc-5da3-b0a2-6a9f70a009da,implementing logistic regression,189,36,1,0.6819,0.6819
+a54fe470-df5a-508d-938f-e72fea594fbe,an anomaly detection,469,87,7,0.6817,0.6274
+ac6b2218-a2b5-53b4-af92-1bcaf300ea9a,multiply two matrices,71,15,1,0.6817,0.6817
+cf817ad1-e024-5dc2-8085-3af86b69aa85,visualizing the data,435,81,1,0.6816,0.6816
+fc4e53e1-e756-5351-ab52-073589db2e1a,commands into octave,137,27,1,0.6813,0.6813
+a44c9a16-a9c0-5f0d-b042-1cb50a703c25,recommender systems actually,516,95,1,0.6813,0.6813
+6a483ce3-216a-5ed9-9581-d8eb50071686,about feature scaling,97,20,1,0.681,0.681
+3ec3a819-c120-575b-ba50-a832694f23fa,matrix is an,55,12,1,0.6808,0.6808
+b8398e8a-2d10-5bc6-a72d-f9bc12abb5a9,plotting the data,145,29,1,0.6808,0.6808
+15b44f78-9d38-5f06-ada9-4c6bdb8343e9,scaling the features,95,20,1,0.6808,0.6808
+0c034e43-1186-5e43-b28c-64a90506137f,backpropagation algorithm,265,52,1,0.6807,0.6807
+8ba331a8-a654-54ed-a1c5-4cbe8248855b,using stemming software,341,66,1,0.6807,0.6807
+f34777b0-a17e-5b9d-99bf-41bf083f33e9,do ceiling analysis,609,110,1,0.6806,0.6806
+e8269aac-9983-5151-bc7a-f4f6ddf391ab,means clustering algorithm,408,76,2,0.6806,0.6586
+5c1508d6-7397-5c9a-8ecc-9b86ad6002f4,the matrix inverse,81,17,2,0.6805,0.6627
+881470a5-aed3-5b17-849f-6c59768dd2ab,anomaly detection is,468,87,3,0.68,0.6524
+d1651688-c754-5392-b1a1-505c50add0b4,math behind that,368,70,1,0.68,0.68
+05799a97-b213-5f3a-b745-98da2899a566,online learning is,574,105,1,0.6798,0.6798
+9a229285-e1a3-5189-a596-bedf45fe95d1,submission password,121,25,2,0.6797,0.6541
+fe201c70-4757-59ff-917f-0e5900322347,numerical gradient checking,276,54,3,0.6796,0.6704
+fee8af72-1c09-5d6f-a273-47a295d9373b,spammers send email,335,65,1,0.6795,0.6795
+ac64ab12-5af2-5659-aa9f-0384fb1aad52,the vector delta,160,31,1,0.6795,0.6795
+0a1a7bf9-53a2-55df-87c5-a1f5f0a27536,an identity matrix,78,16,1,0.6793,0.6793
+3dd2b4e0-7659-501d-a14e-c0b9ed261d04,inverse of matrix,81,17,2,0.6793,0.6668
+b9261af6-a36b-5efa-ab5c-f7d1cc5a10a5,make gradient descent,98,20,1,0.6793,0.6793
+490efa28-6206-572c-bb4b-0d586176ea5b,as supervised learning,19,4,1,0.679,0.679
+d0b3eba7-63ce-52fa-8fea-6e737735d6ff,learning about machine,4,2,1,0.6789,0.6789
+7127e41c-a0db-5ccc-a860-6bf820fb58cc,you multiply matrices,76,16,1,0.6789,0.6789
+8ec1c5ae-8384-5c60-990a-6150ac54f3b8,this collaborative filtering,533,97,1,0.6785,0.6785
+d377a9d8-0799-5573-8afe-5d9611e93a11,why spammers do,335,65,1,0.6784,0.6784
+6708b1ab-da19-54e7-9770-0e3f0a376ed3,and multiplying matrices,63,13,1,0.6782,0.6782
+1c259616-0fc2-5149-adfc-1a43c0d60c65,multiplying matrix,64,14,2,0.6781,0.6718
+f14467a2-2f31-56af-86e0-fd660725c82c,your gradient checking,281,54,1,0.6781,0.6781
+666cbfc4-f910-544e-ade7-e47d0b4750d2,pedestrian detection,586,108,3,0.678,0.6666
+799617c1-c442-5708-95d5-649edaed7cf3,submission password and,121,25,2,0.678,0.6545
+0ec12cb7-44dc-50fe-ad66-11f916b5d409,plotting learning,326,63,2,0.6778,0.6643
+4be013a0-9add-50f9-a9fb-ba6e23bf7c6d,the brain learning,229,44,3,0.6774,0.6649
+a35f67e8-15e8-5679-82a3-c29938f7d3c7,in batch gradient,558,103,1,0.6771,0.6771
+47b537b8-7595-5c9e-81bf-e5d77e8bf621,having more data,601,109,2,0.677,0.6478
+d46c1f56-fd84-5567-bf34-a3e55b5d4a9e,submission password in,122,25,1,0.677,0.677
+10eab938-5c53-5482-acca-b4826dc5b04a,so gradient descent,49,10,1,0.6768,0.6768
+2ece01d1-cc6c-5fcf-a2ea-107c8657f15f,yet rated,538,98,1,0.6768,0.6768
+b23cb478-1f55-520c-a7bc-e78446301cf3,making gradient descent,94,20,1,0.6767,0.6767
+d27cb833-6b7d-5146-9cc7-ba5b226fb00a,basic collaborative filtering,533,97,1,0.6765,0.6765
+1ec2e2d1-8f33-5172-bf44-950ca7e3f563,understand the spam,335,65,1,0.6765,0.6765
+8c401991-a144-5682-8d8b-9285832a0d9c,clustering is used,13,4,1,0.6763,0.6763
+b9e8adbf-480b-56e2-8707-edf1048bb672,supervised learning algorithm,5,3,4,0.6762,0.6383
+65a3e896-1d0d-5864-a99c-a16daec34341,recommender system problem,519,95,2,0.6759,0.6689
+2cc79134-0240-530b-bed5-ca1cb0ce8c38,phishing emails basically,339,66,1,0.6757,0.6757
+810dc075-902c-5956-946c-b26b0f359cc0,supervised learning,5,3,9,0.6755,0.6334
+c6e0ad03-e002-5d91-b446-0b1f631bac00,about vectorization,156,30,1,0.6753,0.6753
+6685c065-ab13-5203-95d9-ef06a292c31b,unsupervised learning algorithm,12,4,2,0.675,0.6625
+3d826360-2740-5fa7-b0a0-304be030b1cc,later video,434,80,1,0.6749,0.6749
+01c645f5-9353-52d3-b27a-a8726313671a,matrices matrix multiplication,76,16,1,0.6748,0.6748
+771af1e4-575c-5414-ad0e-617247cb58f4,algorithms run,434,80,1,0.6747,0.6747
+ddfc8d8d-d096-5d4f-af56-46d337f4c664,matrix by vector,65,14,1,0.6744,0.6744
+7c2ac0dd-0cfb-502b-8436-84ec5f4a0e57,that practice though,309,60,1,0.6744,0.6744
+8bdfda86-ad91-5bd5-bb44-4b0cf419ea8f,we call vector,57,12,1,0.6744,0.6744
+ee87fc5a-b291-5513-bab2-88b209e60e9a,algorithms conjugate gradient,192,37,1,0.6743,0.6743
+a99204ab-5f91-5640-9411-37f4d71f293f,detection character segmentation,584,107,1,0.674,0.674
+871a58e2-f302-5762-b2e4-fe28f91f2912,use gradient descent,38,9,2,0.6738,0.6466
+101afa64-b6fe-530c-96bf-84c61cfe1eba,steering direction alvinn,294,57,1,0.6737,0.6737
+2ed89efd-a918-55e4-9cf2-9efc52e5a351,use gaussian kernel,397,74,1,0.6737,0.6737
+69c7ba19-afe5-5287-b19f-efe4158309f9,the elbow method,425,79,2,0.6736,0.6539
+9d8fa40b-dfdd-51b6-9193-335dac61a73c,amplify the data,597,109,1,0.6734,0.6734
+ccd9c75c-d353-58db-b4f5-9870449678ff,much better clustering,423,78,1,0.6734,0.6734
+23413f77-0dcf-5e3c-b8c0-89a2374400b4,is anomaly detection,466,87,1,0.6733,0.6733
+d5169c6d-ac05-59c0-be1a-b56db8ab6b01,learning algorithm is,22,5,2,0.673,0.6327
+abb3ef4b-9c2d-56d3-844d-fe9507f0281c,understand backpropagation,265,52,1,0.6727,0.6727
+a21110b1-e188-5ada-86af-83a7723e5e50,to parallelize learning,581,106,1,0.6725,0.6725
+d6227447-72f6-5ba6-9b11-d825b14cacc6,using dimensionality reduction,435,81,1,0.6725,0.6725
+86a01442-138b-5c7a-aecb-5deca441d569,choose gaussian kernel,396,74,2,0.6723,0.6282
+47da1415-335d-515e-a96f-e20b30970c45,vector delta,160,31,2,0.6722,0.6485
+8cfdce6e-1319-5851-8d38-5ea45ef9acca,the recommender systems,517,95,2,0.6721,0.6486
+35ecc9b4-b59a-5b06-a013-0a5099fb9908,feature scaling in,97,20,2,0.672,0.6575
+5fc4d6fe-ca59-5573-b7ff-a5e86d858531,like batch gradient,558,103,1,0.672,0.672
+d49f1f73-e45d-5f5b-87ea-383fc2505946,learn from unlabeled,406,75,1,0.6719,0.6719
+e6019ddb-9ebb-54a8-a7c5-09f1d933f322,unsupervised learning,11,3,5,0.6718,0.6586
+c4a89485-7c50-518d-b566-138016b00f6f,different users will,538,98,1,0.6712,0.6712
+fc33e89e-a1ed-596a-b775-8ddd9defd917,the logistic function,168,33,1,0.6712,0.6712
+add0a370-81b0-56c1-8179-c133a000ab9a,data in octave,130,27,2,0.6711,0.6552
+eb5e9b87-8811-5aaf-9e0d-69c4cd717f11,parallelizing machine learning,581,106,1,0.6711,0.6711
+9c696985-d0b9-575f-b427-4110d5b75159,data using dimensionality,435,81,1,0.671,0.671
+372f051e-c4e9-5df1-b3c7-fa0a9368dec3,iterations gradient descent,100,21,1,0.671,0.671
+064d41c3-3aa4-538c-ac58-54cca9a6c2c7,parallelize learning algorithms,581,106,1,0.6706,0.6706
+c813e8af-f144-5ef7-98a0-937100ee0f86,machine learning is,1,2,2,0.6705,0.6535
+2dba9762-c179-5d0f-872c-eb7bfa550eb2,our anomaly detection,478,89,2,0.6705,0.647
+7e901dce-24a7-5153-ab87-a84bf169ff2c,algorithm called neural,223,43,1,0.6704,0.6704
+fc2c30db-d785-5dc2-aa65-2b82064c1660,my anomaly detection,487,90,2,0.6704,0.6372
+f7cadeb1-b836-54ad-ae03-887fe0e91c39,this vector delta,160,31,2,0.6703,0.6456
+f5487990-b755-5828-acb5-48dc8cafa517,how regularization works,207,40,1,0.6702,0.6702
+e6cdeb69-077d-5e43-ad61-33f919251694,data plotting,145,29,1,0.67,0.67
+dfc84d5b-7db8-5f44-a1f6-911bfc19036e,advantage of online,574,105,1,0.6698,0.6698
+25b5e928-cbd8-5253-9f4e-1e07251c0a85,applying anomaly detection,495,92,1,0.6698,0.6698
+ab468e73-d924-5ec2-8e4d-fc8bedb114d6,random initialization,282,55,4,0.6698,0.6533
+60a76830-082d-586f-8072-fe220d49e189,artificial data synthesis,594,109,4,0.6697,0.6555
+5d3be5be-e40e-572c-93dc-e4d1324a5032,classes precision recall,348,67,2,0.6697,0.6508
+b14fcbbd-2460-5d0d-b1f6-3d1d5eca7b1d,matrix multiplication is,71,15,3,0.6696,0.6597
+2a126eab-6597-5a6f-a639-6e144e0894b2,summing the gradient,559,103,1,0.6696,0.6696
+f8abc6d8-3523-538d-a450-33f2fd87b54a,character segmentation performance,606,110,1,0.6695,0.6695
+b1dff047-aee1-5350-98cc-9e2585952d72,parallelize learning,581,106,1,0.6695,0.6695
+265cb326-1268-5f53-b718-79133ddfd727,gradient checking and,276,54,2,0.6691,0.6624
+8f673c2d-d196-556a-8b8d-9746b77000cc,the feature vector,238,46,7,0.6691,0.6081
+a9721762-d366-54fe-86b6-6b4156ab6bcd,write for loop,150,30,1,0.6691,0.6691
+a5ec5d15-b690-535b-9ad9-02d909c2f2e1,large margin classifier,366,70,5,0.6689,0.6458
+f58a0033-f7cc-5884-84dd-6538dd633f9c,why spammers,335,65,1,0.6689,0.6689
+d0902d0a-b631-5a7b-8049-b4624b36df98,matrix vector is,57,12,1,0.6688,0.6688
+12eee4c6-e2fa-57bf-80f6-b53c9588c22c,algorithm grant option,194,37,1,0.6686,0.6686
+8ebf3a6a-fa34-5c70-aff8-7439b0596ac7,optimization algorithm grant,194,37,1,0.6686,0.6686
+8b81a3c4-a1f8-5952-987d-b38efec2f611,problem photo ocr,582,107,1,0.6686,0.6686
+ed2cd326-36e6-5e4c-b33d-2f16b1d6758f,square projection error,450,83,1,0.6684,0.6684
+07bb2f8a-87f5-5353-a2ee-1b9e108ca61a,descent algorithm,40,9,9,0.6683,0.638
+8e8879c8-40bc-5cbf-b3e2-82d2e5558910,unsupervised learning algorithms,406,75,1,0.6683,0.6683
+b1de59e6-2aa8-5769-996d-13f788dadb8d,stochastic gradient descent,551,102,10,0.6681,0.6367
+85bfe96e-06cf-5f6c-9093-86d130dc769a,character segmentation pipeline,605,110,1,0.6679,0.6679
+b873086b-154b-521d-9aa1-09cbe7ca07a2,matrix inverse,81,17,2,0.6679,0.6571
+d071d6a5-850e-5690-bcd3-add96bb54ee9,regularization parameter,209,40,3,0.6679,0.6421
+368bc63d-4d2f-556c-86f9-3ffa5c558630,brain learning,229,44,3,0.6677,0.6648
+05c9e2f5-4930-555d-90b8-7b6a19312498,implement gradient checking,276,54,1,0.6676,0.6676
+f01280f1-c45d-5f9d-9a64-94f29ebcdc1c,about polynomial regression,104,22,2,0.6675,0.6476
+fce13113-44fa-5932-b205-e0392a0dc752,vectorizing implementation,449,83,1,0.6675,0.6675
+6a090677-5699-5ea0-8879-8f1640888ea7,name back propagation,262,51,1,0.6674,0.6674
+57c8b65d-4dc7-513f-a492-675d0c14e414,of ceiling analysis,603,110,3,0.6673,0.6602
+660bede3-4f4a-5d49-ab19-80a35657e9af,phones learning,572,105,2,0.6673,0.6452
+a0b011d6-a7b9-59b2-8548-e5785e33f8c7,vectorization,157,31,2,0.6673,0.6521
+505e0d07-3c79-5242-b949-ed3ed77a413c,character recognition,583,107,2,0.6671,0.6564
+582339ad-afd3-5f5d-be14-645a203f8b8d,the supervisory algorithms,356,69,1,0.6669,0.6669
+b7ecbdbc-b2a4-528c-a64b-76d74e7af2ac,the anomaly detection,466,87,7,0.6668,0.6164
+b4f91c42-a114-5e12-83e7-eddf3455f578,inverse matrix,83,17,2,0.6667,0.6606
+8a90c0ac-59ff-5c7e-8b7a-70e327d0996d,about gradient descent,38,9,6,0.6665,0.6367
+035e7af8-151a-58f9-9838-4304a663ed08,about clustering,406,75,1,0.6662,0.6662
+5be79a1c-0968-5bcd-8b62-c3b28a9ba2e0,matrices and what,55,12,1,0.6662,0.6662
+46ac9489-c24f-552e-9c74-6ace38c22552,hypothesizing cost function,28,7,1,0.6661,0.6661
+fca03fb1-f341-5069-b317-07e25c7911a8,vector delta is,160,31,1,0.6661,0.6661
+ab4996fa-fcf9-5a72-8723-9729675ba9fe,algorithm like octave,17,4,1,0.6659,0.6659
+c43a6ece-515e-5a57-b941-634e0f63dd00,learning or clustering,13,4,1,0.6658,0.6658
+b08e4436-404f-5f7f-ac31-c4a5a45051f5,that separate reasoning,368,70,1,0.6657,0.6657
+973abb0a-9599-5753-b280-99b55f16e792,the brain learned,229,44,2,0.6657,0.6576
+b3eef0d0-900b-5673-9815-d044add060da,multiply matrix by,65,14,2,0.6656,0.6576
+08167c5e-1960-5dc2-a972-c0d30c5224c0,the means clustering,408,76,2,0.6656,0.6339
+bc834ea4-3693-53b6-a38e-007854d7aa4b,overfitting problem and,202,39,1,0.6655,0.6655
+a065e699-c324-5a18-ae8f-2709dd957293,segmentation character recognition,584,107,1,0.6652,0.6652
+370fceda-1c2d-5b0a-b35d-c495a5924853,matrix is,55,12,1,0.6651,0.6651
+def3a528-e87b-5cf9-bc8a-33c5b547bc5a,the backpropagation calculation,269,52,1,0.6649,0.6649
+49e3f0f8-456c-52e3-a6d2-44e05af4b6f1,feature vector x1,522,96,2,0.6645,0.6258
+327b66b1-2c99-5b12-96a8-a127abce86b1,build spam classifier,332,65,1,0.6642,0.6642
+ac94e68c-64c2-527c-83e8-181d652204c7,an unvectorized implementation,158,31,2,0.6641,0.6494
+a8cda5e0-40a7-58be-9571-3ffd8d9ed3b2,correct vectorizing implementation,449,83,1,0.6641,0.6641
+cd3d677c-30ab-5967-9534-72ea2169701a,learning algorithm called,223,43,1,0.6641,0.6641
+743bc8bd-ef00-5876-9e21-06b985244ffc,programing language octave,123,26,1,0.6639,0.6639
+641374ef-61d6-5bac-b5e4-041854d95ddb,plot learning,337,66,1,0.6637,0.6637
+fe8dc1bf-f6df-5134-9701-3b3de360d5f7,gradient descent now,49,10,1,0.6636,0.6636
+aacfae32-b3a5-59a6-8b0c-11cf550b46b9,octave tutorial video,156,30,1,0.6636,0.6636
+5cfc3fb3-a540-5b8e-8afd-035a2b457a97,overfitting problem,202,39,1,0.6632,0.6632
+cdeb56a2-9abb-55db-a6ca-e3ad1d44c4d6,called overfitting,202,39,2,0.6631,0.6454
+2ecafaf1-8d3c-5d0d-a75a-f794f9246f60,is why spammers,335,65,1,0.6631,0.6631
+c7108b68-58e7-5370-bf83-836ede48aa80,character segmentation,583,107,6,0.663,0.6414
+f5ae0277-e20d-5e5e-aa37-97c561bdb984,large margin classifiers,366,70,2,0.6629,0.6322
+13e20fb0-8bb2-5886-8a23-b688c987500d,octave type programming,17,4,1,0.6628,0.6628
+fbc1abde-76ec-5de4-a408-d9ecbd767d93,recommender system,517,95,4,0.6628,0.6417
+665c37ff-9635-57fa-9f2c-612bf73a46e9,algorithms run much,434,80,1,0.6627,0.6627
+b61aa33a-7046-56bb-b153-3fab0e7dc89a,data into matrices,138,28,1,0.6627,0.6627
+8fe91fdf-e4dd-5ad1-89fc-66f99413af1d,matrix by another,72,15,1,0.6625,0.6625
+38d1be9d-bf55-5c9c-8bdf-ef915303b360,dimensionality reduction,429,80,6,0.6624,0.6235
+bcaa887f-175f-5217-9a6c-65264282700a,in our data,528,96,1,0.6624,0.6624
+67148028-5a79-564d-a419-a9bae3351c1f,multiplying 2x2 matrix,74,15,1,0.6624,0.6624
+a3418dcf-3e16-5059-8c50-eb982e90c17a,supervised learning algorithms,356,69,2,0.6623,0.6473
+080d16c7-bbf5-5c78-9fe1-f569e11bd355,about dimensionality reduction,435,81,1,0.6622,0.6622
+65f71019-5b45-56c6-8ae3-0c8f0df7b330,for collaborative filtering,533,97,1,0.662,0.662
+1b6702f8-e983-5ca8-b53e-43f06f565147,on logistic regression,196,37,2,0.6619,0.6501
+9aa79e28-3b43-5411-9d9b-616ce0b1ca65,use break statement,151,30,1,0.6618,0.6618
+89234009-76e4-59fc-ac43-708361c6dd36,the gradient descent,40,9,6,0.6614,0.6331
+53595849-34a5-59b6-9c7b-c3dcb36dcfdc,how plotting,145,29,1,0.6613,0.6613
+984e53c6-a352-5ee1-a959-a22cb6f7e8b3,classify the emails,339,66,1,0.6611,0.6611
+478fa689-61c9-5404-b77b-53fe66ff15dd,evaluating an anomaly,483,90,3,0.6611,0.6351
+9b70aa2a-d1d4-5aee-952e-8f57f9f018ff,background segmentation,608,110,1,0.661,0.661
+c719fb74-3b95-5c44-bf84-211d2ed87dbb,practice though you,309,60,1,0.661,0.661
+81fd58c7-ab2c-5c50-a80c-776f598c671d,stemming software,341,66,1,0.661,0.661
+8c231792-d5a0-5628-9473-6772e510f70a,unvectorized implementation,158,31,1,0.661,0.661
+eddb81db-2018-5c36-98e9-9bd5303e4453,about machine learning,0,1,3,0.6609,0.649
+8a74d51d-7228-588f-aade-bf85630fac29,the collaborative filtering,537,98,4,0.6605,0.6304
+c22d5daf-9598-5dab-bbfd-6265bf7d586f,for unsupervised learning,19,4,1,0.6604,0.6604
+b1aa6208-1a34-5bd9-a2a0-28c9bcbc6624,vector just means,57,12,1,0.6604,0.6604
+33a878fe-2098-599f-83e6-ec10e95f80cd,error analysis,337,66,3,0.6602,0.6402
+4a32626c-e2d6-5769-a876-1d817fd49f24,gradient descent learning,575,106,2,0.6601,0.6566
+ededbd31-21eb-510e-98e3-c962bf4de023,three times vector,62,13,1,0.6601,0.6601
+4385c205-2382-5ccd-a87a-e7db69dd2863,regression initializing,282,55,1,0.66,0.66
+4c6db58d-9fd1-5f5d-9b5f-6ba4b6f96f2a,called anomaly detection,466,87,1,0.6599,0.6599
+8c6d3767-49aa-5610-84e1-ebdd26ce1bc9,getting gradient,99,21,1,0.6599,0.6599
+bd330d57-33d9-528e-9948-1a0833251141,learning diagnostics,298,58,1,0.6599,0.6599
+ea8f527c-af9f-5994-8ccc-fecfd8c84567,what are matrices,55,12,2,0.6599,0.622
+47961b93-c840-5448-b98b-77ff585689c8,random initializations,422,78,1,0.6598,0.6598
+32d9edaf-8c7a-5d96-82d9-3bb7d1eb7fc9,use stemming software,341,66,1,0.6596,0.6596
+53a4fdeb-80ef-550d-bce4-b00976a4d8ac,vector and multiply,67,14,1,0.6596,0.6596
+759e5ed4-2536-5ca9-92fd-8ca2f29467e2,so matrix is,55,12,1,0.6595,0.6595
+1c47ff39-102b-5732-baac-ce1a77a9262f,about collaborative filtering,539,99,1,0.6593,0.6593
+91e46fa5-dc16-5cdb-928b-ae1175ff1bd0,good that practice,309,60,1,0.6593,0.6593
+d0bb647e-b133-5985-a365-e750e0191470,operations on data,138,28,1,0.6593,0.6593
+94757c03-6d17-55b1-9515-35efbe528551,the text detection,586,108,2,0.6593,0.6527
+ea16265f-26a4-5fa0-8727-f3ead5c463d0,algorithm called gradient,38,9,1,0.6592,0.6592
+61ac402b-91a3-5620-81d2-35e9b124fc97,clusters the initialization,422,78,2,0.6592,0.6571
+95c748a2-0d39-581b-8114-1cffb7963c6f,implement logistic regression,189,36,1,0.6592,0.6592
+9834b86e-9be7-5912-a670-826e8519ebb6,computing x1 and,249,48,1,0.6591,0.6591
+ee27a6ab-da3d-5245-9469-9d02679a4341,applying linear regression,104,22,2,0.659,0.6399
+7250158d-df10-501a-bd52-a6f8aee2caa5,learning algorithm alvinn,294,57,1,0.659,0.659
+3c51182c-91a6-5ee3-8545-020730448717,logistic regression are,167,32,2,0.659,0.6527
+291a84c0-78ac-5961-80d0-51ea475845bb,fix high bias,329,64,1,0.6589,0.6589
+536a7b41-ffeb-55c1-ab69-60aef23938f1,regularization parameter does,210,40,1,0.6588,0.6588
+535586f7-b005-5f2d-8544-cabc9fd76ecd,recommend against doing,309,60,1,0.6587,0.6587
+c5480d4b-3245-5898-9588-f6a6f0507225,using stemming is,341,66,1,0.6587,0.6587
+88d84175-6887-5805-acc8-9a84319db722,you about vectorization,156,30,1,0.6587,0.6587
+d9b14072-739b-5dbf-8242-02fa7b3eb63b,descent algorithm called,551,102,1,0.6586,0.6586
+652c5615-4a99-5e9c-9af5-31b94d861e8f,octave tutorial,156,30,1,0.6586,0.6586
+3bcb901e-cbac-5128-b20e-0c4a226b85d1,the classification problem,10,3,1,0.6586,0.6586
+ecd1577b-ce28-59ba-8190-9ea4011e8410,transpose of matrix,84,17,2,0.6585,0.6513
+8c279350-bbda-5f00-a8a2-82eea8155e59,using batch gradient,53,11,2,0.658,0.6574
+7de9f778-6ff9-5266-976b-fbd39cccc478,have machine learn,1,2,2,0.6579,0.6496
+c6727760-4c93-59f1-b446-743c991fb483,ceiling analysis going,603,110,1,0.6578,0.6578
+d9e19b17-c153-58a4-b5b7-e9ecebdf998b,this vector z2,239,46,1,0.6578,0.6578
+16548a08-ebd3-508a-98a3-d4ecce5afbcd,an optimization objective,415,77,2,0.6577,0.6421
+e52947c3-a6d6-5ce2-ba3c-96fc07d735fa,neural network architecture,242,46,2,0.6575,0.6327
+9e3e26be-8cf3-5023-a743-ccb51f901bed,problem called dimensionality,429,80,1,0.6575,0.6575
+2707b31e-edc1-5c4a-b368-c032afbebeea,the normal distribution,470,88,1,0.6575,0.6575
+231c8843-1caa-583b-a37e-4b23c66c0ae4,algorithms like gradient,194,37,2,0.6574,0.6356
+1f5ca8be-7beb-5889-9932-2bf2156b1354,computer has learned,0,1,1,0.6572,0.6572
+abe9e5df-5bd3-50bf-b8fb-2a59a1729a95,neural networks today,228,44,1,0.6572,0.6572
+4d3947e2-0b5b-56cd-9077-8c6333f24de2,vectorization implementations you,157,31,1,0.6572,0.6572
+79cb7c3a-3457-59a6-a524-abd344531068,character classification algorithm,584,107,1,0.6568,0.6568
+31871219-3cd6-5014-bb2f-88fb457ff4cd,lambda the regularization,210,40,2,0.6568,0.6335
+af5e3c75-13b7-5b77-880a-4f1d147f8a5e,developing learning algorithm,340,66,1,0.6567,0.6567
+87d67d67-704c-5484-a68c-f48bdf3d1048,more training data,297,58,1,0.6566,0.6566
+fc153422-c7ad-5810-a4fb-fa1f4ef40757,partial derivatives computed,289,56,1,0.6566,0.6566
+6ce44d75-5d04-5d7e-bc1d-51a1b6a0098a,much training data,297,58,1,0.6564,0.6564
+de189e4d-c7d1-5ca4-9911-270536f6ee2e,about classification problems,164,32,1,0.6563,0.6563
+3652943d-4905-5bc6-98e4-dafca8b28479,classification problem,10,3,2,0.6563,0.6396
+2a4dae2e-6bd1-5b6c-a92a-e62d36627f51,about supervised learning,12,4,2,0.6561,0.6446
+29d68e87-8dac-562f-b33b-1c5b1e8c993e,data plotting the,145,29,1,0.6561,0.6561
+447a0935-98ef-5256-a260-1ca8958dc9fd,phishing emails,339,66,1,0.6561,0.6561
+1b15bc7a-caf7-59b4-b6bd-7319364162f2,clustering,13,4,4,0.6559,0.6205
+71544cf0-a4e0-56ac-9e68-cf860e42de31,this overfitting problem,202,39,1,0.6559,0.6559
+cf73e02e-68c3-507c-beb9-e22bf75a328d,when overfitting,204,39,2,0.6558,0.6423
+61e48448-daea-58e9-a4ad-13ea0aa7c254,regularization parameter just,316,62,1,0.6557,0.6557
+3006f288-0076-5b01-abe2-202d77960838,evaluate learning algorithms,298,58,2,0.6555,0.6408
+c2ee83d7-fa40-5f81-9ce1-f5014df5368c,feature scaling and,97,20,1,0.6553,0.6553
+e302833d-3b40-5586-8057-6bc43862c8fd,in anomaly detection,498,92,1,0.6553,0.6553
+215a0f3b-28b9-5693-b1ff-3d30c7f3dcdb,supervised learning problem,19,4,2,0.6552,0.6435
+7db949e8-7b6d-558d-ba95-f1fdde290e49,text detection,589,108,3,0.6552,0.6264
+abaad44c-122c-5fe5-936e-17ae64b346c2,approximate the derivative,277,54,1,0.6551,0.6551
+a395ccee-0bff-50dd-a3cd-99a08a4a1f79,unvectorized implementation in,158,31,1,0.655,0.655
+e8195a44-232d-5b81-929e-a52bdf218f10,cost function looks,34,8,4,0.6549,0.618
+dde015b7-b263-5b90-96d6-b19ecf5ce8e5,the identity matrix,78,16,3,0.6549,0.6209
+897c8d29-67d9-59fe-9ee9-698adef0fe69,matrix and vector,67,14,1,0.6548,0.6548
+77da5206-fb9e-5325-b7a3-2ea0db117c6e,using regularization,207,40,6,0.6546,0.614
+58a4cbf6-e25a-5188-87bb-a85e0a3a4c8e,logistic regression is,167,32,3,0.6545,0.6182
+1849091f-6cc2-5127-90a8-268232844d17,recognize when overfitting,204,39,2,0.6543,0.6376
+c653596f-ddd7-55a9-924f-f8011f8a7a6b,vector is three,62,13,1,0.6543,0.6543
+423cf4ec-f540-53e7-a1b7-7da7405da488,ceiling analysis often,609,110,1,0.6542,0.6542
+855bc0d1-604f-55cc-b0a1-4536f2eb0851,descent when computing,53,11,1,0.6542,0.6542
+ab014f95-69a2-59ea-92a6-874ae6d9ee44,multiple random initializations,422,78,1,0.6542,0.6542
+c5557d49-e9ab-52a0-ab7c-45716d1f5b26,supervisory algorithms,356,69,1,0.6542,0.6542
+fb165165-34b0-5fd0-8bcd-6acc41bfa863,vectorize the computation,239,46,1,0.6542,0.6542
+9654fa5a-ef2d-5c54-9818-8a924a7ee3d7,gradient descent update,46,10,4,0.6541,0.6272
+ab6cad55-02b2-5fa7-a7ae-dd8f06151115,using regularization when,316,62,1,0.6541,0.6541
+eba9e91e-c0d9-51c4-a735-e34288540c35,learning to classify,198,38,1,0.654,0.654
+9292b100-8a56-52c0-8b53-199891b7a734,to save hello,133,27,1,0.6539,0.6539
+efbe1f77-a8cb-5ed9-85d0-bc46b9d552a1,large margin classification,366,70,2,0.6538,0.6346
+d7fb6f76-1621-55b3-b434-8607c63f4b8a,the means algorithm,409,76,4,0.6536,0.5909
+8b819b59-454d-5574-965b-27bfbda378f7,typical pedestrian detection,587,108,1,0.6536,0.6536
+af724352-ace6-591f-a7aa-322fb56071e4,logistic regression algorithm,167,32,2,0.6533,0.6482
+e302bea6-96c5-51ad-b8c0-cabdc28e5828,an artificial neuron,233,45,1,0.6532,0.6532
+db90e502-9b90-5b74-a5a2-ff6203d8d469,called ceiling analysis,603,110,1,0.6532,0.6532
+6e800e2e-8d1d-5284-8eac-20c2780cd2cd,better character recognition,606,110,1,0.6531,0.6531
+f746c105-8ce2-585c-b305-b5cc1b930f90,unsupervised learning problem,18,4,1,0.6529,0.6529
+e853b00d-9bff-595e-81d1-d82adf437e20,yourself how regularization,207,40,1,0.6529,0.6529
+d7d2318c-fa98-55b1-9481-d8cdf842bfb8,your gradient descent,100,21,2,0.6528,0.6483
+318660db-d2d4-563a-a709-33464bd120c1,anomaly detection versus,491,91,2,0.6527,0.6444
+2c4e6c18-212d-5ae5-af7c-b964ca9a07bb,powerful learning algorithms,222,42,1,0.6526,0.6526
+869d33e2-7e15-5acb-abc9-52152ee21a9b,perfect text detection,605,110,1,0.6525,0.6525
+726ff3b1-86f3-5192-a498-b02af961a0b3,the online learning,574,105,1,0.6525,0.6525
+816ffec6-6225-567a-bfcc-77b06bff9689,the brain tell,229,44,1,0.6523,0.6523
+81e663f4-594a-5d20-8862-7467e590c24e,vectorization implementations,157,31,1,0.6523,0.6523
+682b212d-f1ae-5a70-b3aa-c8a0df5a5530,artificial training synthesis,595,109,1,0.6522,0.6522
+15fe3a62-178f-5bf8-957e-03abea7de6b2,regularized linear regression,212,41,1,0.6522,0.6522
+9227fc18-001c-53b8-a9ee-895e5d41787a,transposes of matrix,85,17,1,0.6522,0.6522
+22c75d84-6f89-57a7-ae07-58611fe439b0,two dimensional data,433,80,1,0.6522,0.6522
+1505a25e-4a73-5c5e-b3c6-832be9e3844b,delta is computed,269,52,1,0.652,0.652
+8b098f0b-5381-5bb8-9d06-1b4ecdbc75b9,error cross validation,306,60,2,0.6519,0.6384
+23729302-5bdf-5791-80e3-7238b536c86a,online learning,574,105,1,0.6519,0.6519
+360dc52d-479b-5598-bca4-70ef88207017,our data,528,96,1,0.6519,0.6519
+7a7d6287-239e-5904-b746-abf640a485eb,practice though,309,60,1,0.6517,0.6517
+74dd5cfa-9b44-5a45-9c24-7280aaafa4f7,video on logistic,197,37,1,0.6517,0.6517
+34130483-fbe6-507d-b926-107fb2c789b1,define supervised learning,5,3,1,0.6516,0.6516
+ec99bf59-31d7-5b53-ab53-e9018c021b4e,gradient descent converge,100,21,2,0.6515,0.6403
+2e824235-1815-5993-a687-4ef5da5db864,choosing different features,107,22,1,0.6514,0.6514
+2f3fb235-d693-5720-9278-4dfc7ca87f34,computes delta values,270,52,1,0.6514,0.6514
+f44b5ecb-fd90-515b-9898-8ca2e9eb7ee5,on parallelizing,580,106,1,0.6514,0.6514
+9ee8991e-ee1f-5eaa-8196-0e5a1fa7a521,so machine learning,1,2,2,0.6514,0.6492
+515276e5-d4ec-5ccb-8f19-6c63ec289bcd,final octave tutorial,156,30,1,0.6513,0.6513
+6b6d34ed-109d-5393-84c7-d1be5d2b3f25,computing these delta,270,52,1,0.6511,0.6511
+1d223d88-98de-5e22-b4ee-ae5a9f340928,perfect background segmentation,608,110,1,0.651,0.651
+a6071413-7e7e-5250-8968-6179cb3b8beb,neural network is,234,45,2,0.6509,0.6391
+c34f00c9-a48e-5899-b428-4ce9475179b2,plot learning curves,337,66,1,0.6509,0.6509
+57472759-3a5b-5c26-b52b-ffce9ccbbcc6,elbow method,425,79,2,0.6508,0.6315
+7d017d4b-bb9f-51fa-92c3-cf0c6aeba77a,ocr problem photo,582,107,1,0.6508,0.6508
+34118836-ffbd-5f22-bc01-0b1795f82960,the 2d data,433,80,1,0.6508,0.6508
+cbc6e222-3237-50c2-9914-a68b2335e4c3,with feature vector,522,96,1,0.6507,0.6507
+8fda1933-8016-5a70-82f1-b2338d44cc4a,back propagation algorithm,259,51,4,0.6506,0.6102
+42e40c99-786e-5e59-be36-e5084150371c,our learning algorithm,22,5,5,0.6505,0.5992
+6a1c9377-160f-511a-868c-c70f419b91c9,parallelizing over multiple,580,106,1,0.6504,0.6504
+541c72aa-4cc1-58a9-8d7e-b0605aaff4b4,index into vector,58,12,1,0.6503,0.6503
+b0c6ece8-58d9-587b-b0d1-3ee88f887c00,parallelizing,580,106,2,0.6503,0.6496
+bb5795d9-0fe5-5d04-955b-46a0b9ca7681,parallelizing within multi,580,106,1,0.6503,0.6503
+f66bfe71-8ada-5f42-8bde-1aa357024677,computational operations on,138,28,1,0.6502,0.6502
+c35c1640-df79-554f-9734-9513f6c79700,the decision boundary,175,34,4,0.6502,0.6139
+1595d776-bb79-5fae-96e5-b57cbdbb5000,feature vector,389,73,3,0.65,0.6244
+6ef37ec8-95e6-5a58-8927-615d78f70798,image text detection,586,108,1,0.6499,0.6499
+059e8c19-7eaa-5222-a9b1-fe600f405ec0,to find pedestrian,587,108,1,0.6498,0.6498
+3ab002cd-fd27-5f58-98a7-475f5b568855,inverse matrix appears,84,17,1,0.6497,0.6497
+1765c68a-2fe7-59d5-8f80-5b547cbddaf2,about logistic regression,168,33,1,0.6494,0.6494
+daeff969-5165-5da0-91b6-9aca4ddd4930,precision recall gives,348,67,2,0.6494,0.6348
+c2c40fcf-3593-5950-b1d4-b5e829922960,to randomly initialize,419,78,1,0.6494,0.6494
+2af029b9-e50a-53f4-8acf-5fcfc038bd13,using step size,588,108,1,0.6494,0.6494
+f04c61f7-6bd8-5bee-bd0e-f3030c67ba13,hypothesis parameters,174,34,1,0.6493,0.6493
+1a1bda2c-e309-5026-bea8-f7e0dbb008f9,in gradient descent,39,9,1,0.6493,0.6493
+eb22fbfd-8b96-5e53-9d38-c36b42f687b1,own svm optimization,395,74,1,0.6493,0.6493
+918b1c1b-2164-5a5f-a737-fda317a3d0a6,reducing the dimension,430,80,2,0.6492,0.6275
+1dffa665-de37-5f7c-8588-8810df8746fc,neuron does where,233,45,1,0.6491,0.6491
+c5092e02-9e8b-5d39-9f86-4e36ad8c913c,example decision boundary,177,34,1,0.649,0.649
+964adade-772e-53aa-a579-886af1aac2d4,learning algorithms work,548,101,1,0.649,0.649
+b7a15d42-0733-5e9c-ad0e-6314c0335416,features for all,528,96,1,0.6487,0.6487
+818eb05d-093a-5098-bc37-6e331d126405,hypothesis can overfit,299,59,1,0.6487,0.6487
+e27546ab-a725-501b-816f-640e5ce243f3,called gradient checking,276,54,1,0.6486,0.6486
+58e8b145-ed7a-5423-81a9-a27359ac762e,precision and recall,347,67,2,0.6486,0.6335
+0eded790-235f-516b-910b-ec30a964f544,the optimization objective,375,71,4,0.6486,0.62
+4d032cb5-b51b-55fa-9329-621ebdbf6a8f,to capture anomalies,501,92,1,0.6486,0.6486
+6c784262-397d-566b-8fa7-b4b070eee889,recommender system algorithm,543,100,1,0.6485,0.6485
+6a5cbe56-f7db-5744-84c7-932b57e031f2,anomaly detection perhaps,468,87,1,0.6484,0.6484
+6b443c39-341c-5184-8730-78781f6729fc,preprocessing background removal,608,110,1,0.6483,0.6483
+a5cbb0b9-c681-5a5d-845b-6308c3937563,the vectorized implementation,158,31,3,0.6483,0.6404
+1cfc44af-44c7-57ce-8bd6-7d8246220868,feature scaling sometimes,96,20,1,0.6482,0.6482
+60635dcb-3d09-5ceb-9198-d35ca02cd2bc,cost function is,27,6,9,0.6481,0.6171
+a1c7b40a-10d9-52cd-823a-16bfa9d2c5ab,interesting identity matrix,78,16,1,0.6481,0.6481
+6c2feeac-0088-5df3-8f64-d40b437d8c37,our regularized optimization,209,40,1,0.648,0.648
+1393b953-a0ab-58e7-a17a-91ab90848b83,your neuron,233,45,1,0.648,0.648
+be6ab1d2-2aac-5f45-a839-8656cf27ea25,descent algorithm we,40,9,1,0.6479,0.6479
+8aa37476-2e1a-5b45-aece-6534c955af7b,about choosing features,500,92,1,0.6477,0.6477
+e6ef4baa-be06-591b-94e3-1f33606db45e,different supervisory algorithms,356,69,1,0.6477,0.6477
+420baad6-2c93-5319-b9dc-638fd64f579a,network learning fit,291,56,2,0.6477,0.629
+e90bdfe3-830f-552e-aeba-3dbd197bdcc5,gradient checking here,280,54,1,0.6476,0.6476
+de782894-074b-5817-b7cc-f1184be44207,phone 1080p camera,571,105,1,0.6476,0.6476
+782a073f-862c-52a0-a4b4-9ec72f1f0aaf,much creative data,602,109,1,0.6475,0.6475
+cbb50eb3-0921-59e9-a847-114fffbb2587,times the matrix,61,13,1,0.6474,0.6474
+e81bd2f1-053b-5c1e-8307-54ebe026703c,you multiply matrix,67,14,1,0.6474,0.6474
+d4c8e964-7c3b-51e4-bd58-e7f13b8684ca,called batch gradient,552,102,1,0.6473,0.6473
+158636c6-1c6a-57ed-9152-56f42957c865,random intializations,422,78,1,0.6471,0.6471
+7a325e7a-dec1-5820-b825-d6b118626dc5,computing x1 or,249,48,1,0.647,0.647
+f4947f01-6c09-57be-9961-ec980931a7b9,gradient descent is,38,9,2,0.6468,0.642
+7f4475e4-e7e5-5556-9174-af4405a91690,neuron does some,233,45,1,0.6468,0.6468
+ca66e4bb-80eb-5224-862e-e4fae8d34ffa,function called hypothesis,22,5,1,0.6467,0.6467
+9ed958fe-30c0-5567-a6cd-76013b919dd0,neuron may send,233,45,1,0.6467,0.6467
+bb101ff7-3fba-5d29-9c55-fbefafb74e2a,of vectorization,157,31,1,0.6467,0.6467
+285d5299-d9c0-5341-acdb-f29cba44680e,regular linear regression,212,41,1,0.6466,0.6466
+7b0a3632-87f1-5aac-bc19-4f8e4105f427,brain tell us,229,44,1,0.6465,0.6465
+9b301c7b-1a28-570e-8f2c-a2e5e124b4d2,deciding what shirts,427,79,1,0.6465,0.6465
+f49aaa79-1293-5cc9-a2f6-6b1d10c5836b,high bias problems,329,64,1,0.6464,0.6464
+8a6ba073-dab7-5893-a457-576eb0973a21,vector and a2,239,46,1,0.6463,0.6463
+a0d06f3e-4840-5d5a-8633-261e90c74fab,the derivative,45,10,3,0.646,0.6116
+10f9f145-58a0-5c59-9997-eeb484109d30,decision boundary,175,34,4,0.6459,0.6149
+1f50b35d-aafc-5f42-b493-34823e761bcb,to compute negation,248,48,1,0.6458,0.6458
+0266ca25-d3c1-5c54-a425-35a107837df3,using vectorized implementation,163,31,1,0.6458,0.6458
+877a547f-77ac-52ef-a9ca-0b76be91479c,descent learning,576,106,1,0.6457,0.6457
+2d81545d-e8cd-55f6-864c-0e92cc9064f8,different learning algorithms,296,58,3,0.6457,0.635
+0f14c2a4-76fd-5102-b9e5-a206833a17c9,train our algorithms,548,101,1,0.6457,0.6457
+e0b88d13-fc47-589e-ab40-ce7fcd3a0cf3,do computational operations,138,28,1,0.6456,0.6456
+882b0140-8b2b-57ac-b00b-0a9c197be711,brain will learn,230,44,1,0.6455,0.6455
+49611480-86ea-5b5e-abb6-bc6c3037ef45,gradient descent when,53,11,1,0.6455,0.6455
+4371845a-39e0-5893-b570-d4eefaa0a16e,multiclass classification problems,198,38,1,0.6455,0.6455
+d76c12d0-23b4-5aaa-bb11-9b9f9f04bcbf,you compute inverse,82,17,1,0.6455,0.6455
+db9ee648-a1a5-5f1b-b979-86e4a6fbbf5b,svm optimization software,395,74,1,0.6454,0.6454
+d571a9ca-010c-5841-99d6-7d79167ecff1,cost function,28,7,6,0.6453,0.5996
+c8a8d53f-2e58-518c-90eb-e3e51c5f68a1,behind ceiling analysis,604,110,1,0.6452,0.6452
+d5960ce7-8210-56cc-845b-a1ed66c93f9c,network learning,286,56,3,0.6452,0.6262
+5dc6df79-ab99-56dc-9686-19ca892ef9a0,think unsupervised learning,18,4,1,0.6451,0.6451
+35ca71b0-732f-5467-923c-13c5663898dd,learning the features,531,97,2,0.6448,0.6308
+fb2ea19f-2af5-5761-9e61-cc9f3ca3b70c,parallelize other learning,580,106,1,0.6447,0.6447
+6793a979-c2e7-5396-b527-5e61dae743a0,basically emails trying,339,66,1,0.6446,0.6446
+9d6ad664-eb1c-5786-8e7f-6a8fd9567ed4,estimate the derivative,277,54,1,0.6446,0.6446
+7796de37-91ef-59a4-a141-8e9fe4046a47,so having pipeline,585,107,1,0.6445,0.6445
+9f497a39-856c-512f-bc0e-5ca6a16abfb2,the training validation,307,60,1,0.6445,0.6445
+c261f2e5-afd1-5159-9cb1-c6214588afb1,learning problem called,12,4,1,0.6444,0.6444
+8064cd66-e8d7-5bf1-89e0-16bd695addef,an inverse is,83,17,1,0.6443,0.6443
+d38256f5-e638-5d6c-918e-c9c1c65a7354,optimization objective is,415,77,1,0.6443,0.6443
+1c490e03-234d-5864-811c-87787a00ced0,averaging over examples,565,104,1,0.6442,0.6442
+37a646f0-f33b-5852-8139-411d3be3e8fb,developing learning algorithms,340,66,1,0.6442,0.6442
+67d1e214-f50e-5b58-9624-97870d5c0682,better background removal,608,110,1,0.6441,0.6441
+312d1126-c491-507e-9b78-565cc09fdf11,identity matrix,78,16,3,0.6441,0.6196
+b8b7475a-17fb-5203-9966-57c7c1a2c02e,gradient descent does,39,9,2,0.644,0.6372
+0634cbae-e001-5c39-a3ad-07e75c45d542,more complex functions,247,47,1,0.644,0.644
+d09e2133-8e5d-593e-acbe-9c83b5aa6370,my gradient descent,46,10,2,0.6439,0.6359
+4511b6ac-9993-52b2-bf8c-15ef659c5398,random initial example,420,78,1,0.6439,0.6439
+c18ae8d5-d716-540f-9fba-ee55d36c4b84,regularized logistic regression,218,42,2,0.6439,0.6376
+bfe1cca2-2c52-57f0-b8f3-ca372aa22687,stochastic gradient,553,102,7,0.6438,0.62
+5ee8c670-9dc3-545c-8ea7-ec3ae4d07bf0,if using stemming,341,66,1,0.6437,0.6437
+8e5cba84-e408-5149-a1fd-7ed48305fa7a,evaluate an anomaly,483,90,3,0.6435,0.6218
+be091f70-7699-5be9-bc45-2e4db31a1b40,performing feature scaling,95,20,2,0.6435,0.6211
+6b722cb0-6f56-592e-92f8-e07ecf75da2b,inverse matrix so,83,17,1,0.6434,0.6434
+736465cd-2eaa-509d-9f37-9d5daefa6772,the delta values,270,52,1,0.6434,0.6434
+3ed01702-d4f2-5c38-9f08-0955a42ed5ab,how neural network,242,46,4,0.6433,0.6328
+7ff87574-804f-50d8-8bd8-ecfc0fe44f8f,save hello mat,133,27,1,0.6431,0.6431
+955505c5-f954-5754-9a00-9430f6dd98aa,using different learning,350,68,1,0.6431,0.6431
+c146a1f8-8a1d-58d9-b3d8-d0f38e5c7348,alpha too large,47,10,1,0.643,0.643
+2f1ce6be-3d6e-5799-8210-95641339fcc8,hundred emails maybe,339,66,1,0.6429,0.6429
+fa894480-9e5f-504f-8ab8-81fc899ce6bd,into this algorithm,482,89,1,0.6429,0.6429
+b77943bb-d86e-5221-ac83-f5db41d35246,with learning curves,602,109,1,0.6429,0.6429
+fca19ebc-c749-5983-98cd-ad50dd185456,detecting things in,586,108,1,0.6427,0.6427
+7b7f969c-c64f-582b-8941-802da13b610d,say sigma shrinks,506,93,1,0.6427,0.6427
+84e5ac46-9f93-5465-a4ba-a19b5063e2f3,while loop,150,30,2,0.6427,0.6273
+5eeb454a-e6e9-515d-94ec-c4c596494039,computing the delta,261,51,2,0.6426,0.6245
+f288bfb4-e63c-52bb-a2eb-50c11cea4f1d,do dimensionality reduction,429,80,1,0.6426,0.6426
+fe3b02c8-6249-547d-8ae7-ec2746f06c99,learning algorithm predicts,346,67,1,0.6426,0.6426
+5072fab9-64db-5ed2-a021-f2c44cf050ad,more data would,602,109,1,0.6425,0.6425
+00061138-73bf-5639-80d3-0213838871c8,scale the features,94,20,2,0.6425,0.6306
+631d1cff-5fb7-5141-87d7-497ee281ef24,called dimensionality reduction,429,80,1,0.6424,0.6424
+a830d2a6-170c-58da-90aa-fffb1aa00445,multiply matrix,72,15,1,0.6424,0.6424
+76fb46fc-91c3-5e61-8790-2aad913d546f,regression the cost,179,35,2,0.6424,0.6271
+4bc21464-5582-5e4c-b0f3-9d860a71f8ad,collaborative filtering the,529,97,1,0.6423,0.6423
+c85d4123-33c9-5fb5-b362-af7a10c7f6bc,computing delta,260,51,3,0.6422,0.6268
+b76f53cb-feda-58df-8c33-6d49de874775,measure my training,322,63,1,0.6422,0.6422
+45787ce1-c2ad-55dc-bed6-e6e8c8444644,regularization works and,207,40,1,0.6422,0.6422
+7e4542b5-63e4-535c-8e00-a99ad86d61df,my optimization objective,526,96,2,0.6421,0.6273
+158a029e-f696-5e2e-9852-e6aa5df731fb,rank phones learning,572,105,1,0.6421,0.6421
+70efadc0-08cf-5358-a3e9-da4dc0e534ba,the gaussian distribution,470,88,4,0.6421,0.6189
+e9689d9f-9bf0-5d60-9cc5-457f713da4bd,brain learned,230,44,1,0.642,0.642
+0defa933-77f1-51ca-b7f6-86a210a2538b,feature vector as,239,46,1,0.6419,0.6419
+fbd19a68-aa6c-50b2-962e-49a3e9d67164,randomly initialize the,419,78,2,0.6419,0.6336
+c34c0e4b-ae34-5604-ad36-97aec0855167,learning curves like,326,63,1,0.6418,0.6418
+372a8a09-cce5-54ff-b4eb-37bf9f605bb0,update of gradient,43,9,1,0.6418,0.6418
+d34abc00-c278-52d4-95de-366ece46acf1,use linear regression,163,31,2,0.6417,0.6344
+83dbd703-8285-5a74-a4db-f16083e80d3a,gradient terms over,559,103,1,0.6416,0.6416
+53891a39-bf11-51d8-8cfc-e241f9f5536b,learning with large,548,101,1,0.6416,0.6416
+0cb79eb6-8022-59a3-a4ef-b17e179b534b,one dimensional data,433,80,1,0.6416,0.6416
+3ba12437-104a-5486-8015-27876554378f,software called stemming,340,66,1,0.6416,0.6416
+3f5c8dc6-51c3-572e-80d2-2287af215d12,feature learning,529,97,1,0.6415,0.6415
+d4e44aae-98cb-5006-a4d9-8b2be81b19a9,unvectorized implementation for,158,31,1,0.6415,0.6415
+a9c2ff29-9053-595a-861b-9e738e8f2ad2,descent work well,98,20,1,0.6414,0.6414
+67f02623-a0ec-5390-aa2b-dbc05c0adee2,get more training,297,58,1,0.6414,0.6414
+95b057ae-0f7d-5ef8-8f7b-855e78942181,this random initialization,284,55,1,0.6414,0.6414
+cfa52507-3a09-5cc2-8226-84dec358116c,deeper into this,482,89,1,0.6413,0.6413
+6d140854-9964-5c72-998f-a8d58c51c653,regression initializing all,282,55,1,0.6412,0.6412
+5c681f67-e535-5513-b75a-ea273a963dcb,these learning curves,326,63,1,0.6412,0.6412
+2273bf09-1439-5cf8-bf8b-c6e8d896b4db,to generate matrices,127,26,1,0.6412,0.6412
+a63159b9-a6d2-5299-82ca-3de11add6404,vectorized implementation,159,31,2,0.6412,0.634
+0c77598a-78b0-5473-bf79-d82a227e469b,develop classification algorithm,165,32,1,0.641,0.641
+eae3ef8f-7e8d-5357-8948-c164ef465fff,multiclass classification problem,198,38,2,0.641,0.6352
+7004ff96-e796-525d-b598-a1311068a375,behind how regularization,207,40,1,0.6409,0.6409
+7f1dfd3b-f2bc-580c-bc08-fac473cdf1f2,binary classification problem,164,32,2,0.6409,0.6229
+eb059726-562e-5a35-bcb9-bddc6006c978,called collaborative filtering,529,97,1,0.6409,0.6409
+373418cd-3106-5cff-a148-555ab2a52135,the decisions boundary,177,34,1,0.6409,0.6409
+765c30be-31cc-57aa-a3de-112a48ee707d,training validation,307,60,2,0.6409,0.6229
+bb3c4428-9d0d-531b-861e-1466a0f87092,vector is,57,12,1,0.6409,0.6409
+8d5852ff-fc8a-50d2-84df-fff022eedf43,high bias problem,310,61,4,0.6407,0.6167
+9ae5548d-359c-597c-8c5e-b4ef18aea73e,svm optimization,395,74,1,0.6407,0.6407
+e9e66e55-051c-57a3-9c25-244ae5668677,text detection example,589,108,1,0.6407,0.6407
+c31bb156-0392-586b-8ef2-5881e9732196,the random initialization,420,78,1,0.6406,0.6406
+76591e4f-f959-5759-95c3-3be33ed28958,with random initialization,284,55,1,0.6405,0.6405
+e8771645-a8e2-5098-bac1-e0fe8dcc578f,have feature vector,522,96,1,0.6403,0.6403
+0e37eb0f-06c6-53f9-9a92-cffb6af9ed4b,designing complex learning,332,65,1,0.6401,0.6401
+bad4e345-452c-5597-8049-987b47d922ee,effective learning algorithm,271,52,1,0.6401,0.6401
+7766eb83-0088-5637-9c5f-4053c983985c,performing back propagation,262,51,1,0.6401,0.6401
+acce75d1-8e03-5b6c-938a-bdd5898c8b1a,for anomaly detection,499,92,1,0.64,0.64
+4b597bf5-5a8a-56a6-95e4-443b67135dfa,rank matrix factorization,540,99,2,0.64,0.6221
+c4fea81b-1f67-594f-a82a-43ebe9ea0cad,the hypothesis representation,172,34,1,0.64,0.64
+7266c5ae-d7ff-549d-ba85-5000046ff204,to detect texts,589,108,1,0.64,0.64
+a10e267b-ad11-5787-aeaa-cbb28b9c5b82,gradient descent with,50,11,1,0.6399,0.6399
+fce4ebe9-a9af-56dc-a7aa-8aa077887797,networks to classification,255,50,1,0.6399,0.6399
+19642dc7-4767-585f-9f2c-7b9d0ecbf1da,projecting my data,439,82,2,0.6399,0.6277
+5af3b1aa-de9e-5872-b90e-972a4564dd98,alvinn begins driving,294,57,1,0.6397,0.6397
+69981064-c11c-57d1-8c45-7d75f6a6250c,apply gradient descent,43,9,2,0.6397,0.6342
+cc770ced-7521-598c-8ee1-141db02041e4,how while loop,150,30,1,0.6397,0.6397
+76d99f93-8ece-5aea-958e-46b326e4d234,the second matrix,72,15,1,0.6397,0.6397
+a2189e16-db12-51b1-97f5-603806127466,gradient descents,94,20,3,0.6396,0.6336
+66e1052d-7895-5ef7-8d7f-15f73a1e576f,logistic regression,167,32,17,0.6396,0.6147
+027d7da3-2df5-505e-a8ca-228fc864d506,mathematically the slope,277,54,1,0.6396,0.6396
+39a75191-3838-5c1c-acf8-2d1f6a41edcc,teaching neural networks,231,44,1,0.6396,0.6396
+e5b7e317-1024-5581-a01f-4d0c83dd577b,an octave function,154,30,1,0.6394,0.6394
+e146827b-18a5-5b16-9e36-0b57c157e595,randomly initialize,419,78,1,0.6394,0.6394
+0739d751-ddc9-50fb-b3d8-841a912d8888,learn about machine,0,1,1,0.6393,0.6393
+0c725509-594b-5b01-81ed-5226c6ebe370,advanced optimization concepts,197,37,1,0.6392,0.6392
+979052b5-01b3-5d37-99f5-7413cc0c8748,is supervised learning,5,3,1,0.6392,0.6392
+5b8565fc-5efe-5b19-8aeb-c26550c68022,vectorizing,159,31,1,0.6392,0.6392
+fadd0869-c490-546f-a543-9e1b0365b3c2,learning rate alpha,102,21,1,0.6391,0.6391
+236f44f6-9878-5903-993d-ec88d1eb73fa,clustering is,13,4,1,0.639,0.639
+1c8cb94e-7dfa-56f9-87d2-215bb7c52d61,elbow method does,425,79,1,0.6389,0.6389
+f8823b09-9dd6-59b9-9ced-e643b5786141,random initialization is,284,55,1,0.6388,0.6388
+91ce2d47-aceb-5e9d-bf34-1baced1098bb,function called square,153,30,1,0.6386,0.6386
+3685769e-bfa7-5448-8be6-93b6d6c3bbfe,terminology in neural,234,45,1,0.6386,0.6386
+f6961257-e2bf-599c-9978-808a0d81de6c,your learning algorithms,550,101,3,0.6386,0.61
+56131b50-3b5c-5543-b9da-507080d51f7a,not yet rated,538,98,1,0.6385,0.6385
+ae7cf2cd-6a50-5656-9878-d81fe5e7d3e0,pedestrian detection application,587,108,1,0.6385,0.6385
+2fc7ffa5-0443-558e-945b-944c3341884f,detecting things,586,108,1,0.6382,0.6382
+1da283f6-dba7-5938-a23a-ad9b3a63dad5,backpropagation calculation,269,52,1,0.6381,0.6381
+caa1e328-58ed-5c43-91a2-bb0d7b5e6170,like shrinking sigma,506,93,1,0.638,0.638
+4d2eb035-ea92-5e9c-9151-4598da1da12c,on spam classification,332,65,1,0.638,0.638
+bff322e5-9c47-5b2c-9c19-de26e145f72a,so matrix multiplication,77,16,1,0.638,0.638
+d88e4a33-08ed-5fb2-8121-c1d68228a0b8,feature vector so,389,73,1,0.6379,0.6379
+f63f4044-d251-5609-ba6c-c8077dfeac82,gaussian probability density,471,88,1,0.6379,0.6379
+1101c722-7f3b-56c3-bd63-9834155420b2,will delve deeper,482,89,1,0.6379,0.6379
+11e12aca-3899-527c-8ae0-c532d1cf0741,randomly initialized,284,55,1,0.6378,0.6378
+fd4a96f5-9b09-5946-9093-bc77a80b1405,skewed classes so,349,67,1,0.6378,0.6378
+cd933432-bb95-5d2a-b710-dfb075432adb,your spam classifier,334,65,1,0.6378,0.6378
+e69d2023-c7ba-55f0-a927-777cfcce8d4b,machine learning problems,4,2,2,0.6377,0.622
+37bd1a34-ff38-5e66-9459-d6ec0747c119,second column so,134,27,1,0.6377,0.6377
+db693ebe-3a15-5533-b2d8-301eb0218fb4,choosing features,500,92,1,0.6376,0.6376
+1c95eed1-a2d3-5637-b9ce-1dd5e8477fb1,on background removal,608,110,1,0.6376,0.6376
+d14cf6a9-ee6b-5e5c-b97b-9f4404f788ec,vectors and multiply,62,13,1,0.6376,0.6376
+fd7685c2-7c72-5deb-876d-4ff5cf6a0ce7,treating anomaly detection,483,90,1,0.6375,0.6375
+b2db9204-c466-53d4-a232-6eb25f2be81c,when overfitting and,204,39,2,0.6375,0.6258
+b252656b-c551-5088-85f6-5b226bd4df34,identity matrix here,78,16,2,0.6374,0.6329
+840f9b16-4026-541b-91cb-4ffb97acc380,network learning algorithm,286,56,1,0.6374,0.6374
+4fdbfa12-77e8-5138-b5ee-45c5dd0aac52,collecting more training,297,58,1,0.6373,0.6373
+a2d16930-dff3-5d1d-a62f-2687feb9bcfa,advanced optimization,197,37,1,0.6372,0.6372
+2ab09af2-8e68-530c-8264-966638831f68,the string kernel,401,74,1,0.6372,0.6372
+5af8e6f3-1233-5e57-8ebc-1149f9bf69fd,cross validation set,306,60,4,0.6371,0.6212
+eb18b5eb-dd8a-5bce-8eb8-55b88ffd95b8,do matrix transpose,84,17,1,0.6371,0.6371
+06235e48-2ea3-5d7c-91c6-a5a5d6843573,implementing gradient descent,51,11,1,0.6371,0.6371
+44c49e02-3296-5446-90ef-f6203ed5c10b,fixes high bias,329,64,1,0.637,0.637
+eba094ff-88b6-578e-8ace-059dcdc4e42c,instead and what,490,90,1,0.637,0.637
+94974140-7427-5d80-8109-7d43501ab3e0,like logistic regression,241,46,1,0.637,0.637
+90691e97-24db-509f-bcb8-5b607f436095,complex functions like,247,47,1,0.6369,0.6369
+e445c343-60d3-55fa-857c-ba8f080d0083,estimating the parameters,473,88,1,0.6369,0.6369
+15823c9b-ad0f-5dc0-954b-7c6db2cad7cd,the optimization algorithm,195,37,1,0.6369,0.6369
+9c891986-faca-5b0c-b0d1-578e3c1ea297,unsupervised learning which,11,3,1,0.6368,0.6368
+292acbdd-fea4-5b2b-acf3-6d9641ef1dec,inverses of matrices,82,17,1,0.6367,0.6367
+defd6446-adfd-5734-98f8-4058aad07060,hypothesis representations,237,45,1,0.6366,0.6366
+f907f01b-44bf-527d-9c4f-c32dafcfa274,implement back propagation,262,51,2,0.6366,0.6015
+38f84a8c-bfd1-559b-9430-d0c5422324a2,movies in our,528,96,1,0.6366,0.6366
+c8f59239-68fc-5598-93c0-5f095ce9c3a8,learning to predict,296,58,1,0.6365,0.6365
+306f8318-0e8c-5765-8c90-e0eee41bb803,machine learning diagnostics,298,58,1,0.6365,0.6365
+56e82431-fd5f-59c8-80dd-1dd17914f249,my design matrix,111,23,1,0.6363,0.6363
+d9a652bd-e682-51f5-96f5-220a185950df,trying out gradient,103,21,1,0.6363,0.6363
+04168f10-7171-5b36-a705-86efe81c9ca9,theta and cost,109,23,1,0.6362,0.6362
+1b6ae03f-a770-5501-a8e6-3f3758155274,high training error,311,61,1,0.636,0.636
+4095c959-2188-50a1-9493-cd50cbcde086,logistic classifiers,252,48,1,0.636,0.636
+33a67dbc-b0c9-53ca-87a0-e8d8faa0a219,neural network terminology,234,45,1,0.636,0.636
+6a39a775-2a88-557a-9eb9-617dfcd27029,data would help,602,109,1,0.6359,0.6359
+1f6cdad5-b07b-5294-ba0b-d17a2501d099,character segmentation so,591,108,2,0.6358,0.6269
+ff7a69bc-b809-5de0-9fa9-cf208206cea3,move data around,130,27,1,0.6358,0.6358
+0348395f-85d6-5f56-8c03-4b6c76741cb9,classification algorithm,165,32,1,0.6357,0.6357
+fa255589-53a0-5d65-af26-673798b35bb8,optimizing theta theta,532,97,1,0.6357,0.6357
+0f794364-4040-5e13-b163-5172771fd631,map reduce approach,575,106,1,0.6356,0.6356
+469ee281-80d2-5671-8d91-10bb20e6430a,networks can learn,251,48,1,0.6356,0.6356
+fa5ce25c-efb5-5148-a889-72e7b6d94208,for computing x1,249,48,1,0.6355,0.6355
+728c7a30-8043-50d3-8f3e-c2edb7d0a633,our optimization objective,526,96,1,0.6355,0.6355
+b26f670a-59ae-5950-80fe-c0088f3b9f8c,minimize cost function,193,37,1,0.6354,0.6354
+12eeef76-e2f3-59c9-94b0-08a1dbd04dee,synthesizing data,597,109,1,0.6354,0.6354
+f790ca23-19d5-5d65-87f7-bd75a82eba0d,scale learning,575,106,1,0.6353,0.6353
+1b461f25-de70-5fe9-ba06-e423bacfd168,synthesizing additional distortions,597,109,1,0.6353,0.6353
+fc31115c-d491-5888-b3f6-fc8fc0bbbc5f,the svm optimization,395,74,1,0.6353,0.6353
+8527a589-3c13-5462-95c5-17fa83ff7be0,multiplying that matrix,61,13,1,0.6352,0.6352
+478547d7-706c-56fa-b571-c6690b75646a,scaling,95,20,2,0.6352,0.6114
+57330427-e62a-5bdb-997f-9aea2a581c11,the logistic regression,196,37,3,0.6352,0.6165
+d00903f8-0531-5c27-a903-8d6f028d2706,an average rating,545,100,1,0.6351,0.6351
+f766a4ee-db5b-58e6-9317-2657e8383586,and optimizing theta,532,97,1,0.6351,0.6351
+bf698d12-97d5-5e11-a8a0-8161751d3591,on cross validation,307,60,1,0.6351,0.6351
+c9f0cf5e-f1ab-505b-b1aa-69179f00dcc3,speaker two,15,4,1,0.6351,0.6351
+3c10760b-f47f-57f0-a652-24d60c0ce0df,use an svm,395,74,1,0.6351,0.6351
+f82582b6-1314-5e6a-ab01-30e7c94cb483,improving text detection,605,110,1,0.635,0.635
+fba587cf-2d71-5622-abda-f0001ac60fe3,my training error,322,63,1,0.635,0.635
+ec2439ad-391b-5acc-89fd-55434b7b6b24,neural network fits,291,56,1,0.635,0.635
+8b9906cb-e74e-573a-8551-514bfeb1c749,cost function and,33,8,1,0.6349,0.6349
+9509e8ff-5a24-587f-bb56-fd467b0ffe60,predicting housing prices,20,5,1,0.6349,0.6349
+582aacc7-c91c-57e7-9f96-57990f4effa3,homework going,121,25,1,0.6348,0.6348
+755c7d50-06d5-573a-be88-8fb20a63f963,result is matrix,61,13,1,0.6348,0.6348
+c0630cf0-c100-5a15-8771-7326f499bdda,with linear kernel,403,74,1,0.6348,0.6348
+c5f2d312-158d-5a0d-b702-d95cabfe5531,use for loop,150,30,1,0.6347,0.6347
+a447a496-87b8-5b6c-b108-1721b8081e10,using neural network,251,48,3,0.6346,0.6127
+68d3754c-fc34-5931-9cba-47105af2b5a7,speaker one,15,4,1,0.6345,0.6345
+a4c71ad8-9fb0-5d8d-b7e6-3e4835e4c46b,two speaker,15,4,1,0.6345,0.6345
+8274739c-c18b-5d0c-bec0-d8cc6561cde9,called linear regression,23,5,1,0.6344,0.6344
+9e016f96-c43b-505c-b7df-f8529dd0725c,for advanced optimization,197,37,1,0.6344,0.6344
+c2a3e4b4-adb6-5420-a7ec-ed08de7a0b4b,this vector fourteen,67,14,1,0.6344,0.6344
+3e028e42-72f6-54c6-8123-52d804711380,the support vector,359,69,11,0.6343,0.6116
+9de081cf-c0b9-5567-9f66-7f279b877c3b,your optimization objective,526,96,1,0.6343,0.6343
+363fa04e-fdd9-5a87-869e-56fcd876cec0,quadratic features,224,43,1,0.6342,0.6342
+5274cb88-6445-5a75-81ab-510fab807ed8,training set size,322,63,1,0.6341,0.6341
+2592ad41-3c79-596b-a81f-eec017d47942,that column vector,135,27,1,0.634,0.634
+65a1f063-fff9-51f1-9c97-f099f1555d73,about linear algebra,80,16,2,0.6339,0.613
+2c8f9e3c-e245-5e13-878d-6799b1681da3,cost function in,27,6,2,0.6338,0.6221
+056eb62c-36dd-5ed7-a7cb-118a1ae42969,times this matrix,61,13,1,0.6338,0.6338
+bf0189b5-4095-5187-9b7b-b6cde2703f13,build pedestrian detection,587,108,1,0.6337,0.6337
+0c1537be-7a20-5860-a65a-fe3bf872225e,matrix flipup,143,28,1,0.6337,0.6337
+65410700-c59f-55c2-b700-13f0885b5fc8,my hypothesis parameters,174,34,1,0.6337,0.6337
+7a823089-03f4-5a59-a550-a71b61950d03,parameter vector theta,304,60,7,0.6337,0.6106
+2d09e377-2c7e-5cef-9bc5-75420750c740,for loop for,150,30,1,0.6336,0.6336
+d071bddf-cce3-5afa-9151-602592fd1092,classification problems,164,32,1,0.6335,0.6335
+67f1292e-9fe4-5d8f-ab57-60e34f2d4ec6,training data or,297,58,1,0.6335,0.6335
+886aa030-73d7-5332-a0bd-75a2bc38c426,error metrics,344,67,1,0.6334,0.6334
+44554082-4589-5f24-8eb4-cc4f1aa4f198,large margin proof,377,71,1,0.6334,0.6334
+3037478c-00fc-500b-a637-a9e76543e25d,say thank you,613,111,1,0.6334,0.6334
+907d64e0-50d7-54f1-9ba2-2c1bab05ae05,this audio processing,16,4,1,0.6334,0.6334
+97ffce94-2e38-544f-bfb7-ac75aa0d785a,too small gradient,47,10,2,0.6334,0.6219
+b44c406b-5962-5e8c-affd-8102178119dc,idea of vectorization,157,31,1,0.6333,0.6333
+d3cdfa38-4faa-51f6-92de-d22cce2a3aa4,why computer vision,225,43,1,0.6333,0.6333
+275298a6-8808-5985-880a-9dbcd93f8f82,developing machine learning,296,58,1,0.6332,0.6332
+6fdce68d-d971-5bf4-87b6-e795888fe8b0,the gradient objective,194,37,1,0.6332,0.6332
+094451f9-81d2-5829-b65e-46261a52faba,for gradient descent,91,19,2,0.6331,0.6229
+767b24b9-7b1c-5373-8a70-febc137822b4,of anomaly detection,468,87,1,0.6331,0.6331
+e5f35bf0-88d2-5a16-b3d1-a306346da252,optimizing theta,532,97,1,0.6331,0.6331
+e6a98e97-6bf3-58b7-afd8-9b2b60af7489,you randomly initialize,419,78,1,0.6331,0.6331
+b9097a4a-29b9-5b04-949d-16f04d815757,about linear regression,104,22,1,0.633,0.633
+bd43f721-4683-5516-9fb9-97513f4a2159,matrix times identity,79,16,1,0.633,0.633
+6d77f286-f2dd-565d-82e1-bdc3277728e3,predicted click through,572,105,1,0.6329,0.6329
+9fb96ce4-64d7-5425-9238-c4c33f9232c9,the cpu load,503,93,1,0.6329,0.6329
+1cb64985-22fc-5c46-93ab-a6caf01d4046,classification using regression,198,38,2,0.6328,0.6324
+6ff09683-37ed-5acd-b825-a0367b5c5706,multiclass classification in,253,49,1,0.6328,0.6328
+ed9077b4-2ba9-5f07-8cff-f1d44cb5ad2e,regression problem,6,3,2,0.6328,0.6144
+48bc6b46-2281-528a-8e41-a42728405c78,the binary classification,165,32,1,0.6327,0.6327
+85d9c3d0-d4e5-556e-8887-5a8c75e9c7cb,gradient descent and,91,19,3,0.6326,0.6136
+e7ea5c02-8c3e-5a0b-bfcc-8cb4a5d74a1e,phones learning to,572,105,1,0.6326,0.6326
+b358fd08-2c30-53cc-8633-5f964932081d,2d data,433,80,1,0.6325,0.6325
+df405c65-9889-5dcb-9c52-a26303b51f26,clustering algorithm,408,76,3,0.6325,0.6067
+22315f5d-c1f6-5f76-aaf7-a273d7f1547a,decisions boundary,177,34,1,0.6325,0.6325
+b820fb50-d942-519c-8192-22e895f43e07,computes delta,270,52,1,0.6324,0.6324
+5b0b43d2-c376-53a8-9a72-f68dc7c86d58,higher autopolynomial features,178,34,1,0.6324,0.6324
+1bf5fe3c-0832-5d0e-8bcf-c4901805b5c6,spam classification,334,65,1,0.6324,0.6324
+51b30f3d-5783-5b77-9a9f-2122229ad134,learning algorithm fits,303,60,1,0.6323,0.6323
+c37d4214-6d08-548f-a097-b01ff84ec5a4,optimization objective,415,77,2,0.6323,0.6309
+f0beafdf-a4fe-5562-af7b-3d449bf3c9c8,logistic regression initializing,282,55,1,0.6322,0.6322
+8b87117f-a589-5ff4-b9a3-5db8c7a49814,map reduce idea,576,106,1,0.632,0.632
+71514b5f-380f-5c60-8ce3-078822120d66,parameters cost function,33,8,1,0.632,0.632
+2cfef61c-b25c-5b79-98bb-8258341ade5f,with large data,548,101,1,0.632,0.632
+af47a5fe-8874-523c-aee7-6cd85415cade,computer vision problem,225,43,1,0.6319,0.6319
+843724de-1987-5c56-94cf-57ec2b31fc8a,learn non linear,244,47,1,0.6319,0.6319
+2e711881-2966-5682-b3b4-27078cd5dc68,of quadratic features,224,43,1,0.6319,0.6319
+10ed97d5-80c5-5c33-81bd-db80c5fe99c4,to do multiclass,253,49,1,0.6319,0.6319
+93054702-ea21-51ed-8826-0481edefa431,using linear regression,166,32,1,0.6319,0.6319
+8871dacd-05af-536c-a59d-1603fc25aca1,computing the x1,249,48,1,0.6318,0.6318
+f112f284-008c-513a-aa88-3e758d2c5968,regression with regularization,221,42,1,0.6318,0.6318
+a562b7db-7e0e-5b18-9077-ca52ad0c49a9,computing x1,249,48,1,0.6317,0.6317
+f5e95425-03df-519d-85c0-966284529981,have learning algorithm,351,68,3,0.6317,0.6126
+1d3cd61f-46bd-5785-93b8-cd5c1fe00ec0,perform photo ocr,583,107,1,0.6317,0.6317
+3dd0d6fb-5ecc-5965-9b9f-e04efd948345,learning curve,565,104,1,0.6316,0.6316
+83e537b9-cb51-5020-a60b-db9501939a66,sophisticated optimization algorithms,191,37,1,0.6316,0.6316
+8d6f6004-f7e7-5e91-9969-d1add8d86311,having pipeline like,585,107,1,0.6315,0.6315
+acd847d4-9386-5fd7-a011-a3488ee9c2ce,we develop classification,165,32,1,0.6315,0.6315
+23f99770-c110-5c92-81de-cf1ca8072f33,my optimization algorithm,194,37,1,0.6314,0.6314
+eb5c63b1-a7a7-52e5-b230-bfb78fe509bc,computing the inverse,112,23,1,0.6313,0.6313
+e5a93a29-6d82-5f98-b6ba-8f1819487a2b,taking the matrix,73,15,1,0.6313,0.6313
+2c95e473-e139-5332-bbe4-78fd50fd6b9a,this algorithm and,482,89,1,0.6313,0.6313
+2274352c-e250-5853-b214-500ed8e13745,application called photo,582,107,1,0.6312,0.6312
+fd2b5592-a6bd-5818-9887-7a193debf85b,check your gradient,101,21,1,0.6312,0.6312
+a093ad0a-b0dc-51f1-8907-ed7bb85d5d5b,filtering the algorithm,529,97,1,0.6312,0.6312
+ca149cf0-5ebc-53a4-ace0-8d55330ad0d6,having error metrics,344,67,1,0.6312,0.6312
+da8568a4-27f6-52eb-9b25-7a5d155004d2,the optimization problem,364,70,2,0.6312,0.6094
+a90ad6a7-d89f-5d13-9a47-773101f2a206,the polynomial kernel,400,74,1,0.6312,0.6312
+f07cf81b-26b3-58ad-892f-c6c42ed1cd80,anomalous engines as,484,90,2,0.631,0.6032
+abcf8e20-89f4-5116-a1a9-dd020ae5533a,voices maybe speaker,15,4,1,0.631,0.631
+690becce-afdb-5005-bad4-e6375578781d,large margin separator,378,71,1,0.6309,0.6309
+33aeb212-3ffa-525a-9c0b-dcae7e347834,logistic regression different,188,36,1,0.6309,0.6309
+9a6618dc-4b61-5e23-b690-b149693ee499,of learning algorithms,11,3,1,0.6309,0.6309
+b04e599a-7086-534f-bdb7-7bd28920b487,optimization algorithms,191,37,2,0.6309,0.6203
+973f1784-c076-51a3-93f6-09731ec1e218,regression without regularization,212,41,1,0.6309,0.6309
+a0cdbffc-35ef-5bb1-9e34-9f4fa885f745,vector addition,62,13,1,0.6309,0.6309
+1eb96448-09ec-5c78-835e-af01312d744f,create neural network,285,55,1,0.6307,0.6307
+57640308-39fc-5882-a956-53eb0254732b,fit quadratic model,105,22,1,0.6307,0.6307
+c4afa12c-c6a5-52cf-9b09-5e4f6c06d793,maybe gradient descent,101,21,1,0.6307,0.6307
+f049505b-a685-532e-b0e7-bd636b7ec375,multiplication is associative,77,16,1,0.6307,0.6307
+ea375861-4da8-5076-8f11-fb8705c7bc3f,learning algorithms are,3,2,2,0.6306,0.6219
+41443ab1-6c8d-5e7b-b9a5-d579e3bda6c5,overfitting,203,39,3,0.6306,0.6214
+33a8aef5-d279-5f4f-9b52-4655be859cf1,over fitting comes,203,39,1,0.6305,0.6305
+3e103eda-109a-5df1-89ae-808d078e7820,the derivative is,45,10,1,0.6305,0.6305
+04701666-4cfa-51a1-8d17-fe3784eaa318,collecting the data,600,109,1,0.6303,0.6303
+52274928-400a-5d8c-8586-b1c7a1e526a9,about support vector,363,70,2,0.6302,0.6033
+4bf7857c-feec-5743-87d9-77c25d219f52,algorithms in octave,123,26,2,0.6302,0.6199
+dee1ff8e-5008-5a90-a33e-10fd67b269d8,about large margin,366,70,1,0.6301,0.6301
+39d8dc9e-c2c7-5d3e-b10d-d9a8d017ae46,content based recommendations,521,96,1,0.6301,0.6301
+17cc1ba2-935d-5e96-b5d9-094c6d1cb7bf,maybe speaker one,15,4,1,0.6301,0.6301
+c3803120-bad3-535c-95ba-5e26e79a9de3,3d to 2d,432,80,1,0.63,0.63
+85d1a4b9-9ec5-55f4-959e-59d1ec610e98,do error analysis,342,66,1,0.63,0.63
+3eea6be2-e70d-5813-942b-6f48d1d2e600,get learning algorithm,350,68,1,0.63,0.63
+3f8c16b2-3e7a-55e8-9ff3-14fbda973915,the quadratic features,224,43,1,0.63,0.63
+841a9d51-d5ab-5aaf-a0ee-79e541a50835,think overfitting is,205,39,1,0.6299,0.6299
+983ccbf3-2ab3-5dbd-9d49-7e9813aeeae0,column vector 10,135,27,1,0.6298,0.6298
+d81e1ffe-e5e3-5cc7-a8b6-da8fb07fcdec,tumor is malignant,7,3,2,0.6298,0.623
+c176d1b5-f4de-581a-80d3-bac372c989de,bias or variance,310,61,1,0.6297,0.6297
+0729c604-d914-5afa-84e5-bc989e9c1c03,finding 2d plane,440,82,1,0.6297,0.6297
+57993985-ff57-565d-8cf6-6c3dbc3ae7dd,optimization function,193,37,1,0.6297,0.6297
+58b8a850-6427-5d87-a6ba-235fe60cb5da,matrix multiplications transposes,85,17,1,0.6296,0.6296
+c2bf8b3a-0e6a-52bf-9900-d3b848543705,called logistic regression,167,32,1,0.6295,0.6295
+8db28205-c623-5008-a96d-6d9ee56afc1e,ceiling analysis before,609,110,1,0.6295,0.6295
+d3df562f-5b20-5955-a387-35c642a8cae8,algorithms conjugate,192,37,1,0.6294,0.6294
+e5f839f7-0489-5ec6-b372-d48e7c78b2a3,audio processing,16,4,1,0.6294,0.6294
+e0f2d59c-4560-511d-9348-7742939545e9,computer vision,225,43,1,0.6294,0.6294
+926c9bb8-25ac-536a-81c4-8c8fb549540e,feature vector with,389,73,1,0.6294,0.6294
+753be0ad-1bed-5e28-8b00-eb8b426ac3fe,speed up learning,459,86,1,0.6294,0.6294
+68b6eeb1-b7ad-543e-8eef-de285100db51,to compute derivative,279,54,1,0.6294,0.6294
+906215ec-ebe5-5462-8ef9-e28d856bcefe,say spam classifier,338,66,1,0.6292,0.6292
+a6ced4b6-901b-5f9d-bff2-27023eb6dc88,initialize my cluster,419,78,1,0.6291,0.6291
+b180777f-87c4-5770-87b9-263c31724bd9,this column vector,135,27,1,0.6291,0.6291
+e2e5a604-fcb2-5802-9c66-e6ffd77f9b53,this homework going,121,25,1,0.6291,0.6291
+695931f9-dcb5-5a29-9f88-effbeec94773,descent for logistic,189,36,1,0.6289,0.6289
+974b2721-9010-59f6-a707-b1d5fd8f79e2,if equals break,151,30,1,0.6289,0.6289
+062ea57c-4090-5f30-b5b9-5fa4abae2764,our collaborative filtering,543,100,1,0.6289,0.6289
+6682dd06-1cf2-53b5-b2c3-8df95cf05119,having gaussian distributions,511,94,2,0.6288,0.5999
+2b2a66a4-161a-531b-88d4-915baff9e90e,octave syntax,124,26,1,0.6288,0.6288
+c6327253-a3e6-5986-ae81-89a91c9bdcc7,understand linear regression,221,42,1,0.6288,0.6288
+4a9e276d-5a06-592f-b34c-c1be7086b802,data and matrices,144,28,1,0.6287,0.6287
+040afac8-5a7f-5135-9d1b-956e0e6a1259,evaluate learned hypothesis,299,59,1,0.6287,0.6287
+49512dc5-27fb-56de-8856-f7d673f4024c,logistic regression there,189,36,1,0.6287,0.6287
+04ee32e8-0784-5095-a000-10d3a191a263,neural network happens,291,56,1,0.6287,0.6287
+02f7aa4d-9813-56af-9d1b-afeed0430293,network can compute,248,48,1,0.6286,0.6286
+45cb26f5-9e59-576a-ac67-50e7f5c508db,anomalous engines,484,90,2,0.6285,0.6026
+c01bb0fc-8fcd-5beb-b2e4-d8899d056529,layers are computing,243,46,1,0.6285,0.6285
+d3bfec06-7388-5152-8379-1cf2805440f8,the who variable,132,27,1,0.6285,0.6285
+bc0dbfe1-2ac6-5e5b-9b9a-2cedded495f2,elbow method then,425,79,1,0.6284,0.6284
+9e732d40-456d-5e61-85cd-2e222e7f1fc8,shrink the variance,506,93,1,0.6284,0.6284
+2bb38b8a-1f37-5ef7-bbd9-0d97abeb1cdd,very skewed classes,349,67,1,0.6284,0.6284
+12a29aa8-d40d-5e1f-b321-b0c5c155081e,mu then vectorized,479,89,1,0.6283,0.6283
+87500bad-947b-5f1d-9cc7-b8a04119bbd0,synthesizing examples,597,109,1,0.6283,0.6283
+64f2e425-3892-5e74-95de-935ff2af9b94,save the variable,133,27,1,0.6282,0.6282
+c273b34d-1c64-5de7-853e-b5f694477162,getting learning algorithms,331,64,1,0.6281,0.6281
+57ea31d7-223a-5336-9fbd-485a4d92a6a5,hypothesis representation,169,33,2,0.6281,0.6022
+7e6dc06d-f41a-5712-945c-d33e9a68955a,vectorize implementation of,449,83,1,0.6281,0.6281
+4ad11c1d-b814-52dd-a1e5-c140424a4d23,just batch gradient,552,102,1,0.628,0.628
+dd5f0146-ccc4-5bb7-8f8b-286c34707e3f,linear kernel,396,74,2,0.628,0.6021
+33786fb7-30c7-5972-96b0-e0cba7483472,optimization,195,37,3,0.628,0.6058
+57e6a3c5-adac-523d-aa08-5a5ce724dd20,using neural,293,57,1,0.628,0.628
+de1b4929-eb17-5753-bec0-91a36dc98692,vectors by scalars,62,13,1,0.628,0.628
+6f97467f-0ff1-597d-8e99-004408631248,algorithm for fitting,255,50,1,0.6279,0.6279
+24ff66eb-6396-502a-a14c-76433953ee73,logistic function are,168,33,1,0.6279,0.6279
+c35bf057-4cb4-5501-a60b-69bd95f70bd2,square projection,450,83,1,0.6279,0.6279
+f4959434-e1a5-513e-a8b1-a94b47065390,conjugate gradient bfgs,191,37,2,0.6278,0.6268
+0efe78a0-37f4-588d-96ca-88c40da10112,error cost function,27,6,1,0.6278,0.6278
+f66f04b4-2738-5c23-9fca-c957d599d72a,parameter sigma squared,383,72,1,0.6277,0.6277
+fa918147-358a-58da-8529-b78c539ee398,prototyping language,123,26,1,0.6277,0.6277
+3b9e1159-9eb7-5605-938c-d1266bf2dc2c,save the data,133,27,1,0.6277,0.6277
+dfaa86ca-b701-53ae-859f-bf7cc4d813ff,the regularization objective,210,40,1,0.6277,0.6277
+484709d8-1c88-5870-a794-ef2daf97ac66,vector inner products,369,71,2,0.6277,0.6109
+cbb8ac5b-9f30-50ad-8477-6197a582f54b,more sophisticated optimization,191,37,1,0.6276,0.6276
+a2076acf-b537-510a-a82e-e76e86dbe2cd,parameter estimation problem,472,88,2,0.6276,0.6094
+1ed34560-0631-5266-9236-49a56a99b948,chaining of commands,149,29,1,0.6275,0.6275
+3036492d-0d6f-54a2-9b71-7c88b0ed0eef,have three classifiers,200,38,1,0.6275,0.6275
+9555c724-c1b9-5005-b54c-fd4df5a94435,learning rate something,564,104,1,0.6275,0.6275
+d031f10c-6dc9-5036-93e3-f6f15cdabb6a,called regression problem,6,3,1,0.6274,0.6274
+6413d38a-5e56-58ea-b2ba-a14ee93fb3cb,error analysis is,342,66,1,0.6274,0.6274
+c86d0df3-f449-5e10-9ae9-6b9f83a8465c,into feature vector,389,73,1,0.6274,0.6274
+da99fd88-e6af-56f0-a966-9a9ab8365fa5,regularization can help,219,42,2,0.6274,0.6102
+00310f1c-0f24-5934-a06c-e7c50d1d3b3c,thus amplify one,597,109,1,0.6274,0.6274
+af62029b-3d96-53dc-8624-6c7c7a748734,vector inner product,371,71,1,0.6274,0.6274
+937228ae-8eb9-577b-8a87-8952f4c1bca1,data labeling is,601,109,1,0.6273,0.6273
+ef7655b0-cd53-5308-b885-04181fbac2f9,polynomial kernel actually,400,74,1,0.6273,0.6273
+06882bac-0c59-594a-9255-3cd11a81d9a1,polynomial regression,222,42,1,0.6273,0.6273
+d9b689a9-261c-59a5-8921-a94d17cfefa3,type save hello,133,27,1,0.6271,0.6271
+afb2aebc-258c-5319-bd70-6c4f0b6e8f97,the normal equation,108,23,2,0.627,0.5932
+d62bfcbb-7cb4-5dfe-8467-1bf2a945c19d,explained gradient descent,51,11,1,0.6269,0.6269
+c5f1a2c9-cf06-5835-9e2a-529c7782a0c9,set cross validation,306,60,1,0.6269,0.6269
+53228b60-6af8-54e9-8d21-35ad46e46790,shirt sizes or,427,79,1,0.6269,0.6269
+5bad2cde-168f-5995-88d7-4ddbfc1de845,autonomous driving there,295,57,1,0.6268,0.6268
+08327486-c290-578b-834f-23ec6e09c053,developing recommender system,519,95,1,0.6268,0.6268
+cdaf33c6-b1e8-56fe-98e8-f0692be30d77,function and octave,154,30,2,0.6268,0.6259
+f2fdd276-41e9-56e7-adce-d74937e24140,using gradient descent,113,23,2,0.6268,0.6107
+3a9586b5-bc33-5f61-879a-abe75e8a020c,algorithm like gradient,54,11,1,0.6267,0.6267
+50f6aac4-e3c6-5e8c-bfa3-d4cc1913ab18,anomaly detection so,499,92,1,0.6267,0.6267
+f809743d-ca3d-5246-8eca-d426b32d17cb,choosing features is,500,92,1,0.6267,0.6267
+9dc0febe-d0c2-5093-9313-0ef597364e48,generates matrix one,127,26,1,0.6267,0.6267
+d6e3754e-8305-520e-bd85-79cbb4bdf1cf,maybe x100 squared,224,43,1,0.6267,0.6267
+7726981f-c981-5ee5-ad8e-d9f9bc8787d4,regularized optimization,209,40,1,0.6266,0.6266
+ddf59907-3ef9-5d47-916d-ee6dcd2cef72,by one vector,68,14,1,0.6265,0.6265
+e41749df-fcf8-5476-99f8-b09a8af74e22,using supervised learning,332,65,2,0.6265,0.624
+73f1a226-7190-59f8-8847-fb7fc8ae22b3,reason teaching neural,231,44,1,0.6264,0.6264
+1df6b60d-99d5-5f41-8c76-842380e79a66,anomalous engines and,484,90,1,0.6263,0.6263
+5091c8bb-beb4-56b4-b5cb-b32d4ce8ea91,learning algorithms than,222,42,1,0.6263,0.6263
+f770347a-1ad3-5aa9-b2ee-ddacda3df54a,my malignant tumors,8,3,1,0.6263,0.6263
+b22e2b1d-edb6-564b-9548-b609a928c9a1,the parameter vector,373,71,6,0.6263,0.6135
+bba30d0e-d013-5274-aa65-e1f14a01f803,can randomly initialize,420,78,1,0.6262,0.6262
+9fcaa58b-fa5c-5bd9-bc09-837aede931c6,means clustering,408,76,2,0.6262,0.6026
+36e68844-0727-5604-afad-9ccd5f1ec8f3,you move data,130,27,1,0.6262,0.6262
+f0e9ba92-0f02-5d4c-bd0e-5dad95a82c8a,kernel gaussian,397,74,2,0.626,0.5991
+0a08f071-137d-5794-b39f-60058aebd77f,algorithm more data,351,68,1,0.6259,0.6259
+944d92b1-9528-51e8-82b2-fce950e0317d,clustering algorithm here,408,76,1,0.6259,0.6259
+3f2cf702-1cfb-5bad-8b48-e07bccf35d1d,reasoning,368,70,1,0.6259,0.6259
+c593da40-871f-5dce-99ac-24b882b9d95e,multiclass classification,253,49,1,0.6258,0.6258
+729a8b10-a10a-54fe-b3ea-45f3ca60dcd5,training neural network,286,56,1,0.6258,0.6258
+2d46768c-5a09-51d4-b7d7-979de232fc64,gradient descent rule,188,36,2,0.6257,0.6171
+fac915db-4ff2-50f5-a242-99e95b6c6e3a,commands or comma,149,29,1,0.6256,0.6256
+55b633f9-607c-5771-b5ee-14bab5d2232e,element wise inverse,139,28,1,0.6256,0.6256
+f0e233c4-ddd6-5a13-998b-6b446d4f81e4,probability is,170,33,1,0.6256,0.6256
+343d4bd9-ba19-5c9d-975f-a3dbdd7fe241,network to compute,245,47,2,0.6255,0.6141
+43970160-0ea2-51a6-a922-16eef513ddce,use learning algorithm,1,2,2,0.6255,0.606
+5b1741f6-de61-54e5-96a4-32ff04c6fe5a,running stochastic gradient,556,102,1,0.6254,0.6254
+f78156e3-cd14-5c02-bbb4-f3bb13d96bcc,user learning,573,105,1,0.6254,0.6254
+260ec64b-a60b-577c-b15d-800f54b5d1e0,learning using,123,26,1,0.6253,0.6253
+a8c0c752-1411-5422-b82f-1a9c1426ae42,this matrix flipup,143,28,1,0.6253,0.6253
+9b761cd7-fde8-5da8-8c18-1cd961421410,vector multiplication,70,14,1,0.6253,0.6253
+f9402102-a637-5eed-aeb8-7f3dd6ad1657,we call overfitting,203,39,1,0.6253,0.6253
+fe313d85-196f-5a85-b68e-516fdac5234a,column the matrix,73,15,1,0.6252,0.6252
+1fe8a274-a318-598c-8da0-420b41c4dd65,how gradient descent,51,11,1,0.6252,0.6252
+03c67360-4f55-5ed3-92ae-676bd2bd3516,pipeline of machine,585,107,1,0.6252,0.6252
+18cdf16c-a6af-55f4-a739-9f666aaebe47,three classifiers,200,38,1,0.6252,0.6252
+643ab915-0c96-5bf8-abbc-25569f4c61a3,inverse is,83,17,1,0.6251,0.6251
+33fac853-fbef-5f3b-b9e3-097e36d58374,regression classifier superscript,200,38,1,0.625,0.625
+88a83d15-0046-57c3-b04f-548aaee17516,and special matrices,80,16,1,0.6249,0.6249
+23903c7b-c7cc-5402-b53c-ea443c3b5a82,learning algorithm on,573,105,1,0.6248,0.6248
+c8590a1a-882e-53aa-998b-39035ebad02b,human learning,3,2,1,0.6247,0.6247
+19f03f5e-3e46-57ea-ac20-bcdcb1cad92a,some component,610,110,1,0.6247,0.6247
+d5dc5409-b809-59b7-964f-2f8357bb8945,to construct matrices,136,27,1,0.6247,0.6247
+e82ecb46-58b8-5d34-bd71-44c17eaf8e36,versus supervised learning,493,91,1,0.6247,0.6247
+f4171ee2-752f-5863-925d-93ceb4461048,code in octave,124,26,1,0.6246,0.6246
+bb9b5ddb-8129-5bdf-ba1c-94256d3df6ca,normalizing each movie,545,100,1,0.6246,0.6246
+6483ae97-437f-5ba4-8ce3-fabbb3d1977a,correct cost function,155,30,1,0.6245,0.6245
+ea2d984b-be93-5adb-89be-0890b221eb61,cost functions,27,6,2,0.6245,0.6072
+12b61e62-cd19-574f-9c5e-a0884996380f,of polynomial regression,222,42,1,0.6245,0.6245
+2ad375fc-adc8-5d1d-93f6-ab8b9784b38e,assumptions,352,68,1,0.6244,0.6244
+7bd528e0-0e68-504e-9355-0adcf5f50820,learn complex nonlinear,227,43,1,0.6244,0.6244
+60d10197-64c1-5021-9a11-57e493caaa30,origins of neural,228,44,1,0.6244,0.6244
+ab033450-d58e-52f1-8f41-4a756a4a71ef,1d sliding windows,592,108,1,0.6243,0.6243
+e2a86d65-cbf2-58e4-8ee5-d70c1c2f0ab0,an output layer,243,46,1,0.6243,0.6243
+45032d9f-ab4b-59d8-a3f7-662c76e92b3e,gaussian distribution,471,88,4,0.6243,0.5908
+3e3f5121-b06f-5af8-bd13-c2b994bceae8,having computer learn,3,2,1,0.6243,0.6243
+7445dc7e-e62d-5bfd-9419-a11deef276aa,my average training,322,63,1,0.6243,0.6243
+62d7d8bd-e1c3-5a96-a501-a71c57fc30dc,algorithms to big,550,101,1,0.6242,0.6242
+9acb873f-eb69-57d9-b47d-bdabb09f7e8d,spam classifier,334,65,2,0.6242,0.6215
+794c65cb-0b4d-5329-83a7-a82fb309afdc,in local optima,421,78,1,0.6241,0.6241
+f5138e47-719f-5299-ad16-04741d22701f,complicate programming exercises,613,111,1,0.624,0.624
+d609ed93-6412-519b-81c5-f25fa1a1ffb8,function in octave,152,30,1,0.6239,0.6239
+c1c3a2b4-86b6-5ae5-ab89-8b3b711be4bf,learning algorithm predicted,346,67,1,0.6239,0.6239
+b2afd8e2-d3a3-5d86-9b8a-17427d1ef87f,machine learning terminology,4,2,1,0.6239,0.6239
+3f24441d-c609-5599-b524-a81d354848e8,this machine learning,611,111,1,0.6239,0.6239
+67f8cf98-8165-5a6c-8feb-8658f03fedd3,error analysis on,342,66,1,0.6238,0.6238
+f54422d1-a866-50e1-bd98-a08f3c7bee4b,the vectorize implementation,449,83,1,0.6237,0.6237
+94634a73-9abd-5e81-8bab-b8ee5a1646fe,black decision boundary,365,70,1,0.6236,0.6236
+133af6a9-c2de-5b48-90f6-0ac4fb235ef0,regression and kernels,392,73,1,0.6236,0.6236
+0a7c61a9-9709-5c02-aed5-e022c7468232,data labeling,601,109,1,0.6235,0.6235
+d579ff86-5fe1-563b-8802-128594d50277,get logistic regression,176,34,2,0.6235,0.6094
+2a5c2eb3-f369-51e0-b495-ee7fec8b0789,movie sum over,535,98,1,0.6235,0.6235
+44ff5aeb-50e2-5dc2-9fe8-2a588e103823,regression for classification,166,32,1,0.6235,0.6235
+f27feeed-f291-5602-9f0c-9c7baf9c71ca,your anomaly detection,500,92,1,0.6235,0.6235
+5bdcf79d-5519-5cd4-8e70-eca77e62cad5,gradient descent work,94,20,1,0.6233,0.6233
+b7ec8115-402a-5a33-a34a-5bbe31afd963,matrix flipup eye,143,28,1,0.6233,0.6233
+50500fd4-8acb-535c-ac01-9c5b6edbc615,that optimization objective,415,77,1,0.6233,0.6233
+67d7d43f-9344-5d47-8f62-68aef78cfd15,the classifier think,200,38,1,0.6233,0.6233
+354b39e7-f035-557e-bb1e-a77d0ca11e20,polynomial kernel,400,74,1,0.6232,0.6232
+b89d56d9-db37-51a3-95ca-0d66f2da61b8,the second column,134,27,1,0.6232,0.6232
+d98a7ad1-6fca-5d1d-bbd9-df34f4a513ba,about an algorithm,9,3,3,0.6231,0.5986
+d7868bdb-3701-54fb-974d-63a20bcd1c96,my means clustering,413,76,1,0.6231,0.6231
+dd9eb7ba-61ee-5548-94d9-ae6105d760da,reduction from 2d,444,83,1,0.6231,0.6231
+58636720-8e42-5c92-bc9c-8ff47da054bb,cost function calculus,109,23,1,0.623,0.623
+368b580c-41f3-5485-ab3b-089e2d1106cc,more complex features,242,46,2,0.6229,0.6127
+9c9b955e-80be-506e-8882-77e3dccfbbb5,need nonlinear hypotheses,226,43,1,0.6229,0.6229
+3619cbc9-63e3-5b6f-8938-ac2deabb5bb2,regression classifier,200,38,1,0.6229,0.6229
+5b5bbebc-2bc9-5b0a-900f-2c81708fa4ba,your quadratic model,105,22,1,0.6229,0.6229
+3170bf2b-a094-58a9-b23c-28705eaca049,applying anomaly,495,92,1,0.6228,0.6228
+47d8b566-1d1f-5d00-8cae-e199786d8a3d,put together matrices,136,27,1,0.6228,0.6228
+f621787d-397d-5ac6-865a-09f1ded14847,artificial data,594,109,3,0.6227,0.6176
+72bc31ed-449d-5adb-87d8-d07b97e93e54,learns to steer,294,57,1,0.6227,0.6227
+a5e7f5fe-59af-5382-99f6-055c48e6bd92,phone 1080p,571,105,1,0.6227,0.6227
+c933974a-0124-5797-a85e-424dcb7acb27,anomaly detection we,498,92,1,0.6226,0.6226
+799c52df-2aee-51b8-b687-07c9392e7288,back propagation think,292,56,1,0.6226,0.6226
+bc39071e-b879-5ec1-a98a-7208bd4c541f,different feature choices,107,22,1,0.6226,0.6226
+ba98349a-da2d-5cfd-a544-83bc5598ba84,negating x1,248,48,1,0.6226,0.6226
+cb4dfc52-b3a8-5b9f-8893-e3cbe24dae0f,network will compute,245,47,1,0.6226,0.6226
+41e181d1-331b-5770-9085-643c703522c6,about error analysis,344,67,1,0.6225,0.6225
+34763cf4-bdbd-5520-95be-3ef56ca4e555,hypothesis for logistic,171,33,2,0.6225,0.6205
+e8055b24-caf4-5886-b4ed-e555eaf03f4b,multiplying the matrix,73,15,1,0.6225,0.6225
+916bd482-d6e5-5a40-86ed-f8ed77430476,variance parameter sigma,472,88,1,0.6225,0.6225
+92cc70ae-f904-56cb-8c25-3224e14ed53f,another column vector,135,27,1,0.6224,0.6224
+04385f62-9207-5124-9851-32ffb3e15787,more training examples,323,63,1,0.6224,0.6224
+16eadedf-b6d2-5b85-95f3-d62458ba73c0,taking log transform,496,92,1,0.6224,0.6224
+27a7be60-c696-5f36-bcd8-2caabe0a0461,cross validation,306,60,3,0.6223,0.6129
+1a7e79e0-43dd-5e61-97b3-92a419aef4b3,do character segmentation,592,108,1,0.6222,0.6222
+4994e300-c623-57c0-ac4b-f5d524bd3589,regression,6,3,6,0.6222,0.5903
+994a37f6-eadc-5795-a144-c8c0fc134397,the output layer,240,46,2,0.6222,0.5984
+c1f0f457-0214-5ce7-ac69-04a038d23c9d,understand what gradient,44,10,1,0.6221,0.6221
+fad907da-63b7-585e-be73-6ea2ca92cae7,column vector,135,27,1,0.622,0.622
+6a133680-f97a-57c6-8acc-c7d7fcb04a29,element wise logarithm,139,28,1,0.622,0.622
+6d16c970-3d90-50e9-8a29-4273cb0eb08e,the artificial data,594,109,1,0.622,0.622
+4314655f-765a-5b1d-89e5-f83f96954c12,using three clusters,425,79,1,0.622,0.622
+64437380-acb8-5726-b9ae-7fc4c2836b2f,hypothesis function is,172,34,1,0.6219,0.6219
+b8534530-2d7d-54f5-b762-d33ec96a1002,matrix times this,74,15,1,0.6219,0.6219
+e14de655-39d2-5034-af6a-6ccffadc4260,detecting text,604,110,1,0.6218,0.6218
+88d9e471-5b3d-595c-93f3-f76d9df79aa2,minimizing this square,450,83,1,0.6218,0.6218
+116432c9-94e6-5fcd-a9ba-dad773f241bc,of artificial data,594,109,3,0.6218,0.6165
+123928ba-c72a-5a5b-aa99-55480bc8ff10,referring to vector,58,12,2,0.6218,0.606
+4ca789b0-8733-560c-a510-83d3222c369b,called row vector,90,18,1,0.6216,0.6216
+db2677d2-8196-5b60-9e5b-683a771379de,the hidden layer,235,45,1,0.6216,0.6216
+c8bd9e03-cfd0-572b-a032-196f73f3eb56,choosing what features,107,22,1,0.6215,0.6215
+f82031da-edbc-5c0f-ac61-49bfbf03f572,the average rating,544,100,2,0.6215,0.6111
+9e0cafb2-af00-5c6b-adb4-3ebda338b43f,algorithm for regularized,212,41,1,0.6214,0.6214
+e50f4485-6bb5-5899-88c8-34e35dfba558,called regression,6,3,1,0.6214,0.6214
+03c1eca0-33e4-570b-94ea-034c303833b2,teaching neural,231,44,1,0.6214,0.6214
+49390046-90c8-56e8-a88b-dd46be5bc437,insight into regularization,320,62,1,0.6213,0.6213
+5a95d00e-9784-57eb-9f5a-ba80fa98d2a2,vectorizing implementation you,449,83,1,0.6213,0.6213
+0b474e69-f00d-5057-9d71-820ecd3c8f97,having pipeline,585,107,1,0.6212,0.6212
+1352446b-3ec4-564e-8807-7e574c9d16f3,identity matrix does,79,16,1,0.6212,0.6212
+db6a743b-d871-5dcb-b200-602500150166,algorithm fits training,303,60,1,0.6211,0.6211
+63d521f3-2530-592c-ad0e-050dae36777c,optimization algorithm,195,37,1,0.6211,0.6211
+fd13c089-9de4-5f28-85c7-b7c56dc4cc0a,the design matrix,111,23,1,0.6211,0.6211
+1d90545d-ee0c-52b6-9efe-674b2d4a0f3d,the parameter theta,24,6,2,0.6211,0.6045
+b87c6825-643b-5296-99e5-4fe0b2b755a8,matrix factorization,540,99,1,0.621,0.621
+f7e6c383-00c9-58bd-9c03-d27eda112eee,convex optimization,184,35,1,0.6209,0.6209
+74edd77c-7394-594a-9bab-224a894877ae,distribution or normal,470,88,1,0.6209,0.6209
+a2a1cf10-18ff-5631-91ce-f12cb114ba9d,perform feature scaling,443,83,1,0.6209,0.6209
+9c75f081-a93e-5773-ae37-3a3f54696750,regularize over theta,525,96,1,0.6208,0.6208
+7bc7d7ec-a914-5a07-9da4-676db519bb57,gaussian probability,471,88,1,0.6206,0.6206
+078a292b-d91b-55a8-ad33-a23a487b774d,bias learning,550,101,1,0.6205,0.6205
+4dcb1bf1-7aa4-5abf-a3ae-ad6706932d71,derive the minimum,215,41,1,0.6205,0.6205
+ef9c6ed0-b19a-59f9-af1a-002480cfb402,kernels that you,400,74,2,0.6205,0.5996
+5a063068-f861-5a42-a1b1-6fae413e6220,preventing over fitting,463,86,1,0.6204,0.6204
+2066611b-2f21-54a2-afc3-d7080ece9cd1,regression to work,217,41,1,0.6204,0.6204
+1c22df69-1bc1-56c2-98f0-af13143b968c,so the variance,506,93,1,0.6204,0.6204
+0ffa5574-ed77-5182-a192-524821ec18aa,some parameter vector,304,60,2,0.6204,0.614
+a9c9b522-60fa-550f-bc67-8269be068c5e,the parameter lambda,317,62,1,0.6204,0.6204
+99009fb9-d44a-524d-a12a-c4f4e6d9ce40,to teach machine,123,26,1,0.6204,0.6204
+73a1bf33-f0ba-5702-9cf7-101ad1f8cc83,error metrics there,344,67,1,0.6203,0.6203
+e472bc04-23ea-5334-8ce5-6b9f26b78b4a,sophisticated optimization,191,37,1,0.6203,0.6203
+1ddf865b-a9d2-57c3-a4b8-77608c237c3f,this generates matrix,127,26,1,0.6203,0.6203
+ad274886-9c32-51b6-91d9-ddcfe06d1261,dimensionality,429,80,1,0.6202,0.6202
+a4f88032-6209-590f-9ac5-3e28ff3fbca1,normal distribution then,470,88,1,0.6202,0.6202
+6ba4521d-ded5-574a-9b26-012f703d7876,using synthetic data,595,109,1,0.6202,0.6202
+e652d8cf-8876-56fa-9c91-6cddbbd3943a,special matrices like,80,16,1,0.6201,0.6201
+69a8994e-89be-585c-b1ec-70dcd0f73e59,fitting linear functions,23,5,1,0.62,0.62
+f18f2c05-e443-5ad0-b36f-8900d47c610c,kernel gaussian kernel,397,74,1,0.62,0.62
+bcbc984f-9194-5f8a-80a3-300f7ef7f3dd,support vector machine,360,69,6,0.62,0.596
+5933dceb-07f0-5420-8c9a-05549b9c8519,theta minimizing with,536,98,1,0.62,0.62
+bdbd3dce-78bb-5dd2-a4be-ea0bd6a9e104,creating features,501,92,1,0.6199,0.6199
+73705386-be87-5886-ae10-5c043ed13c73,more complex example,247,47,1,0.6199,0.6199
+8130352b-8ef2-5388-9860-acc903982552,theta one squared,372,71,1,0.6199,0.6199
+d0d6949d-9509-5199-9ea6-d0bbc0d32af7,average training error,322,63,1,0.6198,0.6198
+ac9f0c2c-0ae6-52b0-b6fc-cac30191e4dd,audio processing you,16,4,1,0.6197,0.6197
+4ba8a2c9-0e75-5712-923d-8c17ebb41174,building spam classifier,334,65,1,0.6197,0.6197
+6c9406af-5347-590d-b8d2-5e9dfb0b3ed9,using theta transpose,390,73,1,0.6197,0.6197
+8ce100d7-0591-5a15-a42a-0ffbf7245ab9,improve,610,110,1,0.6196,0.6196
+4afdee0c-1ae7-5281-87c5-50f3c3752c97,backpropagation is,267,52,1,0.6195,0.6195
+2dcc58dc-7e7b-5dc5-bc75-ebdfccca3ff4,called polynomial regression,104,22,1,0.6195,0.6195
+15834586-0b74-5a8e-a3dd-9a8e91567b4c,propagation algorithm here,259,51,1,0.6195,0.6195
+53753f74-edb8-53e5-8078-8aa9dff2d158,layers computing,250,48,1,0.6194,0.6194
+18bcd0d6-0c9b-517e-b3eb-8b717bf805fa,normal distribution,470,88,1,0.6194,0.6194
+9aceed4f-ddb7-5375-b1c2-a3f00557b4dc,to move data,130,27,1,0.6194,0.6194
+47954424-0a1c-51ea-b533-36eca6dc6de4,classification problem or,10,3,1,0.6193,0.6193
+38f1ffbf-34f0-5a9a-b154-a960d72a23ba,powerful learning algorithm,354,68,1,0.6193,0.6193
+bab45144-ad09-553e-8289-1ca7675da309,backpropagation,267,52,1,0.6192,0.6192
+613547c5-6888-5c03-b3d9-5ea2c2af6956,one vector,68,14,1,0.6191,0.6191
+721fe706-7c8b-545a-a0e2-b252123921e0,reduce the dimension,430,80,1,0.6191,0.6191
+db9ae40c-10f6-5d7d-a443-7bda6fd2bad1,the logical function,246,47,1,0.6191,0.6191
+10a68fdf-7031-5505-a686-bc2994e76a93,gaussian kernel,397,74,2,0.6189,0.5948
+aebbc0d5-af06-540c-9a54-3d659346338c,generates matrix,127,26,1,0.6189,0.6189
+06bda8bb-e9cb-506d-970a-67f06af3eda7,plot my cost,29,7,2,0.6188,0.6041
+2186280e-78fd-58ee-b79f-287f57227d50,usually we regularize,209,40,1,0.6188,0.6188
+7233af15-d839-5cce-bfe1-8187efcb1dcb,the computational steps,235,45,1,0.6187,0.6187
+fbe49a6d-7ac5-5af0-8603-5410fa0b2b2e,and backpropagation,267,52,1,0.6186,0.6186
+29990bf0-9078-5409-ba02-8eba9c9a8e9e,propagation algorithm,259,51,2,0.6186,0.5942
+0a9fd817-6d04-5b1e-80df-b32b75c3041a,this square projection,450,83,1,0.6186,0.6186
+44716b8d-9a32-5014-a789-18919335d70c,functions in octave,152,30,1,0.6185,0.6185
+23f75f54-5e97-5fae-8f56-984fd313cc41,how regularization can,315,62,1,0.6185,0.6185
+3b9ab0a1-2d09-5f6f-a792-338f16b2b729,so using step,588,108,1,0.6185,0.6185
+aad08427-5d79-544e-a7fe-867e7dc89490,some step size,588,108,1,0.6185,0.6185
+62aa5ded-933a-5631-91ac-84c1c4822381,validation set cross,306,60,1,0.6185,0.6185
+d718befb-1eeb-5308-80db-22a0a3363278,dimensional data then,433,80,1,0.6184,0.6184
+ba9028e8-ea87-522d-bcec-0c818a125e0f,shrinking sigma,506,93,1,0.6184,0.6184
+fc85a817-975d-574b-8cb5-7665cb7044c0,the clustering algorithm,424,79,1,0.6184,0.6184
+6987e73b-26fa-5e34-81d9-a08ef900ed3f,to create neural,285,55,1,0.6184,0.6184
+053cec51-7ee6-5e32-9146-2e6e4009f500,algorithms so gradient,115,23,1,0.6183,0.6183
+df6dcb98-34f4-5826-86ba-92610f79a281,learning regression,300,59,1,0.6183,0.6183
+39d44672-ffa0-5580-9966-7f758ad688f0,our output layer,243,46,1,0.6183,0.6183
+39750ac1-3e7f-5788-a59f-d35764b4309b,parameters be small,208,40,1,0.6183,0.6183
+0181272d-12b6-5614-a425-8c28d32df0e4,using gaussian kernel,403,74,1,0.6182,0.6182
+772bc2bf-ff49-5688-bb31-dc8a69129965,by my vector,68,14,1,0.618,0.618
+dd4a688a-5cf5-5559-855c-a952c31b5754,gradient descent so,566,104,1,0.618,0.618
+d4048ea3-8eb4-57ff-b7d9-1c7cee1ee596,matrix is obtained,73,15,1,0.618,0.618
+c4c69302-7769-5eaa-8c19-80ee3353d256,the partial derivatives,289,56,1,0.618,0.618
+90f38bdd-9a61-59e2-b960-34f8173a4720,the pca algorithm,443,83,4,0.618,0.5975
+a6deb420-2b23-5c18-b4c5-95347cf6204b,finding dimensional surface,440,82,1,0.6179,0.6179
+46e56eee-6b9d-5784-84ae-1158e293176d,fit logistic regression,204,39,1,0.6179,0.6179
+11f3cbf2-75ef-54bc-b32a-17cbd7b56140,linear algebra tools,86,17,1,0.6179,0.6179
+e059d17c-6c30-5f54-9948-f509fdba7b06,classification problem so,10,3,1,0.6178,0.6178
+4a7bba10-16e7-5df5-95cc-58c2c271b8bd,theta transpose and,90,18,2,0.6178,0.5986
+dc585707-9a99-5fcb-be59-9f0e6620f535,polynomial kernel transpose,400,74,1,0.6177,0.6177
+e785e75d-a587-5f2e-bf45-1eb39e484f8b,propagation and backpropagation,267,52,1,0.6177,0.6177
+9a9efe29-0fbf-5903-9930-63162b3fd9a3,2x2 matrix,74,15,1,0.6176,0.6176
+f88f01e3-bf36-5cd1-a34e-2f248c2a03db,for computing delta,260,51,2,0.6176,0.609
+f4ba090e-490f-504b-a2ad-a82a4c66e01a,handwritten digit recognition,251,48,1,0.6176,0.6176
+eca933d3-b8dc-5b35-80ea-7c6af3e822c0,skewed classes,344,67,1,0.6176,0.6176
+32c2f09e-7a8e-5767-a1a0-12f1474d7a0b,to use break,151,30,1,0.6176,0.6176
+53e95ca9-7f7a-5e9a-b8e3-42ac11764b92,anomaly detention algorithm,487,90,1,0.6175,0.6175
+01894ca3-ac94-5d3c-87b6-553236f238a0,improve the,610,110,1,0.6175,0.6175
+8ae5677c-8e8b-5fa8-a84e-204b50c59413,of using neural,293,57,1,0.6175,0.6175
+0b43c026-ea4c-5384-840c-3d0cfaadca2d,this feature vector,389,73,1,0.6175,0.6175
+6ed8b04a-5668-5d33-8408-8e420435d834,use dimensionality reduction,437,81,1,0.6175,0.6175
+6f7d421e-85ab-5150-a43a-9ffeba221693,to learn nonlinear,226,43,2,0.6174,0.6102
+c33a47e5-d760-5fb1-b0c1-e592753b0578,delta terms actually,268,52,1,0.6173,0.6173
+22736058-d2c1-5f4d-b8f4-e22219751ccb,hypothesis would predict,174,34,1,0.6173,0.6173
+c39177a0-abd3-5d0d-8794-55650797908e,inverting thousand by,115,23,1,0.6173,0.6173
+00a67382-f731-5e5f-b250-10a13b2d5af4,look more gaussian,496,92,2,0.6173,0.6041
+077f56c6-ca21-56d4-96f8-56dba6dba76b,neural network here,235,45,1,0.6173,0.6173
+c92d7e69-d9a1-533f-870b-671cc2924895,one element wise,139,28,1,0.6173,0.6173
+8a9dffab-afd1-5b8f-ba9b-0c93a7aa1253,better decision boundary,365,70,1,0.6172,0.6172
+af232e6c-9995-575d-9810-3fd91836ac8a,meeting the derivative,278,54,1,0.6172,0.6172
+34059967-c0c0-51ea-bc0e-a956854aba85,of cost function,183,35,2,0.6172,0.5983
+76e5b1f2-07f2-596b-9222-8c8bb20cc3c0,quadratic features together,224,43,1,0.6172,0.6172
+4f83ce5a-f433-53d9-9eb3-3ae1a81aec79,this regularization idea,217,41,1,0.6172,0.6172
+52175833-d69f-544d-a261-2d05b8fdde9e,by matrix 1xn,447,83,1,0.6171,0.6171
+894cbe57-43e5-5c32-ab32-63ce48be410a,can neural network,244,47,1,0.6171,0.6171
+66914f43-4e45-5b42-8fb7-ef6db58b397e,so using vectorized,163,31,1,0.6171,0.6171
+3b453e66-78d8-5104-bd3b-0f781112368b,the xnor function,247,47,1,0.6171,0.6171
+9509d5d6-0b67-5ac5-ba9c-ea1da06fc9fa,1d sliding,592,108,1,0.617,0.617
+2a68e1b4-6cda-50a1-8ea2-a4ea958be069,have logistic regression,218,42,1,0.6169,0.6169
+61ff1917-b408-5811-97f3-3baf69fd7b1a,random initialization when,282,55,1,0.6169,0.6169
+7d6ae913-fd6b-5c71-b183-70bf1d598da2,delve deeper into,482,89,1,0.6168,0.6168
+21fda7f1-d93e-5553-8a2f-6564cc719d67,numbers or scalars,59,12,1,0.6168,0.6168
+47f9d0c7-7bec-523b-8fa1-5491c9aa8786,recommender system is,519,95,1,0.6168,0.6168
+0e0e002b-eaaa-548c-8cb5-ff9ab8d9795b,theta minimizing,536,98,1,0.6168,0.6168
+dc30481f-0402-5669-ade2-66ef3fc8c233,margin classifiers in,366,70,1,0.6167,0.6167
+a8e6771e-34b7-52e8-966c-cade2725744b,octave function,154,30,1,0.6167,0.6167
+7342f926-2d3c-5590-89a1-cc1bdeacb923,our neural networks,254,49,1,0.6167,0.6167
+8d14addd-0ae8-5f50-96a7-8ae29d86b87a,an if statement,151,30,1,0.6166,0.6166
+73f657cb-2694-5bab-9c6d-de493edbc128,rank matrix factor,540,99,1,0.6166,0.6166
+08a80ca5-08c5-5134-b58f-db5addd83da9,thank you,613,111,1,0.6166,0.6166
+4a9e86f3-47eb-51ec-b9ff-2d33c7efa3e2,algorithms are,3,2,1,0.6165,0.6165
+307f6f06-3053-57c2-8e0d-802a49c7e17a,alpha is small,102,21,1,0.6165,0.6165
+73e48a39-7a4a-56b2-8509-22fdc29df314,inverses and transposes,85,17,1,0.6165,0.6165
+d8f8ea44-2ff5-51c0-8229-504d7e1b1a9d,project the data,438,82,3,0.6165,0.5944
+104a0c01-0e95-572f-9bb0-1ac33a91e576,propagation is complicated,292,56,1,0.6164,0.6164
+8224f614-2b01-5977-a60e-78d01e0dca18,the derivative at,45,10,1,0.6163,0.6163
+5380335a-798a-55c9-9227-6fa4564cd4e1,cost function theta,34,8,3,0.6161,0.6119
+7f0491ae-9f56-5fb7-b25b-cdbd76e9f29b,learning algorithm will,346,67,1,0.6161,0.6161
+7e31417e-2ebb-506d-a9ad-b57bb3ef6e98,properties of matrix,80,16,1,0.6161,0.6161
+449c13d8-417a-54cb-8545-43b9f7b659fc,there hidden layer,235,45,1,0.6161,0.6161
+dd869e98-6707-5eae-8da3-35566c8aa23f,compressed representation back,451,84,1,0.616,0.616
+b7005e26-2066-5f36-83e5-100f476a400c,kernel with similarity,381,72,1,0.616,0.616
+c132b691-a2a8-5b7a-8c0a-e0aece3d4db3,propagation to compute,259,51,3,0.6159,0.5851
+181e4de5-c341-58e5-82a9-3a51f0d1154e,complex functions,247,47,1,0.6158,0.6158
+3b769370-c306-54a3-a84c-ffd514dcfc96,learning algorithm would,569,105,1,0.6158,0.6158
+b725c347-af1c-5f85-91dd-b273490bb87f,thank you for,613,111,1,0.6158,0.6158
+04fa9d89-7296-5822-adb0-794fe253f0cd,that theta transpose,373,71,2,0.6158,0.6022
+a9267bf5-0da9-50e8-b687-1a8e8895b1ec,the algorithm,271,52,2,0.6158,0.6111
+adc617a9-c20c-5dc2-b77c-da6eda00e88d,hypothesis function looks,172,34,1,0.6157,0.6157
+dcadbc44-e381-5ee8-be1a-54770432436f,the step size,588,108,1,0.6155,0.6155
+71f479a5-3ff7-54af-a156-16331ecffbd6,creating features like,501,92,1,0.6154,0.6154
+5c6f9379-fd58-55ed-999f-3ea7be27ce53,neural network starts,293,57,1,0.6154,0.6154
+201266b0-66dc-54ee-8517-8f14d80a387f,logistic regression in,168,33,2,0.6153,0.6038
+0fc29bbf-4743-5ddf-ab06-393359830837,use logistic regression,403,74,1,0.6151,0.6151
+c09156b8-97dd-5a66-a761-5c79f23adaf6,learning algorithm in,286,56,1,0.615,0.615
+ea371866-40ce-5bce-aa95-3814100fcfdf,an nxn matrix,447,83,1,0.6149,0.6149
+7ec61274-1c02-5093-95fe-3da0219ca362,matrices into vectors,272,53,1,0.6149,0.6149
+e384556c-b5e3-58c9-a0a8-5dee874918ed,the matrix transpose,117,24,2,0.6149,0.6002
+ba66d1e3-497a-5dcd-933f-7fe029a15ae4,character level accuracy,604,110,1,0.6148,0.6148
+f93d4640-9c07-5a90-b0b4-5a12dbfa6573,learning algorithm speed,459,86,1,0.6148,0.6148
+a6b17324-b447-5c2a-af9a-f3a4142ee7a1,our neural network,254,49,2,0.6148,0.5995
+fd4979ce-6b5d-592e-be2d-777d57c428fa,the algorithm now,536,98,1,0.6148,0.6148
+a3f324a6-c900-5b8c-9c05-d20056c08bf3,derivative term,45,10,1,0.6146,0.6146
+55da686e-4fc5-54c3-a2ab-b4e180302326,data synthesis,594,109,3,0.6145,0.6121
+e966d310-aac7-520b-a71b-cec246738daf,hypothesis parameters let,174,34,1,0.6145,0.6145
+6160fd5c-8b7b-50ae-b70b-87e203cee54b,hypothesis representations do,237,45,1,0.6145,0.6145
+2a5a23c9-6a8c-56ba-b312-eaec104d23e4,on machine learning,599,109,1,0.6145,0.6145
+aebcb69f-d66b-56fd-9e82-998904a94c73,use machine learning,2,2,2,0.6145,0.6138
+621ff334-32c1-5b30-8176-6c7e0088715d,to compute delta,263,51,1,0.6144,0.6144
+3dc654e9-267b-54fc-9655-c85c890e682e,thank you very,613,111,1,0.6143,0.6143
+5de6b339-67f6-5e60-9df8-0601d562595f,the parameter estimation,473,88,2,0.6143,0.596
+5109bd0b-62b4-5456-a478-bebbff003da0,data into octave,131,27,2,0.6141,0.6122
+6ab27a3a-7bc6-5eaa-95ca-ad0442683353,cost function actually,183,35,1,0.6139,0.6139
+a15f6c8f-151f-5415-b5d8-0e5ad985535e,for spam classification,334,65,1,0.6139,0.6139
+e3b83b5c-5dc3-5fa7-90d4-c1f8e5cab977,the semicolon thing,136,27,1,0.6139,0.6139
+4d901782-a6da-5248-95b8-30839b6f5f42,crowd sourced data,601,109,1,0.6138,0.6138
+3fcb2eea-1c08-5d38-8cf5-29d638c07dd8,log transform some,496,92,1,0.6138,0.6138
+300ae71d-e3f5-548f-903e-67b78c7e8bec,call comma chaining,149,29,1,0.6137,0.6137
+aeb2eb44-d0f8-5b75-a993-27ce43256b7f,want second figure,147,29,1,0.6137,0.6137
+741fadb7-e637-56f6-9a15-e994e23f7ee8,descent the algorithm,566,104,1,0.6136,0.6136
+b254e20c-47cc-50c3-a2cc-2d01216659ce,find unusual users,468,87,1,0.6136,0.6136
+e36cc7ba-57b8-5e39-a619-514d762435f9,my second column,134,27,1,0.6136,0.6136
+4a8ef1c3-f09a-5c0b-b654-6e1bf89906d4,algorithm speed up,459,86,1,0.6134,0.6134
+a24aaeba-5c47-55bc-b377-852214e804ad,apply feature scaling,106,22,1,0.6134,0.6134
+32e3fe24-86a5-52e3-bbf8-78f735b2bd13,information to predict,352,68,1,0.6134,0.6134
+11ddd1de-aed4-592a-a71e-a3fedcb0d1b5,the misclassification metric,301,59,2,0.6134,0.6118
+219646c6-e5e5-5fba-9ad9-dd372489ae90,autonomous driving,295,57,1,0.6133,0.6133
+88a2a626-75c5-5532-947a-12cfd34c714d,logistic regression so,217,41,1,0.6133,0.6133
+bf9ca78a-971a-5c8f-a924-a949c27ea81d,cluster assignment step,410,76,3,0.6132,0.5902
+f4ecee31-5f92-53ce-a9cf-fba8692d6832,layer has neuron,234,45,1,0.6131,0.6131
+b8fc5e6d-51b3-5d3f-a899-23b9e8aff76f,with multivariate gaussian,511,94,1,0.6131,0.6131
+b0b39f37-eb6f-550f-89ea-5bbf1514847b,bias and variance,310,61,3,0.613,0.6075
+a1647af6-8d25-593e-a4fc-6143e6f0e612,do in gradient,39,9,1,0.613,0.613
+a6a62cac-c914-55da-8c87-59e2a6eae553,performance learning,355,68,1,0.613,0.613
+13232417-d72c-5f33-a3a1-ea2b498697ce,that machine learning,2,2,1,0.613,0.613
+d9d3c97b-a33d-5989-8b83-e351e5b8f892,analysis and ceiling,612,111,1,0.6129,0.6129
+ea09649c-b1f9-5d96-8f69-3953b6b34fe8,puts the matrices,136,27,1,0.6129,0.6129
+ad2b8167-f56a-56da-b1a9-ca904c768f91,take matrices and,136,27,1,0.6129,0.6129
+1bcb6aa2-54bc-5bfd-a10c-e194f2069209,the distortion function,417,77,2,0.6129,0.5934
+4f04b09d-d667-535c-95fc-fa151e8549b2,choosing your features,104,22,1,0.6128,0.6128
+2e6869b9-0cfd-541f-a5a5-00bb80e14375,talk about classification,164,32,1,0.6128,0.6128
+2e843e57-b5f5-5104-884e-4a6826c98605,filtering algorithm,537,98,1,0.6127,0.6127
+40c0dafe-2861-57c9-b385-d13971d2b5b7,machine is minimization,360,69,1,0.6127,0.6127
+77f11f62-cf54-5d37-b173-1afc2d802a24,my new features,380,72,1,0.6127,0.6127
+f08d4ab0-fdef-5ad8-a50d-e36895757426,optimization function called,193,37,1,0.6127,0.6127
+d0af078f-39a4-52b0-b79e-8a59a7a31e1b,over fitting,203,39,2,0.6127,0.6022
+ebb15873-301f-5966-89e2-2a2f4371751d,use anomaly detection,491,91,1,0.6127,0.6127
+6f4e68b7-636d-5503-99b1-17fb29fa6cb1,dimensionality reduction in,437,81,1,0.6126,0.6126
+293ce514-02a2-56b5-b93a-e2bdf13fa273,octave syntax and,124,26,1,0.6126,0.6126
+de00f9af-6059-5d96-bb1a-ae1f09e6a395,to fit quadratic,105,22,1,0.6126,0.6126
+7ae0d82d-9885-547e-bacc-43b35ef1b3eb,about anomaly detection,492,91,1,0.6125,0.6125
+1be3b707-d7c0-57c3-a00c-846eae5b7055,learning,612,111,1,0.6125,0.6125
+a782988e-2732-548d-8914-6004e43bf7e2,similarity function,381,72,2,0.6125,0.5982
+88f5a466-4c05-5889-b868-854bbf4bb04a,and ceiling analysis,612,111,1,0.6124,0.6124
+e6e35aee-eb24-512b-8976-9a378c9eec85,the logistic classifiers,252,48,1,0.6124,0.6124
+61417a71-bd2a-5f5e-a112-e0fa7f37ed4d,complex polynomial features,379,72,1,0.6123,0.6123
+b55b9e7f-01f4-530d-a5ee-5e3ef1d1d067,define new features,380,72,1,0.6123,0.6123
+54c5c27f-6abe-5e1e-9b9e-916b3762a28a,learning feature,541,99,1,0.6123,0.6123
+e58e439e-fad5-5e6e-8c9e-e8ddcc54393b,algorithm is diverging,566,104,1,0.6122,0.6122
+c6f1e073-8a87-5a40-acc7-a83e76810f70,element wise operation,139,28,1,0.6122,0.6122
+7548a511-cd91-57c5-98ee-94a8c0e452e4,deciding which features,206,39,1,0.6121,0.6121
+17d3a2d0-8385-5ca9-a2c8-dc3e9da0e723,the mean rating,545,100,1,0.6121,0.6121
+90e37a28-57fc-5710-817f-2c9c12e3f3c4,computing the cost,155,30,1,0.612,0.612
+eec09fab-88ac-5012-b2e6-f5c47d432198,feature choices,107,22,1,0.612,0.612
+92f08dda-625f-5006-97eb-3cae95eed257,high performance learning,354,68,1,0.612,0.612
+e201954b-c0a1-5816-8aae-0ef0a6ce1c32,regularization term gradient,214,41,1,0.612,0.612
+0bb2081f-f74f-513c-aefa-f9276550f69c,about how delta,161,31,1,0.6119,0.6119
+a95cdf1f-cc50-5971-bd4b-370c2f25f8ab,an input layer,235,45,1,0.6119,0.6119
+09807dbf-09a7-5039-b9a4-e18d5a741570,like shirt sizes,427,79,1,0.6119,0.6119
+87c8ff02-7439-5837-a925-07e966705c80,algorithm alvinn,294,57,1,0.6118,0.6118
+69b9e4b2-df41-56c8-94b1-70eafea31cbb,data more gaussian,496,92,1,0.6118,0.6118
+23e04ca8-bb1b-5903-a82d-d8185855b2c2,from dimensions down,430,80,1,0.6118,0.6118
+3f064af4-478e-51b7-82aa-8dfe0258d735,kernel function,381,72,1,0.6118,0.6118
+2aa132f8-273a-54c9-b271-6b7980290a82,back propagation comes,262,51,1,0.6117,0.6117
+60c39370-a715-5c1b-9621-9f9fd4da3779,means algorithm,409,76,5,0.6117,0.5781
+0e0d22f3-a840-5d2b-af3a-5a4cb8091db3,predictive ratings,539,99,1,0.6117,0.6117
+ea7e20eb-08d1-5e41-a60e-5082535987a0,components analysis algorithm,443,83,1,0.6116,0.6116
+098bca41-e905-5b89-aac5-f1bfb0efee4e,learn to drive,293,57,1,0.6116,0.6116
+d503fed0-775f-5c4e-98ca-7d486c2abac9,theta transpose using,390,73,1,0.6116,0.6116
+5b6119fa-c457-5800-8081-4f1c6c61e3f6,second column,134,27,1,0.6115,0.6115
+49cee3eb-2d02-5a09-9932-e572c69010a6,the validation set,308,60,1,0.6115,0.6115
+61801c75-3ecb-5e86-a09a-535afd2cde21,vector or row,127,26,1,0.6115,0.6115
+c7e552e5-ea90-5f54-9d8c-3c4d9bb1b7eb,why linear function,23,5,1,0.6114,0.6114
+a9773069-485e-53ec-b91b-592fb87efbec,layers computing more,250,48,1,0.6113,0.6113
+1c29d61d-712a-5636-a0f2-495a9d6a693f,this support vector,378,71,1,0.6113,0.6113
+15a7a7eb-8c57-5d2a-a503-91206bcf26c1,99 of variance,454,85,1,0.6112,0.6112
+8ff665a7-164a-579f-9db6-a4032d0f6cd1,learning algorithims,86,17,1,0.6112,0.6112
+e4810ec7-73d1-553e-82bd-57123c4278d9,of error analysis,342,66,1,0.6112,0.6112
+1bbac5f5-40b6-5d06-93ee-2e20cc55dfd4,support vector,360,69,6,0.6112,0.5913
+f03e8266-b936-54ec-993b-613b1f4a1447,re minimizing over,360,69,1,0.6111,0.6111
+f15a1150-19ac-5a13-a4a9-4a46a8c7639e,using regularization then,215,41,1,0.6111,0.6111
+18671c6b-38a7-537d-a61f-b7b6709c7e4d,gonna compute theta,277,54,1,0.611,0.611
+617eed33-8d60-566e-a86e-d4bc1be28bd8,partial derivative terms,289,56,1,0.611,0.611
+97117484-c49d-5beb-ba4d-05a11a819c63,this vector,68,14,1,0.611,0.611
+e598fcc5-f2f9-5b27-9b4e-8df6481bd5d7,multi class classification,201,38,1,0.6109,0.6109
+fe831b59-c729-5203-8a2a-a05614684dfd,learn certain features,541,99,1,0.6107,0.6107
+5f550656-de83-5bb7-9b50-5a80657086fc,model with lambda,317,62,1,0.6107,0.6107
+de925ee7-0995-5643-84df-008597787364,to local optima,421,78,1,0.6107,0.6107
+508d53ce-b406-56f1-bbe9-8927a8025fcf,about neural networks,234,45,1,0.6105,0.6105
+897637d9-1ee6-5a37-9f17-3cc9b8ae6763,different computational operations,144,28,1,0.6105,0.6105
+aec39562-db85-534b-a8ca-d2f4f07ee271,neural network thinks,251,48,1,0.6105,0.6105
+36afd1f6-9035-57c8-81cc-887cc0d516d0,testing this assumption,352,68,1,0.6105,0.6105
+818c36d0-3ff5-522a-a6cc-5f460b796eb5,theta to minimize,109,23,2,0.6105,0.6083
+7b6b8320-68fc-5738-962b-4f0f46ccfaab,maybe quadratic model,106,22,1,0.6102,0.6102
+93a0d8d5-ad9b-5cb8-8b37-ca4679a29df9,octave says square,153,30,1,0.6102,0.6102
+fade98ca-7f50-5a76-af12-af8fd2b66218,second column of,134,27,1,0.6102,0.6102
+1e9681c4-5fef-5add-8472-57b3be0d7a0e,alpha too small,46,10,1,0.6101,0.6101
+d9acf800-f60f-51c5-b126-01f73e8e5efa,malignant tumors okay,8,3,1,0.6101,0.6101
+a541caf6-750e-5d6e-84da-50dfba29d135,as similarity functions,381,72,1,0.61,0.61
+7c0cfd7b-d243-5d5d-a314-e62e34632ff9,can save figures,146,29,1,0.61,0.61
+e28a993e-1a13-577b-9547-01354727424c,different anomaly detection,509,94,1,0.61,0.61
+66406877-55b9-596d-864d-c6f3650a144c,you plot histogram,497,92,1,0.61,0.61
+f1ed5428-081d-51f3-9eb5-3ae7515eecd8,column is max,142,28,1,0.6099,0.6099
+ea0f21fc-1422-5df1-9a97-7cddefa97d01,detecting text in,604,110,1,0.6099,0.6099
+12043aa2-7cb7-59ea-9734-e049724c733b,matrix get dimensional,73,15,1,0.6099,0.6099
+12e42935-c7f8-5f23-a6a2-27c2873fed7e,prediction on movie,545,100,2,0.6099,0.6046
+5b85ab07-10ce-585b-8659-bf0074800517,regressions hypothesis function,172,34,1,0.6099,0.6099
+c5b47dba-d708-54c9-8cc3-168c9f09a542,smoother curve like,565,104,1,0.6098,0.6098
+d508b7af-89c2-50c2-8dc2-bce85ed4819e,use support vector,391,73,1,0.6098,0.6098
+623e1b94-80f3-56e5-929b-2b3494f9f7be,algorithms to minimize,193,37,1,0.6097,0.6097
+95dff50b-346e-5f72-9812-00c4cadd7bbf,back propagating,262,51,1,0.6097,0.6097
+ae759443-f517-56f0-b61e-b825cc002ee5,figure thus plotting,147,29,1,0.6097,0.6097
+4af02e72-735d-5cff-bbcc-5044c1d83e2d,parameter estimation,473,88,2,0.6096,0.5968
+4ccb1b38-d470-5705-bf48-f4fa6f3a7edc,the term regression,6,3,1,0.6096,0.6096
+e6fa63f2-c79f-5439-bdb2-3f1ac521d243,computes transpose inverse,112,23,1,0.6095,0.6095
+272f99b2-9709-5db5-9118-4226a53c8195,implement gradient descent,42,9,2,0.6095,0.6027
+98d62dac-60b0-5b01-8d6c-00b7fbce4a37,regression with multiple,93,19,1,0.6095,0.6095
+54b88a8f-0609-5d9f-a9a1-dc9e1685852b,by one matrix,68,14,1,0.6094,0.6094
+cfd2e0d4-b084-53b6-a342-0d3298db13c4,have gaussian distribution,471,88,1,0.6094,0.6094
+856d441f-12e3-51c1-92eb-1bf2db14aaaa,dimensions that reduces,430,80,1,0.6093,0.6093
+e1c8fd6f-a9d4-5c78-9e30-0af98e0813d3,matrices and vectors,59,12,1,0.6092,0.6092
+e837deb6-0990-501d-ad03-6af925230de5,theta two squared,372,71,1,0.6092,0.6092
+410af05d-c3dd-5f03-9bc6-c218a3586d93,stepping the rectangle,588,108,1,0.6091,0.6091
+ea89abb6-d3bb-5479-aa72-9c2bfc165056,bad local optima,421,78,1,0.6089,0.6089
+b43bbd42-5ccc-58ca-b3f0-17188711b5fc,feature scaling process,443,83,1,0.6089,0.6089
+87859f09-f353-5649-9c2e-c3a1189f3198,malignant tumors,8,3,1,0.6089,0.6089
+a2bd5804-0a70-5a2d-8d35-4d4ac13faae9,fitting logistic regression,179,35,2,0.6088,0.5912
+0657beaf-b39a-577a-9f75-769d5b059724,learn nonlinear,226,43,1,0.6088,0.6088
+ca510271-3c89-5efb-98ec-f8316badeada,these algorithms conjugate,192,37,1,0.6088,0.6088
+5279bb51-4fdd-5662-89e8-95f13d9e7265,to learn parameters,525,96,2,0.6088,0.5988
+d70733a9-0cf6-5633-8a97-e4f09e2ec507,theta squared so,372,71,1,0.6087,0.6087
+bb01f472-7da7-550b-bd9e-96342b5ca8bc,using pca,462,86,2,0.6087,0.5887
+7ca2fdb3-cb1e-53a3-a032-51d6d7be24f3,learning rate for,103,21,1,0.6086,0.6086
+ca5e9f1c-5c02-5400-913f-9b2544118b41,the cluster assignment,411,76,3,0.6086,0.5825
+7737ed58-3660-5662-8ebb-934f2fdeb0e5,derivative and so,45,10,1,0.6085,0.6085
+f08efc95-40e0-50dd-98bb-73f3548c10e4,maximum likelihood estimation,187,36,1,0.6085,0.6085
+8de0c452-642b-5198-ae01-129215031e5f,the octave syntax,124,26,1,0.6085,0.6085
+fb2ac994-4aea-5e11-89fa-d01f313ab721,svd numerical linear,447,83,1,0.6084,0.6084
+ec91ad2b-2922-5f00-b357-437b669fc18e,two dimensional 2d,432,80,1,0.6084,0.6084
+b9189899-ca87-5006-a566-25b67bcba221,as vector thetavec,274,53,1,0.6083,0.6083
+1aa9a738-013f-58d9-8ae5-00d505142097,get synthetic training,595,109,1,0.6083,0.6083
+36072df3-4d59-5a84-a37f-5faf1691ca7d,matrices are invertible,117,24,1,0.6083,0.6083
+dbfc6407-d6d7-5007-b4c5-cd1b50c78c35,my cost function,26,6,4,0.6083,0.5943
+c02c8359-bf65-51c8-820e-6369b0ea219e,neural network,251,48,1,0.6083,0.6083
+731b03dc-b407-5ac1-8f0c-c57afec9a6ab,learning algorithm there,296,58,1,0.6082,0.6082
+f7261f5b-7ba1-5b7b-9e81-dfb529ea3c57,polynomial our training,311,61,1,0.6082,0.6082
+80999f17-6645-51fd-a3d8-88cb2787adcd,computing delta is,260,51,2,0.6081,0.6002
+d5d9f4c5-add4-5b66-aa31-a1b313df7255,svm without kernel,404,74,1,0.6081,0.6081
+a1e3317f-50c3-5128-aa7a-146308c13be3,term gradient descent,214,41,1,0.6081,0.6081
+c45dce5a-a290-5bc8-8963-5d89d573681f,autonomous driving using,295,57,1,0.608,0.608
+f70a8435-8fa8-5586-a1fa-fc9150468925,some parameter mu,473,88,1,0.608,0.608
+d8452138-0778-528f-98af-2cbb85613e1c,half of theta,372,71,1,0.6079,0.6079
+d7f4163a-08ad-5e93-8504-d0d327c8d75b,my training examples,388,73,1,0.6079,0.6079
+ee2daf64-6dce-55d6-afaf-215a67da6607,android phone 1080p,571,105,1,0.6078,0.6078
+657fc1fd-7ee6-5660-9adb-357bd8939b32,compressing the data,437,81,2,0.6078,0.6061
+e8a98e64-ca13-5189-8ba8-ed692c268ce1,data ourselves,600,109,1,0.6078,0.6078
+b730de03-949d-5dab-ac14-5fa28c24361a,descent versus stochastic,560,103,1,0.6078,0.6078
+f4c06008-5565-5dfe-8c66-c11c90d5899d,do in octave,124,26,1,0.6077,0.6077
+f555826c-5330-5fd4-9499-9ad03d80bacf,the stochastic gradient,562,104,2,0.6077,0.604
+21f3d7d2-c65a-5269-952f-4bb75118368b,larger training set,323,63,1,0.6076,0.6076
+7e042a3d-6e9e-5305-bacc-6b253b66e917,parameter lambda,317,62,1,0.6076,0.6076
+47ce002d-97ef-5356-90ff-642e2b9d8643,okay using pca,463,86,1,0.6075,0.6075
+8cc60e1c-ebd6-5126-9347-3046285e72ba,small gradient descent,46,10,2,0.6074,0.6072
+4ebdde81-764c-5d1f-98a2-1f9e7c5b9781,to use regularization,218,42,2,0.6074,0.6029
+028e27c9-276b-5a7b-b17c-93a1b6d787a3,compression algorithm there,451,84,1,0.6073,0.6073
+d46e84bd-5804-5aeb-8cd7-e9b6bb381eb3,figure plots,147,29,1,0.6073,0.6073
+ad672acc-be09-508d-aefb-adbe85873e0d,misclassification error metric,301,59,1,0.6073,0.6073
+f91520a6-d1c7-5ed2-999f-2a45e00b7f76,regression the normal,116,23,1,0.6073,0.6073
+ed17e529-c8fe-50be-85ce-51f977c71788,margin classifier in,378,71,1,0.6072,0.6072
+2fec633b-ef5f-5b48-9de5-1b85e8ed2e40,dimensional data,440,82,1,0.6071,0.6071
+ad14421a-93d9-5bda-9de0-f7cc1e07ee4b,function hold on,146,29,1,0.607,0.607
+aec36694-976e-578d-8adf-7243cd5c8895,variance gonna estimate,474,88,1,0.607,0.607
+91754b3e-9932-5c8f-af46-188fb821f131,algorithm is misclassifying,338,66,1,0.6069,0.6069
+fbb19d69-f836-5ae6-94e3-cf3e73f5925f,bias problem or,310,61,1,0.6069,0.6069
+e0ef34ee-b166-508b-9689-b7cc4a676638,comma chaining,149,29,1,0.6069,0.6069
+4235840e-928c-548b-831b-49d3ce02a8f2,logistic regression here,185,36,1,0.6069,0.6069
+e7e00bea-7b69-5d26-8d74-e6ed28e9b726,thousand dimensional data,458,85,1,0.6069,0.6069
+0c1c61fe-297c-58ef-bfad-a7bf38ba41c5,lot of data,600,109,1,0.6068,0.6068
+2ba59a09-929e-5da5-8030-ae8e3d7ce811,optimizing,532,97,1,0.6066,0.6066
+6d46f091-125d-5792-8ade-8c37dc33f6dd,more powerful learning,86,17,1,0.6065,0.6065
+d2aab0a9-423b-5b1b-a18c-8516cb956031,called convex function,52,11,1,0.6064,0.6064
+9e103951-a5b8-5bad-a087-35a78050c6cf,implementing these algorithms,192,37,1,0.6064,0.6064
+3839cc93-d4bd-5a2d-8e53-a22ed4762b67,neural networks can,244,47,1,0.6064,0.6064
+791bfbf7-05df-59e5-872c-327daf5c3668,precision recall,348,67,1,0.6064,0.6064
+e50bfa9f-4b0b-5142-9ba8-638126cbc613,generating data,600,109,1,0.6063,0.6063
+0a17518e-d35b-51f7-b15a-8e0f60f88b1e,linear regression what,25,6,2,0.6063,0.5938
+e55fb59c-c7dc-5ff0-84d7-027ba0260359,the sigma parameter,472,88,1,0.6063,0.6063
+1b97aec4-0e82-5fe1-b5cc-c6cb6e3f6b33,you implement gradient,42,9,1,0.6063,0.6063
+1a1fa64f-a4b0-5992-866b-5127c1fc3709,on linear regression,527,96,1,0.6062,0.6062
+17452026-c495-59a8-94a1-efe6128abfee,this function square,153,30,1,0.6062,0.6062
+49df3b92-4845-5563-b606-da59c15a5195,vector so mu,479,89,1,0.6062,0.6062
+6217c4ce-9e05-54e2-8ce7-cc9ae87452c1,two dimensional plane,432,80,1,0.6061,0.6061
+ca5ab974-1ae7-5c77-a6a1-827a3fe6ff21,back propagation is,292,56,1,0.606,0.606
+d04b20f3-ec00-54ea-a6b5-428e10c23d3c,computers to learn,0,1,1,0.606,0.606
+01021beb-433e-5836-96c3-4c57b504613d,figure plots y1,147,29,1,0.606,0.606
+e65010f0-01d5-5324-9942-07a3f6fbea80,showing how neural,244,47,1,0.606,0.606
+a6233dd9-127e-5626-b967-3040ff4b23b7,computing some complex,242,46,1,0.6059,0.6059
+b8e5c81c-2aa0-5c22-8593-83f36ee2a9ee,evaluate an algorithm,489,90,1,0.6059,0.6059
+8eeaa367-caa0-5f2c-85af-f03814f7f643,five shirt sizes,427,79,1,0.6059,0.6059
+d5cb6a2b-9482-5434-abae-692f0619acd4,shirt sizes,427,79,1,0.6059,0.6059
+7d3670f0-e5a5-5db7-9fa3-7ed534c9d829,sigma squared of,480,89,1,0.6059,0.6059
+1acc8404-96f3-5bd8-9ab4-f594676b7375,some photo ocr,583,107,1,0.6059,0.6059
+d19fafb7-36d1-575e-adc1-7a89263dd96e,there string kernel,401,74,1,0.6058,0.6058
+eba76b0f-f633-535a-9c5f-04a906988879,before you implement,464,86,1,0.6057,0.6057
+5641a07c-4125-5755-969e-a9aa96f32434,networks can compute,250,48,1,0.6057,0.6057
+bd37bfb6-b570-55fb-ab3d-cd45021969a3,two parameters theta,372,71,1,0.6057,0.6057
+1718f82b-10a4-5050-a93f-9e9793fb00b6,applying support vector,393,73,1,0.6056,0.6056
+a46305a7-624f-5724-97f7-88df12beeaf0,string kernel,401,74,1,0.6056,0.6056
+a8ee508e-6b67-5dbc-8b34-0d404250b12b,with vectorized formula,479,89,1,0.6056,0.6056
+aa6a24b0-9e61-5f2c-b7c3-eea79ec14795,delta is this,161,31,1,0.6055,0.6055
+58df4d70-fdfb-5258-9c50-a304bf5c88e6,so using regularization,216,41,1,0.6055,0.6055
+82d65c57-e7cc-5fb7-ace2-57c80aa63452,then implement pca,464,86,1,0.6055,0.6055
+d01e9e65-9b86-53a7-9f8d-2e4d55af400c,artificial distortions,596,109,1,0.6054,0.6054
+97137f13-30b0-5e57-9fb2-394ec1d59166,moving data around,137,27,1,0.6054,0.6054
+9765d3f0-3bc9-5907-9f37-ac57d915884e,multiple commands like,149,29,1,0.6054,0.6054
+28ff2f16-6444-5202-9070-f748178881dc,pipeline might work,585,107,1,0.6054,0.6054
+f3b17775-0cb0-5862-b0fd-fbbe6a969552,some learning algorithm,578,106,1,0.6054,0.6054
+535b32b7-92fd-592c-bbae-27ddfb0510f9,learning algorithm we,354,68,1,0.6053,0.6053
+1fd7a94a-e33f-51a7-a9df-7e1aeaa4a930,regression algorithm,196,37,1,0.6052,0.6052
+8e6d4a68-d3a0-5f47-bf40-f2d22bbb96ad,theta transpose,90,18,2,0.6052,0.596
+cada89ff-dc37-5068-8592-979250580302,commands into,137,27,1,0.6051,0.6051
+dbdc17b6-5496-587d-bd75-6c9888c80037,learning problems,225,43,1,0.6051,0.6051
+138813c7-926a-5299-bc20-caf77791bbfc,mu as vector,479,89,1,0.6051,0.6051
+2dee5636-115b-574a-9c5b-c8c5142a2f72,similarity function is,381,72,1,0.6051,0.6051
+6ecbd5e1-153a-58da-af34-5839b0dc706e,cluster assignment,410,76,3,0.605,0.5879
+ab454e17-a039-5858-b18c-4caa806c09a2,optimization algorithms need,579,106,1,0.605,0.605
+edb81195-f07c-5c8a-9660-89e5bfb7c351,catch some anomalies,502,93,1,0.6049,0.6049
+4c604521-71e9-56d5-8540-a388e02fc664,local optima,421,78,1,0.6048,0.6048
+57dca734-94af-551a-b836-032aa5d2d677,cross validation sets,486,90,1,0.6047,0.6047
+005f0271-e148-5be6-9de2-02c2a4f5afed,then feature scaling,106,22,1,0.6047,0.6047
+7c6a8e1e-83ce-5670-8cb6-571fbf09ae7e,delta is,161,31,1,0.6046,0.6046
+4627cf50-b158-5623-bfb3-a0aad71a78a8,incredibly useful algorithm,465,86,1,0.6046,0.6046
+22b189ba-0dfc-58ff-b8fa-d28be1130efc,1000 labeled examples,600,109,1,0.6045,0.6045
+dc896761-d15c-54bc-a361-3976388406d2,decreasing alpha slowly,567,104,1,0.6045,0.6045
+b9f65532-9cec-551f-8a95-53238642472a,bias problem,310,61,2,0.6044,0.6002
+e1f44cd3-df8b-5c85-834f-aaba26456a57,data from 2d,431,80,2,0.6044,0.5961
+691ac3b2-7352-5431-ac98-3ec62a8c938c,example the features,388,73,1,0.6044,0.6044
+7a5c87f8-6e27-5ab1-bf8c-fa7ebc133cb0,features vary less,394,73,1,0.6044,0.6044
+ffe726d9-50d8-52ea-9f90-27b38454aceb,higher autopolynomial,178,34,1,0.6044,0.6044
+f92e7a2f-3b73-5f53-bae0-0709cf3ebe62,compute logical functions,246,47,1,0.6043,0.6043
+2d6e3aee-6e65-573a-95a2-8601a731c123,hypothesis of logistic,173,34,1,0.6043,0.6043
+a2598410-7301-5062-b968-7f24b0485a59,2d to 1d,432,80,1,0.6042,0.6042
+161da0ba-1568-5cad-9907-5c9c311f5f37,have cost function,180,35,1,0.6042,0.6042
+e78e975c-b80b-5f0f-9d11-7242cf8832b1,into logistic regression,241,46,1,0.6042,0.6042
+7c2adeb6-e18d-58fc-ac0b-38d14f1eeb94,summations over,535,98,1,0.6042,0.6042
+84503aaf-c9fb-5bf4-80fb-c0b151394571,the linear regression,32,7,1,0.6042,0.6042
+bb49234f-db7c-5cdd-820a-70cbeeb4acf4,partial derivatives next,263,51,1,0.6041,0.6041
+6d517683-eac4-53c5-92fc-7fe836bdebbb,reducing data,431,80,2,0.6041,0.5958
+f9ad4bb9-beae-5cd7-b809-9a0fec8d467e,cost function has,181,35,1,0.604,0.604
+86993ad8-89c8-52c6-b9e4-5fb61fbba0d5,into training validation,308,60,1,0.604,0.604
+71efa1a9-a4ba-57ad-8021-81621e2df66b,learning algorithms yourself,137,27,1,0.604,0.604
+8c2f02d4-a306-57ae-a23c-a33abc084d5d,partial derivatives,263,51,2,0.604,0.5954
+05ecb9b1-0ef0-5978-88e4-6a8cbf900578,the best algorithm,405,74,1,0.604,0.604
+5f9aa339-b68e-5d89-8f81-73126b50a64b,nonlinear hypotheses,226,43,1,0.6039,0.6039
+e08ea9de-81cc-5cc8-885f-743430b44320,theta parameters it,304,60,1,0.6039,0.6039
+4844b21b-9860-5d88-8e4e-eac69665de2f,cost function needed,220,42,1,0.6038,0.6038
+2077a6be-b49e-559c-8ebc-831ffeaeb5e3,delta delta equals,283,55,1,0.6038,0.6038
+7bfda3b0-e536-5fcc-a0ef-0c8a8db13b3d,synthetic training,595,109,1,0.6038,0.6038
+aadc927e-51dc-50d7-be1b-fd2fbdd18893,versus stochastic gradient,560,103,1,0.6038,0.6038
+e2dfae2b-065f-574a-95ef-dcf027febe48,lambda increases because,319,62,1,0.6037,0.6037
+b4e127ce-001b-5e2b-938e-d352669625e2,multivariate gaussian distribution,507,93,4,0.6037,0.5711
+ea37ee23-727f-5b0a-92c2-f77d4786fd14,alice parameter vector,523,96,1,0.6036,0.6036
+7c34b9eb-5f08-5899-932b-de4ff15ff75a,the new algorithm,92,19,1,0.6036,0.6036
+ac8e4b5e-bc5a-5477-9678-2f44a15cd67b,click through rate,572,105,1,0.6035,0.6035
+f82b01ec-d052-5fa4-8e41-52b67782a792,implement the algorithm,271,52,1,0.6034,0.6034
+f88c5bd8-ef34-551e-bdf7-02f5d4d8826f,recommender systems problem,521,96,1,0.6034,0.6034
+8958fb46-a8a8-5e51-bd42-19c05325933f,algebra by yourself,86,17,1,0.6033,0.6033
+0262325d-a423-5074-8739-8f7eefc774ed,logical functions like,246,47,1,0.6033,0.6033
+e675da8b-efe3-553c-b1e5-edf60083c52c,the log function,181,35,1,0.6033,0.6033
+5439ae0c-a73c-58f2-a771-6de65a35a243,to learn features,532,97,1,0.6033,0.6033
+d0a98727-4fd3-5d3b-8ca1-db2bd28aeea3,enough information to,352,68,1,0.6032,0.6032
+43fd480f-ad19-5fc6-9dbd-7d8290f140b5,error analysis and,338,66,1,0.6032,0.6032
+70f0005c-f2af-58b6-a976-d68942e831f6,of multivariate gaussian,510,94,2,0.6032,0.5944
+8b3ee479-1240-59d3-bb6d-8efb5942765e,higher polynomials then,178,34,1,0.6031,0.6031
+e8ce7f72-91c5-5af1-9299-23e42cbdcbac,one extra parameter,304,60,1,0.6031,0.6031
+4e1d7f40-a50e-5fae-82b5-ec3361830d32,my matrix some,140,28,1,0.603,0.603
+009f0003-5ad1-5d1c-8ffa-062a842ab61a,as computing sums,578,106,1,0.6028,0.6028
+86010fc0-bd61-5f23-ba20-2576b81bd79e,algorithms and regularization,221,42,1,0.6027,0.6027
+0673194e-07fe-5fb4-9a59-6322c1ae4377,example onto theta,375,71,1,0.6027,0.6027
+40f8c530-c56b-5840-90bd-7833c2494f3b,features scaling,113,23,1,0.6027,0.6027
+0a69864f-68e5-5b4d-a3ce-af5a1eaa5892,five matrix five,148,29,1,0.6027,0.6027
+a3a3637a-b5cf-5f9e-abbe-f0930860d662,so the contour,35,8,1,0.6027,0.6027
+f4d93022-7012-5e0b-a8ec-df76ff9ac11a,our theta vector,90,18,1,0.6026,0.6026
+aa247dad-4d2a-592f-a7a6-57e0ebf917f1,this magic function,141,28,1,0.6026,0.6026
+479e8436-7fcc-5fa5-81d4-63946f254b68,choosing what dimension,458,85,1,0.6025,0.6025
+1623874a-ac51-52c6-9a76-fe8353ba0e2b,doing linear regression,441,82,1,0.6025,0.6025
+4af69cbb-3b01-5583-a05b-8c72401fe3da,optimization objectives,534,98,1,0.6025,0.6025
+a2308147-2ed8-5251-94fc-e173c0c9f586,you write prediction,69,14,1,0.6025,0.6025
+69c32394-9ae1-53a3-b492-3437d81ecb2f,learning algorithm even,271,52,1,0.6024,0.6024
+237add12-46f7-59ac-ab85-871ca9da08fd,squared error function,26,6,1,0.6024,0.6024
+fa653c2b-5a6d-5ec7-9644-3cf383087415,learn the parameter,524,96,1,0.6023,0.6023
+4e58c95c-8f61-5dbb-8744-afacc0ef2aaf,trade in neural,288,56,1,0.6023,0.6023
+1d74a839-72d8-5159-80f9-c33c71e5ee24,choose neural network,287,56,1,0.6022,0.6022
+049caca3-ef24-5c28-b57c-2685d8ee1adc,delta equals,283,55,1,0.6022,0.6022
+32f5a646-5f71-5310-9a95-777eaacbd801,the input layer,250,48,1,0.6022,0.6022
+d12a8f86-9348-58d9-b157-09d19060cf01,function called cost,220,42,1,0.6021,0.6021
+3114210d-c2cd-59bd-a4aa-1f0334873344,low rank matrix,541,99,1,0.6021,0.6021
+d9117a66-c040-5017-9603-c986035f529a,see learning curve,565,104,1,0.6021,0.6021
+3223332f-ed24-55c9-8915-ff615fe0e811,with collaborative filtering,534,98,1,0.6021,0.6021
+17ca8284-5688-50f8-a6b1-e3f974718b84,large margin technically,367,70,1,0.602,0.602
+7707e7d7-ae74-5e27-8c80-c6b438665a45,the learning rate,103,21,1,0.602,0.602
+dae9b57c-921c-5099-ab7d-912053fdca0b,when lambda increases,319,62,1,0.602,0.602
+8bcd9bd0-d13a-506b-b272-d046541b0fb3,is linear function,23,5,1,0.6019,0.6019
+fd0ed038-a021-5a86-9c5f-6613a733396f,one parameter theta,32,7,1,0.6019,0.6019
+fb7888fb-cfad-5610-93ca-8e1c73d96d27,feature scaling becomes,106,22,1,0.6018,0.6018
+01ec282b-a448-5d68-9865-4ed78bd6484f,function square,153,30,1,0.6017,0.6017
+8f753454-b86c-5a65-91c7-5aff1ca6cfca,pca and use,465,86,1,0.6016,0.6016
+c67ba35c-742d-504a-93e0-a42c17f06d58,ten thousand matrix,115,23,1,0.6016,0.6016
+a0278d30-aad3-552d-b70f-4f3d51717ae6,compute something,445,83,1,0.6015,0.6015
+07c405fd-0d6e-5374-9414-93a7926e61a8,lower dimensional representation,452,84,2,0.6015,0.5926
+22320930-5df8-5eca-8837-6a18102a9104,so linear regression,25,6,1,0.6015,0.6015
+a8c181b7-7463-5aa7-9198-6b746293aa4c,using smaller neural,330,64,1,0.6015,0.6015
+91afab1c-66b4-5dda-b4cb-eaf61a78a9fd,design matrix then,111,23,1,0.6014,0.6014
+f4f9509b-2b5e-5aea-a208-c57d7d23132a,mapping that pca,460,86,1,0.6014,0.6014
+981f2e66-1609-5765-a601-219f0847950f,matrix transpose is,117,24,2,0.6014,0.5958
+741d4436-6102-5e47-96d3-0c3e581fab4c,on multi class,201,38,1,0.6014,0.6014
+e324c0aa-c736-567c-936d-291bf2f88753,ceiling analysis and,612,111,1,0.6012,0.6012
+0bd79a6f-0333-589c-acda-48b6d940a994,high variance problem,312,61,3,0.6012,0.59
+0d12660b-2540-5c40-87f3-6df7a8e03e78,matrix transpose,117,24,5,0.6012,0.5912
+1f644e4d-1a0a-5c20-8241-ba08c4839989,one more parameter,304,60,1,0.6012,0.6012
+3ceb0e0d-9c8d-5744-9df6-93e9983177d2,the features variable,132,27,1,0.6012,0.6012
+c06f2663-c900-5411-a71e-a3883f0d90f8,computing the matrix,540,99,1,0.6011,0.6011
+2cefee1c-403b-5c50-b976-98c9d964858a,returns multiple values,154,30,1,0.601,0.601
+e669c9dd-314c-53b7-b116-27302c13bcf5,svm with linear,403,74,1,0.601,0.601
+3e8d523b-959b-5c95-9f7c-2f1873ab6193,to predict malignancy,7,3,1,0.601,0.601
+350c13ec-1484-50c7-881f-597ab2732ff8,anomaly detection applications,492,91,1,0.6009,0.6009
+9b46b966-134c-56a4-b31a-630e892121b9,estimating the probability,187,36,1,0.6009,0.6009
+007eb5c7-277e-5e4d-89d3-fe7b2de3f368,the training error,311,61,1,0.6009,0.6009
+a06bb628-615d-5cde-ac1e-eb539da74ec9,useful algorithm when,465,86,1,0.6009,0.6009
+8b5548f6-3778-516b-8f6f-71eaa742358b,binary classification using,199,38,1,0.6008,0.6008
+9bb51007-16c6-5f2a-9a1d-18fedc61cdd1,vector machine optimization,371,71,1,0.6008,0.6008
+98606ed0-70da-5f96-afa7-3d1bb068c107,inverting ten thousand,115,23,1,0.6007,0.6007
+d28901c0-7ba3-5912-93fc-2de95a96f9a1,learn nonlinear hypothesis,227,43,1,0.6007,0.6007
+f5545813-69d4-5be4-a367-262e709bf4fc,vector representation,275,53,1,0.6007,0.6007
+9ee2a7d2-b0f4-59d4-bea7-30ead1fc1c6f,you implement pca,464,86,1,0.6007,0.6007
+a067df81-6859-52ea-b658-fbce05005033,binary classification,199,38,1,0.6006,0.6006
+506abcde-8aef-5a25-9264-78490d60741d,we vary theta,237,45,1,0.6006,0.6006
+0f1c77a9-4d12-590e-bb93-fdeb0507f751,have neural networks,242,46,1,0.6005,0.6005
+191df01a-e0c2-5c4d-aa26-fe08f2657bad,this notation x2,88,18,1,0.6005,0.6005
+0ca6fe88-693b-5a11-bad2-527b80cbc954,compression algorithm,451,84,1,0.6004,0.6004
+3623ab4b-86d9-5b25-a658-c644b321077e,kernels with logistic,392,73,1,0.6004,0.6004
+8e1a0d75-b101-5132-90e6-9f5de9559c16,histogram by default,497,92,1,0.6003,0.6003
+a548f117-e689-5d68-a507-fed3e7703f58,probability is parameterized,170,33,1,0.6002,0.6002
+27d30f44-373f-5448-89df-e77612272233,to estimate mu,478,89,1,0.6002,0.6002
+05be20bf-8045-5412-a026-02efd70b32ea,this cost function,186,36,2,0.6001,0.5787
+8a7870aa-660f-5902-9ba7-dcdb1c47cc23,vectors that estimates,479,89,1,0.6001,0.6001
+7c77b253-1760-52c9-b786-f1c893a73e1b,two lane network,295,57,1,0.6,0.6
+c3fca1ba-9175-5d03-8d95-4b7e436f2d3a,about training error,324,63,1,0.5999,0.5999
+80fde1a8-3f24-574a-9290-f9cc967af82e,the recommender,520,95,1,0.5999,0.5999
+8f32d85c-3ed7-5969-a82b-1b67d52efaf3,learning algorithm works,22,5,1,0.5998,0.5998
+9c5b7bb3-f2fb-58f8-a066-bba805abfd0f,look as gaussian,496,92,1,0.5998,0.5998
+1ae7364c-cea1-5164-b760-ce6c9b071d5a,neural networks svm,405,74,1,0.5998,0.5998
+68ca0348-93ed-57c8-ba95-da17a4a9068f,polynomial features,379,72,1,0.5998,0.5998
+bcc053a8-9c2b-5547-b255-b4bd5737bbde,the vector representation,275,53,1,0.5998,0.5998
+9ac7d74b-a575-54d1-ba20-316bd573e4dd,clusters to use,428,79,1,0.5997,0.5997
+d16e283b-71ff-55f5-89ca-0c06ba3d5752,delta equals delta,283,55,1,0.5997,0.5997
+06ec9937-4bed-599a-99e0-7bbbf92c1918,hidden units theta,236,45,1,0.5997,0.5997
+c8323ae3-d6d9-57cf-abc6-b44fe36bd1d1,two main dimensions,436,81,2,0.5997,0.5882
+bce9faa9-8379-5901-9967-a851e4525d09,matrix representation,275,53,1,0.5996,0.5996
+f3defadd-ccb0-585d-a065-8a06f9b70489,special matrices,80,16,1,0.5996,0.5996
+9fe04f1d-36a0-5b5a-8fb0-3d36b04d2614,to choose neural,287,56,1,0.5996,0.5996
+dde34aa2-d9cc-5bc9-ab81-5ebc4b816872,higher polynomials,178,34,1,0.5995,0.5995
+64588136-5140-50e4-853c-86f5711b7892,index vectors in,58,12,1,0.5995,0.5995
+2dbf17fc-9fe8-58e1-8dbe-9ad898a52d1c,to square projection,450,83,1,0.5995,0.5995
+6415537e-24d9-5c93-8841-29346c5ad118,data from dimensions,430,80,1,0.5994,0.5994
+b6375830-85c9-57ed-beb7-b7990688e725,parameters like theta2,93,19,1,0.5994,0.5994
+6cd54ede-ef5d-5f48-b800-034700b48966,paralleling the computation,578,106,1,0.5993,0.5993
+d5a776d0-e1ff-5c4a-97e7-562ab8db1f72,to like movie,542,99,1,0.5993,0.5993
+342b31e1-fed1-55a3-bdbb-9b53a5eaddc5,choosing how many,424,79,1,0.5991,0.5991
+6841b2f2-e27e-5b7c-8020-893b2bbbdd59,load data and,131,27,1,0.5991,0.5991
+f8866bd6-a967-543a-875f-a3131d081b8c,partial derivative,263,51,2,0.5991,0.5891
+a51ad466-8cc0-52fc-a6f4-31972feeb377,before using pca,464,86,1,0.599,0.599
+252724c3-fa93-593c-85bd-2b17d6d16cd7,matlab so delta,261,51,1,0.599,0.599
+14df51e5-2836-5819-8409-a5c82ee8846c,green decision boundary,376,71,1,0.5989,0.5989
+3ea1ff6c-15c8-57e3-bc46-7c61bcb7b399,the histogram kernel,401,74,1,0.5989,0.5989
+f9805cf9-3ea1-5b88-a25f-94ed667ae0f7,using support vector,393,73,1,0.5989,0.5989
+ab2ca159-301b-53f5-b368-c1352f90ef46,explain gradient descent,290,56,1,0.5988,0.5988
+80f4cb0a-a3ec-5729-9f72-f2bb1568bf5b,misclassification metric so,301,59,2,0.5988,0.5946
+1bf82cc2-e79a-5a7f-908f-c8ce283d616a,nonlinear hypotheses let,226,43,1,0.5988,0.5988
+0f26cfc2-65cd-578d-83ed-a9e8e7e858be,partial derivative intuition,268,52,1,0.5988,0.5988
+a0f57845-9d8d-5284-8a35-14e840077563,the algorithm work,567,104,1,0.5988,0.5988
+6f23f3ff-791f-50c3-bb43-d7c93a8bffe7,the partial derivative,278,54,2,0.5988,0.59
+579b2da6-378d-5b39-b0ce-7b80aa7a0cd9,algorithm as regularized,219,42,1,0.5987,0.5987
+0caa1533-e060-5922-baa5-d279a5a3e17d,implement pca before,464,86,1,0.5987,0.5987
+f709a549-c486-591f-b35f-9b32146c2064,index vectors as,58,12,1,0.5987,0.5987
+dca5f5b6-571b-58db-9118-1b88a0487bcd,variables that octave,132,27,1,0.5987,0.5987
+d36ad070-e884-5474-89fa-1c20a910136e,called linear kernel,396,74,1,0.5986,0.5986
+847b42e0-0613-57df-abd8-69d81f44dd92,to invert matrix,143,28,1,0.5986,0.5986
+7991fb00-79b8-55dd-849a-9a771fe1ec70,do binary classification,199,38,1,0.5985,0.5985
+949eb0c6-70de-5891-8c1e-67dd97dca2e4,error or classification,345,67,1,0.5985,0.5985
+da6c397d-2d20-558d-b546-6b59d2b81895,overfitting one disadvantage,330,64,1,0.5985,0.5985
+6f55ddf2-eb37-58b9-9e28-be0c665fff52,region where x1,175,34,1,0.5985,0.5985
+9223577d-7705-53cc-9335-fc739dcc61bc,convex function means,52,11,1,0.5984,0.5984
+e758ff1f-58d0-5a50-a925-f45b0c96293d,design matrix,111,23,1,0.5984,0.5984
+07d0a220-2fd4-58d1-8cb1-f4b6d791920d,into vector,58,12,1,0.5983,0.5983
+6b0b3492-eda6-52af-9fb2-ea1345fa12f3,computing precision,347,67,1,0.5982,0.5982
+12db64fe-6bf9-5e2a-9d4b-493691555be3,logical function,246,47,1,0.5982,0.5982
+1e7e2673-64be-52d0-a50b-fc3fdd029d79,artificial training,599,109,1,0.5981,0.5981
+b906d37a-c481-5228-a0be-171fba9c49b6,covariance matrix sigma,446,83,3,0.5981,0.5765
+b0ffa825-96e6-59fb-aa75-1dcca4411e07,use regularized cos,219,42,1,0.5981,0.5981
+e6a7056c-da47-5e94-b878-c2c51ca77cdf,chance that tumor,7,3,1,0.598,0.598
+b666a8dc-16a5-5f8b-bf9b-d1ca2313a7bf,margin proof,377,71,1,0.598,0.598
+840c8c86-9deb-5602-b89a-248a4ca08dc9,these local optima,421,78,1,0.598,0.598
+b711632e-d387-5fcf-84f9-1d3f5372328d,error being high,312,61,1,0.5979,0.5979
+82e9e78f-896e-5443-aa0d-dcfbbcd67eed,predict malignancy or,7,3,1,0.5979,0.5979
+3783b969-853f-508a-82c1-db2a2711b12b,computing sums,578,106,1,0.5978,0.5978
+d68f04b9-6b5f-5e49-9300-cb80528bd3aa,function looks like,34,8,1,0.5978,0.5978
+1cd14ae0-853c-5c2d-89fa-feb7a5a9ef83,that matrix multiplication,77,16,1,0.5978,0.5978
+f29f93c9-8acd-5f44-8cfd-4155be3d2b3d,the feature falls,384,72,1,0.5978,0.5978
+ea8ccbb8-68e9-5beb-8489-5d37afae8479,than supervised learning,494,91,1,0.5977,0.5977
+b0fd050b-a9e0-55b7-8034-5d32f5960053,complex nonlinear hypotheses,227,43,1,0.5976,0.5976
+c511edb9-91a5-5e57-9c60-e254d502334c,help label data,601,109,1,0.5976,0.5976
+e665f9dd-1268-5212-80f4-dee0a0b29c92,my hypothesis generalizes,305,60,1,0.5976,0.5976
+bbf10e94-3ef6-5902-96ed-de5e2cffa38d,non convex function,180,35,1,0.5976,0.5976
+24686422-bfc6-54aa-8b6b-87064393b81f,some component and,610,110,1,0.5976,0.5976
+27b141a3-7749-58a4-8d9e-9ac6c477c399,training examples well,323,63,1,0.5976,0.5976
+10d55722-c897-5b60-b17c-b155895de918,you type figure,147,29,1,0.5976,0.5976
+be25bac2-fc4d-56f1-9b0a-38151a13942d,measure how similar,382,72,1,0.5975,0.5975
+ef0162b2-3737-5562-a326-821079db8f3a,evaluate the algorithm,489,90,1,0.5974,0.5974
+c649548b-c3ce-514c-be4a-6371c88afd2f,layers reasonable default,287,56,1,0.5974,0.5974
+98d3fad0-7aed-5009-8105-550a00417b83,mu to estimate,478,89,1,0.5974,0.5974
+c0ba359d-1725-5bc9-b060-d0f8c0981fdf,than batch gradient,561,103,1,0.5974,0.5974
+0aa6ae07-97f3-5abe-ad3b-5b6b071ae19a,using larger neural,330,64,1,0.5974,0.5974
+2e733aba-7f3a-5c7f-938e-d370a3dbb52f,convex function,52,11,1,0.5973,0.5973
+c5f60c7b-5e70-58a3-b3a0-99fb64a54401,dimensional representation back,452,84,1,0.5973,0.5973
+e90b81c8-9695-58f7-ae1d-3922faa5383f,test set error,301,59,2,0.5973,0.578
+3bcde051-4739-5b59-aef4-20f364e52e7d,deeper layers computing,250,48,1,0.5972,0.5972
+fc9d8415-aa77-5a74-9917-29cdda03eb61,feature vector like,111,23,1,0.5972,0.5972
+b246b592-e937-50a5-9dcb-eada80866d1a,complex features and,252,48,1,0.5971,0.5971
+899e1470-c21d-50b4-803e-14898645d343,do mean normalization,547,100,1,0.5971,0.5971
+3f9e8d2d-5448-5fb1-ad5d-5a46c35884eb,hidden units usually,287,56,1,0.597,0.597
+b92dd195-6e25-5430-a460-e1b858933fed,looking at learning,328,64,1,0.597,0.597
+4c5d81ed-e147-5c67-b6f2-dcae217b42b6,classification accuracy,345,67,1,0.5969,0.5969
+7ff8565a-b3b0-56df-aada-53d20dc8bab4,kernels and how,386,72,1,0.5969,0.5969
+e2412ff7-132d-5cc3-8629-ebeddad4471a,features using landmarks,386,72,1,0.5968,0.5968
+61345b90-f317-58ea-87f1-6a5931477897,support vector machines,363,70,3,0.5968,0.5854
+4f5d0de2-9caf-55a6-a234-170a16950a31,covariance matrix,455,85,3,0.5967,0.5683
+307b0a31-0866-5c88-a6f6-1c396cfebf36,high dimensional data,458,85,1,0.5967,0.5967
+3e6f9a0f-e21a-5153-a322-3a57bff2c066,computing unit product,370,71,1,0.5966,0.5966
+4c90ce7d-3b2d-5877-bf7f-4bfcb32c3b7c,my color bar,148,29,1,0.5966,0.5966
+5f292555-3239-548d-8da7-80ae154fe6a3,normal equation,108,23,1,0.5966,0.5966
+b6601dd0-8d5b-56ba-8c77-eb5e78ca22c3,one dimensional vector,444,83,1,0.5966,0.5966
+d806dbe8-5d20-57ef-a935-3db19d5afd0b,variance or 95,454,85,1,0.5966,0.5966
+52b0148c-8a69-5267-b1a6-676940056069,increase when lambda,319,62,1,0.5965,0.5965
+1dcdba23-b2f4-5ae6-bc90-4251ccdad485,contour plots,35,8,1,0.5964,0.5964
+56c017c4-2d0c-545c-98d0-db22e3753976,of an email,333,65,1,0.5964,0.5964
+5a90675a-4efb-5eb6-9ca9-fd2582c69141,parameter matrices theta,275,53,1,0.5964,0.5964
+8af390d6-6557-5a23-8b48-8251109f83cc,to predict accurately,352,68,1,0.5964,0.5964
+f76627ff-f590-516c-8e00-6e34a2e7c0e6,vector thetavec,274,53,1,0.5964,0.5964
+85b3a957-a773-5b7a-8812-a94dcc40d1ba,recommender,520,95,1,0.5963,0.5963
+3dc8fc20-b100-5560-a4c7-7ff7fc0af9b8,implementing back prop,288,56,1,0.5962,0.5962
+3fcbd96b-eb25-51ad-b82e-752468e3f2f3,training cross validation,486,90,1,0.5962,0.5962
+0a30dd52-c90f-5a2b-978c-1a8d336e3e3b,basically sum over,257,50,1,0.5961,0.5961
+688d89ff-143e-5643-a92e-8b4781d33bf0,display strings,126,26,1,0.5961,0.5961
+f7b0502c-c983-556c-935b-ab0aa4718b12,the parameters theta,24,6,3,0.596,0.5876
+9d416fec-4ffe-54c9-b34b-4cdbcb161031,data synthesis it,598,109,1,0.5959,0.5959
+b7ac1de5-9c6f-591e-b660-90dcb0e0bf8e,an element wise,139,28,1,0.5958,0.5958
+3556a415-aa63-5b9f-9326-c96d13677962,saying that probability,170,33,1,0.5957,0.5957
+ef9474c1-fdc4-5a9e-8d15-277d81a142d5,computation over different,578,106,1,0.5956,0.5956
+c8e98f00-2cef-58c1-88af-74239a28b8b1,data from dimensional,444,83,1,0.5956,0.5956
+737efcf1-70f1-5c16-ad0e-649c5192cb9a,knowing the tumor,8,3,1,0.5956,0.5956
+4c8c7e58-1ff1-5c17-85f9-ed464a188151,using multivariate gaussian,511,94,1,0.5956,0.5956
+a0f40d30-0d77-56f8-8819-40df4a0587b7,whether learning algorithm,313,61,1,0.5956,0.5956
+ce84d173-fc41-5fe1-ac23-a478d4e36495,deriving the optimization,527,96,1,0.5955,0.5955
+bb031b0e-1133-53bb-8cd5-dce1dc9c156c,linear regression with,93,19,1,0.5955,0.5955
+0aa690be-5346-54ec-bcc3-3d1231f29937,logical functions,246,47,1,0.5955,0.5955
+99336e4a-9512-5dac-9e3d-3fac27eaf270,learn complex hypotheses,227,43,1,0.5954,0.5954
+70bdb97b-aec7-5675-8be6-64bbb802fd25,of reducing data,431,80,2,0.5954,0.5892
+8b1f0688-76a7-5169-ab4c-7ed18a32b8a5,overfitting and underfitting,299,59,1,0.5954,0.5954
+876b4bea-7155-5060-83a8-fc67eec5d237,theta minus alpha,213,41,1,0.5954,0.5954
+a4bceb7e-1d93-55f5-a044-f7291407b8c8,scaling sometimes,96,20,1,0.5953,0.5953
+e4f2a69d-6fd8-5c87-b5dd-eeab09ecf1e0,to implement learning,137,27,1,0.5953,0.5953
+6f6b669e-6638-5458-83ff-09f0fd2649f3,learn features,541,99,1,0.5952,0.5952
+7b813e65-5f81-5840-a32c-c12b0bcc0272,minimize over theta,525,96,1,0.5952,0.5952
+77a7c63d-b789-5d8b-bb40-d7ee821c48d8,my cluster centroids,411,76,2,0.5952,0.5796
+01724801-b2d2-55a8-a469-0b07c4a9722f,so if tumor,7,3,1,0.5952,0.5952
+cab23e70-4056-5203-8755-d2068ba9cad9,term linear kernel,396,74,1,0.5951,0.5951
+190561b5-eace-5186-8f7e-cb5416bd5572,theta and update,42,9,1,0.5951,0.5951
+a8f22d58-1861-5a3b-9294-e86a7bc56a1f,three neural networks,331,64,1,0.5951,0.5951
+e5f283c4-57a4-5288-b31c-6bf2eb6170ca,hypothesis generalizes,305,60,1,0.595,0.595
+82062bd2-f2e3-5638-8298-fcc673d5ac63,reduced dimension training,460,86,1,0.595,0.595
+3590ab6e-1ded-5723-865c-aaac459c7b93,decision boundary and,175,34,1,0.5949,0.5949
+1de50669-9ab0-533f-a46f-12b2064b5afe,how we optimize,195,37,1,0.5949,0.5949
+52919736-1f6a-58c0-9a18-4194ed3edbf2,my parameter vector,523,96,1,0.5948,0.5948
+4e4b8b01-cf2e-5d86-a50a-4c37294db2ae,re using gradient,527,96,1,0.5948,0.5948
+79cf4737-eb12-5890-87f4-072a0ddcb81e,the svd outputs,447,83,1,0.5948,0.5948
+81f0674c-9dd9-5853-b7d3-b471d646a23c,analysis or pca,438,82,1,0.5945,0.5945
+1609995f-d36d-5f0c-964a-8c934fffb010,means in computer,41,9,1,0.5945,0.5945
+cfbc4c93-b59f-58cf-bf5e-b1322fa70732,cost function as,185,36,1,0.5944,0.5944
+a72e02e1-5199-5f06-ac10-4cc14147492f,gradient descent algorithms,92,19,1,0.5944,0.5944
+0a7490f7-3a66-5de3-b33c-366f8062966d,precision means that,347,67,1,0.5944,0.5944
+99cf0555-edc6-5ba2-8919-d6f9699f8795,this higher autopolynomial,178,34,1,0.5944,0.5944
+ec748a08-69e6-5887-a57b-0366806a5f18,commonly used algorithm,438,82,1,0.5943,0.5943
+9f845381-4c2e-5d09-b317-e64b446485e6,dimensional data very,458,85,1,0.5943,0.5943
+0891bcf3-970e-5708-ad59-084b2cf69851,your matrices theta,273,53,1,0.5943,0.5943
+2e994eb5-333a-5043-972b-312928c4691e,clusters one method,424,79,1,0.5942,0.5942
+76ccf004-90af-581e-a690-c0acb1ce9aae,our cost function,185,36,2,0.5942,0.5788
+a579166c-4b85-5e2c-b49f-3584121b77ec,color bar then,148,29,1,0.5941,0.5941
+d1ede31b-9708-5040-89a6-79a226dc7740,learning regression first,300,59,1,0.5941,0.5941
+da324705-a6ca-5f87-a6f6-bf534f5c6444,cost function simplifies,186,36,1,0.594,0.594
+5e845e01-a44c-5d15-b188-07b9ee06e641,develop an anomaly,476,89,1,0.594,0.594
+154bc195-8eda-5479-9110-8eafdd0abf80,so if alpha,47,10,1,0.594,0.594
+39566c89-09e2-504c-a88d-53a2e0a292b2,the parameter,524,96,1,0.594,0.594
+bc063e62-bbf2-56a3-87de-ea49fbbd350f,identity matrix i3,129,26,1,0.5939,0.5939
+b138ef4b-317c-5806-846f-4546ec314506,margin classification,369,71,1,0.5939,0.5939
+68567ff2-8281-5626-9caf-0659144d40f5,gaussian distributions,505,93,3,0.5938,0.559
+0c7d1f81-565f-5de2-a183-24bb1bcbaa98,on clustering,426,79,1,0.5938,0.5938
+fe3a9570-22f0-5ef5-8ba8-1b5475657908,plot these functions,29,7,1,0.5938,0.5938
+cba9d5e6-d8aa-5d4c-88e3-b7ab0c0900cf,hypothesis will predict,173,34,2,0.5937,0.5908
+54d19476-56aa-5068-9f26-2863c12ade38,give convex optimization,184,35,1,0.5936,0.5936
+4ee737b7-9af8-5bd2-82d2-28904cb71e74,learning rate,103,21,1,0.5936,0.5936
+dc15a34e-b779-55bd-9513-bcac1f32b63d,referring to matrices,56,12,1,0.5936,0.5936
+a6d2034a-c071-52f6-8222-23944d6ea7c3,the learning regression,300,59,1,0.5936,0.5936
+d5e01ff7-6e6c-54bc-974a-2b6df8958444,algebra tools,86,17,1,0.5935,0.5935
+1b5952cb-892e-5914-a49c-58bcb97e153c,multiply it elements,66,14,1,0.5935,0.5935
+77cf657c-fc6d-5060-8d9d-b3f71441b6c2,vector inner,369,71,1,0.5935,0.5935
+1a1faf50-b998-55f7-bfc1-ebb8c9327941,called precision,347,67,1,0.5932,0.5932
+ff268ac0-dda9-5151-8844-7032a400101d,to rate everything,544,100,1,0.5931,0.5931
+95ee2125-1ca5-5516-9d70-b6269bd40877,using classification error,345,67,1,0.593,0.593
+5ae71528-8b30-5225-8ec9-d921fab00d8a,clustering logarithm,413,76,1,0.5929,0.5929
+6c119068-94d5-51dc-a249-b869f047f460,for redundant features,515,94,1,0.5929,0.5929
+ffbeb145-3961-59f7-8600-f6a5b79a6a8b,octave search path,153,30,1,0.5929,0.5929
+513eb090-7811-521c-b652-55bbd208be73,the linear kernel,399,74,1,0.5929,0.5929
+cda4b779-7d27-5f15-a281-227f15f9152d,learning algorithm how,303,60,1,0.5928,0.5928
+a99e3db7-c507-5979-9cdc-afb522be3efd,predicted housing prices,75,15,1,0.5928,0.5928
+c895649a-04e3-5ae1-90d4-d74a5bcf695a,probability,170,33,1,0.5928,0.5928
+b763c969-3811-5b0d-a630-681b57695422,reshape thetavec let,274,53,1,0.5928,0.5928
+3f4a6b97-09ed-5d5b-b85e-8a3c7efb1e4c,the optimization,375,71,1,0.5928,0.5928
+25372ea3-2125-5c6a-9b5e-4899d2190578,inverting thousand,115,23,1,0.5927,0.5927
+3be0fdc7-6078-5a1e-99be-ba84868308f4,theta little bit,213,41,1,0.5927,0.5927
+93c7040f-3a00-555f-b9fd-c1e299370749,my gaussian kernel,394,73,1,0.5926,0.5926
+b99cb98d-00b5-5125-bb0b-444ec3ae4d09,parameters theta on,317,62,1,0.5926,0.5926
+0f60c95e-89b9-53d5-aca9-f0baa5fda5de,variable prediction,69,14,1,0.5926,0.5926
+1219a99c-b704-5fdc-a299-5620b982a212,decision boundary is,175,34,1,0.5925,0.5925
+2e33ec39-067c-5b98-a0fa-bbf91ce69fe7,backpropagation is computing,268,52,1,0.5924,0.5924
+a3252df1-fe1a-5791-bd5e-dcecdb883b53,doing gradient,285,55,1,0.5923,0.5923
+1c819b97-4923-5f21-93c0-67e3982a7322,clusters or how,424,79,1,0.5921,0.5921
+8b7051b2-c4b9-5982-ac30-d1bc7825362f,features can then,252,48,1,0.5921,0.5921
+7e4a4d12-8354-5cb5-a7ab-75aad55533e3,redundant features duplicated,515,94,1,0.5921,0.5921
+460be7ea-b198-5b7d-bf00-dae6f6cea1e0,with multiple variables,87,18,1,0.5921,0.5921
+453f77d1-82ca-5d8b-8b65-af6338ba94b7,complex nonlinear classifiers,379,72,1,0.592,0.592
+91aa0181-e90c-57ec-97d2-a7c87ae9d9f9,by five matrix,148,29,1,0.5919,0.5919
+d352378b-6742-5ab2-bd42-877f1565a06b,my desktop and,131,27,1,0.5919,0.5919
+05d661eb-7c94-5424-9922-d9db9daf6c77,training examples with,387,73,2,0.5918,0.584
+72270c48-ca76-5e6e-888a-114727ea0da3,some anomalies,502,93,1,0.5917,0.5917
+72f0fc32-95ef-53c2-802e-d0db74d60d39,sum the diagonal,143,28,1,0.5917,0.5917
+85e70ddb-b742-58db-b874-038f1dd0d79b,spam word,333,65,1,0.5916,0.5916
+c90fed78-7c99-5427-ba82-6b9a1e3ccd1a,theta matrices,273,53,1,0.5916,0.5916
+c3615f21-18ee-569e-a565-e13deed06ae9,learning rate threefold,103,21,1,0.5915,0.5915
+cb215317-914a-5d35-acab-8a7a43387d16,to evaluate learned,299,59,1,0.5915,0.5915
+d9a53bce-5645-5753-b187-110f1838738e,your learning curves,324,63,1,0.5915,0.5915
+44b55380-9040-56f6-88fc-361fcb68b2b5,displays the string,126,26,1,0.5914,0.5914
+ed540c7f-ad4e-5890-9560-5379de891e59,with multiple features,93,19,1,0.5914,0.5914
+42b52cb6-aa4e-5c76-b349-e6bdc9e64194,matrix transpose times,448,83,1,0.5913,0.5913
+b1e739ed-f4bf-5ab9-88b1-47cccc8fae9c,x2 subscript,88,18,1,0.5913,0.5913
+9d0b4fbb-a314-58ed-82f0-cd0b53219198,algorithm does matter,405,74,1,0.5911,0.5911
+2abdd361-a196-5dc0-b637-588944322d42,compute delta,263,51,1,0.5911,0.5911
+d6613951-8169-538f-b56e-3f42291f401f,delta correspond,162,31,1,0.5911,0.5911
+1ecfd0e4-24f0-5350-85e7-9efc014e6f24,misclassification metric,301,59,2,0.5911,0.5893
+f29dde86-9e3a-5879-b132-de09e63dd241,prints out,126,26,1,0.5911,0.5911
+12d44c81-bd48-59d3-aa51-efd99eec385c,spam and maybe,333,65,1,0.5911,0.5911
+a43014ea-8cd9-5835-8976-9285184a2b53,forward propagation,240,46,1,0.591,0.591
+e998a01b-b5b8-544b-b83e-518ed0eb58d8,in linear regression,25,6,1,0.591,0.591
+78c64bfb-d6a8-5eb3-b53f-f4b73b3c30f8,my octave prompt,125,26,1,0.591,0.591
+894ea224-7174-5364-9411-5695778fdd2f,computing decision boundary,379,72,1,0.5909,0.5909
+7089f57c-546d-5fb5-874a-d8f8a78b3325,decision boundary than,365,70,1,0.5909,0.5909
+fed026d7-c59d-5cdc-9925-2e2d8fb6fbdc,best algorithm,405,74,1,0.5908,0.5908
+5f88d985-078f-5487-b53f-d4f91451a9ac,parameters theta0 theta1,92,19,2,0.5908,0.5882
+733971ea-9104-54f3-91d0-978344b79c4f,so using kernels,392,73,1,0.5908,0.5908
+29fc5a8d-416d-518d-98f2-4c2b41b3f418,transpose inverse transpose,117,24,1,0.5907,0.5907
+98d97ace-117d-54fc-aa4a-92e5c2311673,using rating,524,96,1,0.5906,0.5906
+3e844ed8-61bd-5178-80fc-91ce6e9d5c47,data around in,130,27,1,0.5905,0.5905
+a0707302-63b9-5de9-9779-b67d28193f8c,the vector sum,66,14,1,0.5905,0.5905
+6e89689d-7f8e-5902-b2c0-0ca0ad598d1a,boundary would predict,385,72,1,0.5904,0.5904
+8841cc0f-a997-51cd-829d-647081ead266,reducing the data,461,86,1,0.5904,0.5904
+9151b724-512d-5bc2-951c-3a95fed1af37,units in layer,273,53,1,0.5904,0.5904
+bfe8cb50-46cc-5df1-aeca-6456403a4f7a,useful algorithm,465,86,1,0.5904,0.5904
+045b2477-9ca5-5437-a05d-a412d97f0479,gradient descent in,549,101,1,0.5903,0.5903
+3aa2a7ef-6b3d-5f95-94ed-9da1a45f5fd8,me feature vector,388,73,1,0.5903,0.5903
+f422390a-52d6-5747-964d-e2f176a77175,character qualification step,593,108,1,0.5902,0.5902
+983acc17-94b2-565b-9d2f-59de9d2416e5,equals 360 theta,36,8,1,0.5902,0.5902
+7b1de8b5-1a45-509b-8050-5973b179069f,that says probability,170,33,1,0.5902,0.5902
+c3ea5d79-652a-5524-b095-fb3dafe9a7d0,or display variable,125,26,1,0.5901,0.5901
+ba4bc870-f348-519a-8d46-eeeb88051f99,parameter theta one,32,7,1,0.5901,0.5901
+483b1998-639c-5c93-8a6b-ba7e584c1d02,vector theta,374,71,1,0.5901,0.5901
+18e8b397-1979-5766-a25b-6e9829edfdac,describing logistic regression,254,49,1,0.59,0.59
+c4ce6eed-9526-5fac-8393-12e3d931ea2a,human expert confidently,353,68,1,0.59,0.59
+2b40d93f-aa6f-5d33-aea0-2598c55b3d69,learning curves will,324,63,1,0.59,0.59
+2d27ad4f-1618-545a-8947-a8f5c8760b2c,per row maximum,142,28,1,0.59,0.59
+1f13e402-b085-5480-ada6-8f7ce5f59f88,writing code,69,14,1,0.5899,0.5899
+2b980083-0e2e-5fc1-9ffe-7723e57df4b7,my first feature,380,72,1,0.5898,0.5898
+ca666dd2-5b77-5229-aeaa-f2816b7ceb6e,smaller neural network,330,64,1,0.5898,0.5898
+37abc0ee-4607-5e85-869c-b70925372291,hypothesis will generalize,305,60,1,0.5897,0.5897
+e8392b9c-73fb-508f-be3f-2f4467dbb6a8,margin proof works,377,71,1,0.5897,0.5897
+d16ba2de-840f-5dac-974d-7587f07f58b8,the large margin,367,70,1,0.5897,0.5897
+0dcb111f-2552-5ae3-9f63-af7aeb903f92,plotting my hypothesis,29,7,1,0.5896,0.5896
+b4bd0380-5440-5202-95b6-eb644eb024b8,price is quadratic,105,22,1,0.5896,0.5896
+24579b6b-2a70-55ae-9011-887c7011f503,save figures in,146,29,1,0.5896,0.5896
+bc507e3c-bebc-586d-a88a-95855845ea43,software to plot,37,8,1,0.5896,0.5896
+46a4454b-06bb-5cb9-8b76-4edb1da6a358,do autonomous driving,295,57,1,0.5895,0.5895
+70d1147e-0c3f-5bea-bed4-14d85c8f98f1,how delta really,161,31,1,0.5895,0.5895
+a213362a-3081-5e30-acbf-10e0b8221ad9,convex optimization problem,184,35,1,0.5894,0.5894
+8482da81-881e-5497-8c3c-a02bd1a3cb4d,example x2 test,481,89,1,0.5894,0.5894
+e058ac11-f0cf-541f-b24f-cac0535d49d0,on my desktop,131,27,1,0.5894,0.5894
+607b72e9-7b7e-552c-9b82-103bd7cf36e6,reducing data from,431,80,2,0.5894,0.5779
+4dd912a7-48ea-583f-919d-114269a23733,column wise maximum,142,28,1,0.5893,0.5893
+9b7f4d9d-1b41-537d-a555-a807f8b614f0,compute derivative,279,54,1,0.5893,0.5893
+6a870d80-0fee-5551-8e5f-81c0e1e8a0f1,multiply element,66,14,1,0.5893,0.5893
+516640d2-0dc0-59e9-bcb9-fa7799afa703,nonlinear decision boundary,379,72,1,0.5893,0.5893
+7c73864c-9d56-52b5-98b3-9df083ca50d7,ratio looks wrong,591,108,1,0.5893,0.5893
+4a1d2997-f0e0-5442-a634-e963587ef433,retain 99,454,85,1,0.5893,0.5893
+e57fcf2d-6bf0-5092-9bfa-d37d73b2ed8d,the matrix representation,275,53,1,0.5893,0.5893
+7d6529c5-cb94-52e8-8d4f-be4ecf58d37d,how delta,161,31,1,0.5892,0.5892
+8adeed82-d976-5b71-9e25-7f63121ace96,good machine learning,486,90,1,0.5891,0.5891
+890f512f-29a5-5be9-a8c5-aeb8a406a414,my features vary,394,73,1,0.5891,0.5891
+30079b21-8dfe-59c5-b844-c565ae56de90,hypothesis representation is,171,33,1,0.5889,0.5889
+f4869555-11ad-5e9b-8f39-344a5fc9f191,regression that more,87,18,1,0.5889,0.5889
+2b0fe8e5-f4e3-5863-b87a-05f9d99d2d3e,so x2 subscript,88,18,1,0.5889,0.5889
+2c3a8224-78aa-56be-8117-121a92f123f4,and sigma squared,480,89,1,0.5888,0.5888
+1ee1e3d3-8ece-56a4-86a6-9bcc7cc0c125,hypothesis are parameterized,236,45,1,0.5888,0.5888
+6523f1e8-c4ed-5145-b61c-d930ca0fd390,nearby pixels,590,108,1,0.5888,0.5888
+466e49cc-7860-5d50-9888-54e05e2fd12a,if transpose is,119,24,1,0.5886,0.5886
+75b821f5-6726-5577-840c-eb8134435034,reduced dimension representation,460,86,1,0.5886,0.5886
+e3afba42-e6d0-589c-acd6-e1a3d650b4b5,display strings so,126,26,1,0.5885,0.5885
+40e77488-e3cc-5b56-889e-5868c2a16030,doing gradient checking,285,55,1,0.5885,0.5885
+1af99e1e-759e-51d7-ba4c-e8bb842bb5f1,new cost function,359,69,1,0.5885,0.5885
+3ef0e6d0-b367-557b-991a-9d8dc2d0e69c,predict the value,353,68,1,0.5885,0.5885
+0f471044-1e70-538e-8278-66e93b8d24dd,create neural,285,55,1,0.5884,0.5884
+ef3ad1cb-2b2b-5c91-9eb6-b5b5231a3384,large artificial training,599,109,1,0.5883,0.5883
+6cea187b-a8b6-52a4-927f-b7b66c796c63,neural network representations,238,46,1,0.5883,0.5883
+ca0f0f8a-979d-5c37-aef2-206c1ed482f9,nxn matrix,447,83,1,0.5883,0.5883
+29dc2a8a-c6cf-567b-9a7e-392d6ec90f57,your functions,152,30,1,0.5883,0.5883
+5dd14f63-8997-5f72-9ca3-31e2a62547e2,learning curves may,323,63,1,0.5882,0.5882
+9713e1ca-2433-5ede-ad99-321bd5dda90e,training error vary,318,62,1,0.588,0.588
+22e08e51-311b-5c4f-a499-14b8b04812ab,say cluster centroid,411,76,1,0.5877,0.5877
+d9218bd5-4509-5056-9409-4ddde71ce0a4,having simpler hypothesis,208,40,1,0.5876,0.5876
+0e5ce85a-1525-532d-9b08-3c87e71d9ad6,in my desktop,131,27,1,0.5875,0.5875
+39b2276c-e40a-576d-bb7f-cbb22f155743,kernel some svm,398,74,1,0.5875,0.5875
+48145f27-769a-5b15-8081-86f9db2016fe,how vector inner,371,71,1,0.5874,0.5874
+7ea85558-3820-5938-9f2d-b91938f96fba,maximum element in,142,28,1,0.5874,0.5874
+52ac0def-7094-54bf-bf63-0070acde2e8e,simplification that theta,374,71,1,0.5874,0.5874
+4b383f80-cab1-5b35-b8ed-e3594ba6c5b7,vector and theta,376,71,1,0.5874,0.5874
+6c97261f-a858-593c-a85f-c8602dfdf434,contour figures,35,8,1,0.5873,0.5873
+8f5ab29f-5385-563b-a899-a5de5d08c6c3,how learning algorithms,206,39,1,0.5873,0.5873
+35975802-3794-59a3-978b-37f958398e20,regression this summation,257,50,1,0.5873,0.5873
+33ff095a-a6bb-530f-854f-32d9072fb7a3,max element of,142,28,1,0.5872,0.5872
+b7ab9a3b-8a3f-5e39-870c-7d88f0f35d74,the contour figures,35,8,1,0.5872,0.5872
+6d6b7ef8-1d54-5ea0-b8ff-ba2bccb632aa,low dimensional representation,452,84,1,0.5871,0.5871
+3028e1fb-687a-5992-8a73-2a101af122f0,magic function,141,28,1,0.5871,0.5871
+a8258563-3bf2-5843-a470-f5c6e5748cb7,piece of email,333,65,1,0.5871,0.5871
+fbc7f6f7-04d2-5737-9ed3-0b7558db3a9b,likelihood estimation,187,36,1,0.587,0.587
+cf72440d-e02a-51e3-90da-c7d97c65ef19,represent neural networks,254,49,1,0.587,0.587
+1a165bb1-19c0-573a-9cfa-54179d6969c5,fit the parameter,179,35,1,0.5869,0.5869
+1499b132-9f4e-5dbc-82bf-35c7137e3ac3,multiplication,70,14,1,0.5869,0.5869
+f6f8f591-c91a-5f90-9df3-e92a182ebacf,theta one corresponds,31,7,1,0.5869,0.5869
+d31e1534-3b1d-5e29-a935-48f6c87fbb93,this second column,75,15,1,0.5869,0.5869
+ffceaba8-f0a7-51ce-9e92-687a9e774901,using regularization now,215,41,1,0.5869,0.5869
+acbd08a6-d7a7-52ca-8168-a68a04a8b3f0,with the vector,66,14,1,0.5869,0.5869
+a5371eec-335d-5e84-945b-c89fc0b30cce,second parameter vector,402,74,1,0.5867,0.5867
+d215932a-b2c3-5da5-b746-da8875a77d05,quadratic model like,105,22,1,0.5866,0.5866
+afc99fba-0324-5c14-850b-3a36df80871e,printing small number,126,26,1,0.5865,0.5865
+ec992e1a-267e-5764-984b-cbc599ce48ab,the help command,129,26,1,0.5865,0.5865
+1cb4f016-60ba-5fd3-be7d-e6e7c1485829,my fifth hypothesis,305,60,1,0.5864,0.5864
+0b3befe6-4c63-58a0-9487-f6fe20d01b28,your time depending,336,65,1,0.5864,0.5864
+4a9430e8-288c-5036-8c9e-04b80cf826c7,lambda increases,319,62,1,0.5863,0.5863
+2aeee168-1b15-575c-bbce-2dfb4df9f7ad,theta vector,90,18,1,0.5863,0.5863
+ceda36bd-3e0c-5d23-a6f5-579345bbc030,to evaluate hypothesis,299,59,1,0.5863,0.5863
+c2e3e65c-9700-5134-bdfd-746ebee287f1,training examples onto,431,80,1,0.5863,0.5863
+58e0544f-ed3f-50b7-8770-48517560ffc4,error is high,312,61,1,0.5862,0.5862
+373377fd-a6f0-52d3-8704-706bab184ec7,linear kernel so,396,74,1,0.5862,0.5862
+84adb105-a0c3-574f-978c-13948b4d015a,parameter sigma,383,72,1,0.5862,0.5862
+eb2248af-5c2f-5bce-9f5e-5f2fc0aef60a,matrix multiplication there,75,15,1,0.5859,0.5859
+0ebc132c-46be-5076-ac84-09e8b345111a,multivariate gaussian model,512,94,2,0.5859,0.5732
+67e94946-74f2-533e-80db-944a13750b7c,my desktop octave,146,29,1,0.5859,0.5859
+67ec46e2-7c8f-5b33-9264-f883951ee5d1,regularization then,215,41,1,0.5859,0.5859
+b3caf452-bf25-5575-b20a-896b772a13c6,cost functions and,186,36,1,0.5858,0.5858
+60912855-a2a4-5f1a-a445-ef543601db38,do features scaling,113,23,1,0.5858,0.5858
+94878e81-d978-532f-bb40-96fbd17a3ebf,the parameter theta1,92,19,1,0.5857,0.5857
+574d630f-adff-5a9a-a50d-1a1777300a50,first compute something,445,83,1,0.5856,0.5856
+6b8e0e13-0715-526b-a1be-73669239076f,of gradient descent,549,101,1,0.5856,0.5856
+62bf095c-090e-5b3c-ba43-1e780c6913c4,sigma squared and,480,89,1,0.5856,0.5856
+f2d900eb-9bac-5414-be34-7eeb7c6f995f,some machine learning,599,109,1,0.5856,0.5856
+26b99158-5895-567c-aaeb-5ab8b420adb0,svd and functions,446,83,1,0.5856,0.5856
+f051a530-863d-5280-bb9b-36ac7503d9a7,features x1,380,72,3,0.5855,0.5798
+c5939890-d5e1-5cd0-baa3-6523a2464d94,image and expand,590,108,1,0.5855,0.5855
+c7f92891-6ef8-574d-a86d-fefd670df9bf,lists my variables,132,27,1,0.5855,0.5855
+23dbb67e-26fb-5630-9b89-ba61dfe37a3c,test is anomalous,467,87,1,0.5855,0.5855
+b1cf4efb-131c-525a-b1c3-66bda9a2f6a2,my random variable,128,26,1,0.5854,0.5854
+fad1e94b-4978-54c2-b838-0fe2b8bda919,options and sometimes,336,65,1,0.5853,0.5853
+8d9c5cfa-b44e-5f82-8923-c761861c534f,pca as compression,451,84,1,0.5852,0.5852
+cec42778-e4a0-5156-a365-388a59a9d80f,three dimensional vector,66,14,1,0.5852,0.5852
+25e7070c-acfd-5c2f-95d7-89c095dd98be,editing your functions,152,30,1,0.5851,0.5851
+7eeadf25-e557-5b2a-a8b8-9b1bd3d583d3,on clustering problem,426,79,1,0.5851,0.5851
+519df290-2bb7-55a6-8676-f9bc4141aad7,compute theta,112,23,1,0.585,0.585
+de4ad3c9-e163-5068-8d3f-90d3bc581008,predicting equals one,174,34,1,0.585,0.585
+024e8373-a45c-5dc7-b803-08cbf1bbb068,this gaussian random,128,26,1,0.5849,0.5849
+193e38a5-5f2c-5f61-93dc-494f24b7a8d5,performing forward propagation,266,52,1,0.5848,0.5848
+6f44823d-cef5-542c-963f-fe15dc4a9f60,positives the number,347,67,1,0.5847,0.5847
+ecf846b1-4560-5732-91f0-e48c2ad0df91,retain 99 of,454,85,1,0.5847,0.5847
+258d19a8-8437-532a-84eb-10357cd2cd18,the function squarethisnumber,152,30,1,0.5847,0.5847
+c495549b-046a-5706-ab6f-d8d5b0b7bfdb,visualize the matrix,148,29,1,0.5847,0.5847
+58bdbfe6-ac3a-5f7e-bb13-ed111c9ccbd4,our training error,311,61,1,0.5845,0.5845
+36eff228-7de4-588a-8d05-5cbcd150a094,square errors,26,6,1,0.5845,0.5845
+082e518d-d8f5-5e95-8f54-570187db1890,after one gradient,283,55,1,0.5844,0.5844
+b195f851-acec-5db4-9b5b-e89d696e3ad1,compression to choose,428,79,1,0.5844,0.5844
+ae68f380-6c2d-5aee-846b-1ae61101e1e5,sigma squared times,480,89,1,0.5844,0.5844
+ed195bd8-2f7d-505f-ba90-fccaedfb7d09,for multi class,201,38,1,0.5843,0.5843
+87800404-4d19-5cdd-9b14-a7f162cdab89,the find function,141,28,1,0.5843,0.5843
+bc6a1bc3-5f16-5ce0-a300-db1dbe3c2ade,this inner loop,557,102,1,0.5843,0.5843
+de8dc77c-753b-54de-9f35-9c4ae96d0003,distortion function,417,77,1,0.5842,0.5842
+3bf47d27-ee58-5afc-ba74-7e9078e86704,gonna predict eve,546,100,1,0.5842,0.5842
+51c05d02-8c12-5c1c-9084-6a235ee5ce69,like romantic movies,530,97,1,0.5842,0.5842
+249c5f78-67f4-5e2d-b4f1-3e6a93afa719,octave prompt to,125,26,1,0.5842,0.5842
+afe63a00-4bec-576d-890a-18bcda3d479d,the nearby pixels,590,108,1,0.5842,0.5842
+a90946d9-e608-5aa9-984b-d3f9aaf17db1,large margin there,377,71,1,0.5841,0.5841
+d9292afe-3adf-596a-a022-a7e118251d3b,trying to optimize,258,50,2,0.5841,0.5802
+2f71cb6a-2f1f-507b-b584-d0972d52c79d,so the matrix,56,12,1,0.584,0.584
+84132ec1-19c3-5303-9dcb-b99c6651046e,of logistic regression,171,33,2,0.5839,0.5721
+395de67b-7b4c-52fb-89a7-f7e93ddef742,about partial derivatives,268,52,1,0.5837,0.5837
+ba8a2cd5-fa0d-5439-b36a-2cdfda78c069,the squared error,26,6,1,0.5837,0.5837
+51b8cb73-480e-54b9-9f72-7d653d2e6726,makes theta bit,213,41,1,0.5836,0.5836
+0ec33516-b75d-5bbd-89bd-49ede031d020,choosing the regularization,211,40,1,0.5835,0.5835
+24992eb4-3753-5e99-9e84-ebfc4271bb25,kernel would tend,394,73,1,0.5835,0.5835
+fa5e1532-ab81-5764-8c9e-53183a800fec,get neural network,254,49,1,0.5834,0.5834
+b19743ac-b7ed-5257-9156-8bc05e98b894,our optimization,525,96,1,0.5834,0.5834
+fdf463ad-35e3-51f8-8df3-30217b78d273,performance learning algorithm,355,68,1,0.5834,0.5834
+d536cf0e-bb67-52a7-8a74-f09e96533595,redundant features,515,94,1,0.5834,0.5834
+ef332e98-de12-5896-be67-5205e3bdd206,save figures,146,29,1,0.5834,0.5834
+7cf93e08-4a05-5722-8af3-6f9bc95e52f7,the kernels idea,387,73,1,0.5834,0.5834
+e0e59e39-8937-5617-8098-e824becb2c20,thematical property,141,28,1,0.5834,0.5834
+9845fbc3-0240-5d9c-90b3-2dccdd38cbac,are matrices,59,12,1,0.5833,0.5833
+4d6ce26c-6141-5206-b100-20d07037ed40,check if stochastic,563,104,1,0.5833,0.5833
+422b876d-975e-5f7e-ae23-b6c3d6746fb2,classification accuracies,345,67,1,0.5833,0.5833
+35de44c0-3583-52ad-b014-78af1b37e578,value of theta,31,7,2,0.5833,0.5771
+d68715e1-e829-5358-9c3e-376065d81cdd,summation term,257,50,1,0.5832,0.5832
+465997ba-17bf-5540-bfc0-4de030694e18,training neural networks,330,64,1,0.5832,0.5832
+cf35f5ba-4e09-5865-8d10-b1bd12e636c8,the covariance matrix,455,85,2,0.5831,0.5681
+55d81d45-2c17-54b3-8d3e-fbbfdf747b40,my regularization parameter,318,62,1,0.583,0.583
+623c0dc1-c651-5d8e-ad1e-0d55af222706,these hypothesis representations,237,45,1,0.5829,0.5829
+a65f22d9-9332-52d5-97e7-c137d8a45d81,neural network there,288,56,1,0.5828,0.5828
+96da7828-966e-54de-8db8-61789a5fb63b,equals delta and,283,55,1,0.5827,0.5827
+eee7bd10-23e4-57cd-bbd3-d22152517410,ratio looks,591,108,1,0.5827,0.5827
+32097cf9-c31c-5574-aee7-09373be30a13,this parameter sigma,383,72,1,0.5827,0.5827
+a22810dd-d7a0-5a5d-b41a-395b2d510637,feature falls,384,72,1,0.5826,0.5826
+7312dc94-e1cc-522e-9f68-a5b896555592,unit product transpose,370,71,1,0.5826,0.5826
+11dd05e4-b3a5-5c46-ae5b-219f340915b8,unit is computed,236,45,1,0.5825,0.5825
+42b0f578-d5f5-5b54-8e30-08aeae37f66b,matrices theta,273,53,1,0.5824,0.5824
+222006b2-094c-57a6-9142-302fee9f0f31,parameter theta1 there,92,19,1,0.5824,0.5824
+e5b98016-6e73-5fc2-9ff8-f6f3c5fcdb78,variance is retained,454,85,2,0.5824,0.5764
+c1882454-dc18-54e5-88ae-32eb40ae1578,matrix called covariance,504,93,1,0.5823,0.5823
+000b8d41-a049-588d-8ceb-494187a21f2e,my matrix,140,28,1,0.5823,0.5823
+1fb3b087-013a-5839-ad01-b263d96f2391,anomaly detection with,515,94,1,0.5821,0.5821
+383e946f-cc93-5ac3-a586-cd6cfe3145cf,theta minus,213,41,1,0.5821,0.5821
+2c314f9e-a109-565c-aee1-a7fb8724caa2,usually use epsilon,278,54,1,0.5821,0.5821
+19282f96-7c1e-54c5-9151-007adda803a8,looks more gaussian,497,92,1,0.5818,0.5818
+ede0d118-609b-5145-9204-2727c7881217,move the cluster,409,76,1,0.5818,0.5818
+cb41105c-0191-5666-8850-4132d2d96d71,the hypothesis function,24,6,1,0.5818,0.5818
+261eb88e-fedf-58ed-b0c6-b969d19af181,three theta matrices,273,53,1,0.5817,0.5817
+d8cc1fc6-ca1b-5b7d-ae96-01cb5990add7,cost function the,30,7,1,0.5816,0.5816
+5a12bfe1-fde8-5307-8c7f-521066034f1e,the training example,110,23,1,0.5815,0.5815
+c1eb466d-570e-5645-8663-a3d73fe12717,histogram with,497,92,1,0.5814,0.5814
+571d0d9d-dea6-57ed-99a0-56905a87cedc,training error and,311,61,1,0.5814,0.5814
+4d96fd82-5dd9-5c88-8532-8ace326b6035,theta bit smaller,213,41,1,0.5813,0.5813
+47182f68-016e-5fcf-99d4-dc07b4f0aedf,using landmarks,386,72,1,0.5813,0.5813
+4b550ec7-f7e8-520e-aced-93bf0473b7e1,dimensional plot,436,81,1,0.5812,0.5812
+6751d62d-53dd-5b13-a360-1dd128fc8826,hypothesis is,169,33,1,0.5812,0.5812
+52d04fc1-cd82-572f-935d-ea675bb79564,you compute,445,83,1,0.5812,0.5812
+6ac3c388-3658-5794-905c-c44ff9692645,average rating,544,100,1,0.5811,0.5811
+98570b84-2c79-50c5-a909-d886de16d0d7,back my matrix,140,28,1,0.581,0.581
+6d8c297b-05bc-5c56-ad59-61bf8be53845,hypothesis is telling,169,33,1,0.581,0.581
+57ce1f8a-7b1b-5031-ba77-ea0d5ed1eaa7,so sigma squared,480,89,1,0.581,0.581
+90ab0d0d-a793-5afa-8371-d6f12d6d3535,take your vector,110,23,1,0.581,0.581
+d8d71aee-cc8a-55e1-b531-83e757423199,eve rates it,546,100,1,0.5809,0.5809
+202012aa-79d5-50e0-992e-9d90a9bbd4a8,to construct matrix,110,23,1,0.5808,0.5808
+6470cfb5-de65-5b4c-8670-c50f505b6bbc,to write prediction,69,14,1,0.5808,0.5808
+c835cd61-8295-557a-83e4-d81e4e97e926,clusters so how,428,79,1,0.5807,0.5807
+a6300d35-4e8b-55f4-a2da-ea95c68d012f,to sum over,257,50,1,0.5807,0.5807
+b5a2e154-4417-5c73-8760-f634a7a3fd9c,default octave prompt,125,26,1,0.5805,0.5805
+e61b444d-62d6-5093-b201-2f63166e8b85,than gradient descent,116,23,1,0.5805,0.5805
+19c5c89e-49ca-5f30-b5b4-6937739ec3f3,varying the covariance,508,93,1,0.5805,0.5805
+c5dd3c0d-07ed-5a77-9ed4-df5874dcc961,doing linear,441,82,1,0.5803,0.5803
+36c73d7e-8c16-5c7e-8ae9-1872c5ad72c7,if theta one,31,7,1,0.5803,0.5803
+73cfc1f6-a4a7-51e7-be42-d879b86a7840,logistic regression what,357,69,1,0.5803,0.5803
+3f8ec244-2446-56a2-af44-7e7235879ec5,those nearby pixels,590,108,1,0.5803,0.5803
+3f6dff6e-58f8-55d9-8b09-b1e12fcc259d,the approximation symbol,382,72,1,0.5802,0.5802
+168dff48-f44a-5bdc-887c-5c8b158b0846,using kernels,392,73,1,0.5801,0.5801
+2c92bcd7-f7e4-5627-8af8-f575d2c55ba3,back an approximation,452,84,1,0.5799,0.5799
+1dbb0a97-24ad-5e75-b4f7-8130b26cd90a,means clustering logarithm,413,76,1,0.5799,0.5799
+2ef9a73d-564b-58df-9be1-a0743895b0d3,the regular inverse,216,41,1,0.5799,0.5799
+f72c50aa-ad31-5cdb-80ca-e0d04542147f,using kernels with,392,73,1,0.5799,0.5799
+f115fbc7-2f13-5ba0-96dd-ce89801e23d5,compute its inverse,112,23,1,0.5798,0.5798
+ebf75426-4594-56f4-a33f-f52c258d46d2,normal equation method,116,23,1,0.5798,0.5798
+a35fe54a-2a10-5834-b168-92544c0d6bbe,notation x2,88,18,1,0.5798,0.5798
+9b055c2e-3f55-5084-bfdb-1c28dc29df6d,input x1 and,245,47,1,0.5797,0.5797
+10d38f54-43ed-5c37-af3c-00746001addd,logistic regression where,404,74,1,0.5797,0.5797
+ba57668f-57d8-5509-803d-7d100cc4fae2,my matrix and,140,28,1,0.5796,0.5796
+4e845327-cf72-5c54-8de1-97b1b2f5df02,optimizing the second,361,69,1,0.5796,0.5796
+6109286d-8379-599c-9664-291ce7549878,feature vectors,542,99,1,0.5794,0.5794
+b112027f-799b-5325-adaf-83a231e02ffb,as large margin,367,70,1,0.5793,0.5793
+2dada2aa-b356-51f9-9f30-9e82a63b3649,model selection problem,303,60,1,0.5793,0.5793
+415842a3-81c3-550e-91fe-ee3dc6016707,implementing linear regression,162,31,1,0.5792,0.5792
+ecaf71c3-f8c2-5502-861c-623d3c8c0a92,my variables,132,27,1,0.5792,0.5792
+d2dd78e9-d9fa-54ae-9d2e-0cfce5074b71,octave prompt it,125,26,1,0.5792,0.5792
+3100357d-bede-5e21-acd2-c0d162f55174,photo ocr pipeline,593,108,1,0.5792,0.5792
+9bb9b8f7-df27-5fd2-9dca-8a15064a1204,run svd once,457,85,1,0.5791,0.5791
+a89ef20a-387b-5e63-92c3-ec26c13342cc,hypothesis outputs the,169,33,1,0.579,0.579
+43846863-75e4-5c8d-a0b6-4aa85c9af672,my feature vector,333,65,1,0.579,0.579
+a6c6d3bc-16a2-5039-8bb4-00a30bffd68a,randomly fixating on,336,65,1,0.5786,0.5786
+c1f6abc7-615f-5619-96f0-34de93028f32,an algorithm,37,8,2,0.5785,0.5785
+6950ff32-279b-579f-8720-c23dede1247c,for image compression,428,79,1,0.5785,0.5785
+208b79e8-8320-5b65-a644-fef8ac3cc1e5,matrix elements,56,12,1,0.5784,0.5784
+e6ee645b-e98f-53d5-873c-9a97da670bb8,just compute theta,112,23,1,0.5782,0.5782
+500f9342-1143-5339-b061-718d797cb51f,matrices and unroll,272,53,1,0.5781,0.5781
+fd0dac25-f8d4-52d9-9e54-e2d8f4351e88,an anomaly whereas,467,87,1,0.578,0.578
+d183d2cd-703c-548f-aad8-1b587cd4131f,rate any movie,544,100,1,0.578,0.578
+2231f701-5fb8-55ad-8f67-a4273e844fb9,approximation derivative,278,54,1,0.5779,0.5779
+e64408b3-dd07-5ceb-aeb6-1dbb0991d8c0,of clustering,14,4,1,0.5779,0.5779
+6d174cae-9a94-5332-8a5f-32a2f7fb0ad9,predict the price,69,14,1,0.5779,0.5779
+e91691f3-1c33-5650-8444-d52d3ba31abd,the transpose matrix,216,41,1,0.5777,0.5777
+6b67ea7a-4152-5b86-8f75-68a9069b3ce0,elbow method is,426,79,1,0.5774,0.5774
+42428c54-fba0-5254-83f0-221510dc542a,exponentiation function,382,72,1,0.5774,0.5774
+98ce3b51-5b94-5ad0-b7a1-d5b5ea5f94d4,features to find,542,99,1,0.5774,0.5774
+e45e331f-4e35-5ad1-9d08-1854d811ad50,illustrate forward propagation,266,52,1,0.5774,0.5774
+b4763fc3-5d58-549c-bf07-a178062545f2,linear regression there,441,82,1,0.5774,0.5774
+534e7541-00f8-534e-99d6-e4277914d782,dimensionality reduction algorithms,436,81,1,0.5772,0.5772
+16db73df-9174-58a0-89d9-6d793b392fcf,my weight theta,266,52,1,0.5771,0.5771
+4d347e2a-26c3-5840-961a-a161eb1fc6e3,ways to compute,445,83,1,0.5771,0.5771
+ac59669e-024e-5d06-bdcc-d6d1be43844b,having smaller values,208,40,1,0.5769,0.5769
+3be34544-f0a6-5e1d-b90c-6c7823eef185,need logistic regression,404,74,1,0.5768,0.5768
+0cc9e2df-c051-50e8-be92-38292cd1e839,some parameters theta,537,98,1,0.5768,0.5768
+db4d99a7-486f-5cf2-96d9-38e63181c6ee,and apply pca,452,84,1,0.5766,0.5766
+7be07613-9e65-5c9b-b386-6326d8d7b24f,algorithm has high,325,63,1,0.5765,0.5765
+32535259-b15e-54e8-8cc7-79d13113ea2e,compute something called,445,83,1,0.5765,0.5765
+dfe84ab4-c19d-58e9-a40a-ba74f8995a90,fit the parameters,179,35,1,0.5765,0.5765
+7e37f751-54a5-5842-b269-885d10697824,normal random variable,128,26,1,0.5765,0.5765
+4a35659d-d309-5410-9c21-7c7fe11554cd,the feature vectors,530,97,1,0.5765,0.5765
+29904d9c-e4a2-5f65-acde-4fa0e93bfc65,theta one zero,31,7,1,0.5765,0.5765
+56eec82f-95a9-5d4d-ae2d-085c67908d03,the svd function,446,83,2,0.5764,0.565
+ae15e6ea-414c-5a30-b3cd-c251e5644914,regression or svm,404,74,1,0.576,0.576
+f5a2fa56-a461-5255-bffa-4a636f1ea96b,understand the optimization,364,70,1,0.576,0.576
+37c8cff9-7442-5dc4-84c0-385cdb8fb9e2,x2 subscript is,88,18,1,0.576,0.576
+3f2d2372-5247-5a67-8575-35cfb0c155b1,dimensions to 2d,436,81,1,0.5759,0.5759
+238dd474-050f-57bf-a836-1c99ef740756,the contour,35,8,1,0.5759,0.5759
+629c7574-b4f8-5db6-8dfc-d178832c7049,the multivariate normal,504,93,1,0.5759,0.5759
+b8dd3212-8ca1-553e-b785-16143e95de27,values of theta,31,7,1,0.5759,0.5759
+86b69731-bf16-5768-b986-24c64305e90c,matrix here then,56,12,1,0.5758,0.5758
+d39d7610-423e-5bba-90ab-67e8a58f9234,perform mean normalization,544,100,1,0.5758,0.5758
+f16eb238-adc2-5193-9a8b-f3f07527fa20,logistic regression we,361,69,1,0.5756,0.5756
+302aaec5-2f3b-59dc-b2e0-699eb24656fa,the other algorithms,116,23,1,0.5756,0.5756
+574d3dd5-6fef-50b4-80e4-9ef93bfbe26f,distribution with unknown,475,88,1,0.5755,0.5755
+a3813b6a-e60f-5548-8990-7e3429333e78,clusters we think,410,76,1,0.5754,0.5754
+afbe3106-c9fc-5f7a-9e19-94e8f100fc62,the high regularization,211,40,1,0.5754,0.5754
+662976c5-fd51-58d9-a9c9-9b4eeda2845a,when logistic regression,358,69,1,0.5751,0.5751
+f65a20c9-1129-504c-80dc-e825596ee588,fifth order model,305,60,1,0.575,0.575
+5b925d54-75cb-5ad8-aad7-b1dd344c19b3,of delta correspond,162,31,1,0.575,0.575
+5f271164-1af4-5751-bd92-ff33ec9259fd,our optimization problem,364,70,1,0.575,0.575
+95ca563f-fa6b-5986-b7e9-7c7d865660d2,principle components analysis,438,82,1,0.5749,0.5749
+baa48a50-3937-55a5-9bba-40b80286ba1a,with gaussian distribution,510,94,1,0.5749,0.5749
+18552a3d-7fc9-57a6-8644-611567deaa83,finding that value,37,8,1,0.5748,0.5748
+94e0e377-d849-5fa8-b925-83c80d8f4ece,the variance is,474,88,1,0.5748,0.5748
+71691cd6-9870-54c1-b00a-934afefdb481,set sigma squared,383,72,1,0.5745,0.5745
+015333f9-731d-5764-87e3-c4a064b108e5,the blue cluster,409,76,1,0.5745,0.5745
+f3a7d5ac-b740-5e8e-b0eb-5534d8d69d83,of square errors,26,6,1,0.5744,0.5744
+b47325a9-6c47-5303-9708-1864bc3de301,parameters usually that,208,40,1,0.5744,0.5744
+d2c93606-15b5-50be-86ed-256aadf5a14e,the derivatives,279,54,1,0.5744,0.5744
+1e5e2d1b-6816-50e3-b8fb-b1aff2622d53,your algorithm,343,66,1,0.5744,0.5744
+5f4a98c7-b5d0-57b9-a31c-803b4a1a8d77,mean normalization as,547,100,1,0.5743,0.5743
+fd2def46-d4c1-5c55-9849-93ab851a1ff7,algorithm to compute,288,56,1,0.5742,0.5742
+202d8719-baa5-517c-8fc2-ba9a4f3a189f,optimization problem,364,70,1,0.5742,0.5742
+36cfee0a-96d0-51c3-a880-c1b2f6c527e5,options to try,336,65,1,0.5742,0.5742
+ee20635c-bb37-5987-aaee-25b24bfb9be3,of using pca,462,86,1,0.5741,0.5741
+fdd34b0f-ffa3-5356-bee2-bfb9d62a586d,common kernel gaussian,398,74,1,0.574,0.574
+a8fe3ef9-2d15-56f3-9c12-5c54f1bbb901,my training data,110,23,1,0.574,0.574
+c28eb94b-2215-571c-9d85-a761e1f9f4af,minimizing squared distance,411,76,1,0.5739,0.5739
+35159b01-70f0-5bad-974c-262b75fb77a3,of features x1,380,72,1,0.5739,0.5739
+c1876aa2-9a7b-58cf-9a87-91b3557da208,text regions then,590,108,1,0.5739,0.5739
+42780f81-2997-593f-a1b2-c31b35741584,the points colored,409,76,1,0.5739,0.5739
+f4dfc9f7-f289-5446-a449-25e7d3586a1e,to predict eve,546,100,1,0.5739,0.5739
+75e841a6-95a6-59bf-b7b5-cd24d53954c0,operations in octave,129,26,1,0.5738,0.5738
+6a23917c-4f6d-5237-a6ac-921a8d3da53b,the parameters usually,208,40,1,0.5738,0.5738
+23026d9d-17b0-550b-a3d7-f9cf6e32ecfe,them into vectors,272,53,1,0.5737,0.5737
+8f6be7b8-eb62-5e5f-91e5-d6e582f139cb,normalization as sort,547,100,1,0.5735,0.5735
+24317c89-3246-5227-acea-d99a5bba63ed,the multivariate gaussian,513,94,1,0.5735,0.5735
+c1d53e33-21a8-513c-88dc-b024e06e99e6,course minimizing squared,411,76,1,0.5733,0.5733
+fbe5ab17-9214-589b-8873-25232fb8b247,feature vector becomes,89,18,1,0.573,0.573
+b51224cd-735e-5e37-8a04-78aef8ddc85a,the kernel function,385,72,1,0.5729,0.5729
+c9b9f962-8efc-516b-99ea-3903c474446c,thematical property that,141,28,1,0.5729,0.5729
+312f7586-3150-5c91-97d7-4883258f8784,vector should x1,530,97,1,0.5729,0.5729
+78b85910-f205-5904-aba3-48894e85d230,about model selection,206,39,1,0.5728,0.5728
+cbf4af66-3683-58fd-8d8e-94a0a2544aa7,computing the activations,240,46,1,0.5728,0.5728
+e0f76f77-7a5e-5954-96de-831faea69c26,landmarks are chosen,387,73,1,0.5728,0.5728
+a03d83cb-612e-5bc4-8b58-c38933f1f985,matrix just mean,56,12,1,0.5728,0.5728
+2d8e950e-2175-59d3-8708-11936e65b5df,hidden units do,236,45,1,0.5726,0.5726
+6357556c-979f-5c18-8cf4-ea70e6415e22,want to compress,428,79,1,0.5726,0.5726
+1cb63609-9d78-50c7-9896-c613bdd2025e,hypothesis predicts,182,35,1,0.5725,0.5725
+328254e1-5e82-529e-a1dc-bff5044336a4,regression the support,362,69,1,0.5723,0.5723
+ec5e4bbd-99e4-52be-b989-5d780323ffe3,with batch gradient,557,102,1,0.5723,0.5723
+62203258-9888-5709-92cb-4ad547bf02b3,regularization and the,211,40,1,0.5722,0.5722
+0eafd2af-a9ea-5237-8f1e-d1db2a947f97,the mapreduce technique,577,106,1,0.5722,0.5722
+d0bfaf96-e7c2-551a-94cd-b6bc8ea7ecc3,called cost function,220,42,1,0.5721,0.5721
+e4cd8bd1-0830-565f-8f9a-ce0a72979ece,called forward propagation,240,46,1,0.572,0.572
+adf70fc3-b616-5b0c-854b-f23250e2b4fe,gaussian distribution looks,475,88,1,0.5717,0.5717
+058fa6fa-db5f-5172-8503-2f075e79da4f,matrix sigma so,446,83,1,0.5715,0.5715
+54c128c1-563e-5f4b-b2d5-e0d5142fec41,randomly fixating,336,65,1,0.5715,0.5715
+c9341a71-98f1-54bf-9849-fc88c93c2c06,the gaussian kernel,398,74,2,0.5714,0.5678
+df913c1a-1b02-5306-a45b-42cc05078f7c,class classification,201,38,1,0.5712,0.5712
+f7cafa92-0c77-5a95-b91c-e23c0a0a90af,matrix some more,140,28,1,0.5712,0.5712
+299624fa-185e-5b8c-bb4f-587effa73188,unrolling your parameters,272,53,1,0.571,0.571
+6139d007-ec45-537c-98f2-db7c91c951b0,this neuro network,266,52,1,0.5709,0.5709
+39560e36-a401-55ce-bebe-8a75082c0e14,feature f1 falls,384,72,1,0.5708,0.5708
+df86715b-864b-55b9-86bc-d12afe94bb0c,multivariate gaussian,513,94,1,0.5708,0.5708
+12783089-c5d7-50de-a2f0-4fa6b2ede777,different algorithms,442,82,1,0.5706,0.5706
+9c8113a1-a240-5ff1-8015-f8d7d820f711,mean normalization,547,100,1,0.5706,0.5706
+0ec67d6c-dc24-5fe2-9524-789946875cdb,predicting positive and,385,72,1,0.5705,0.5705
+dad90f2d-d7e3-5825-9af8-ddd79240f9eb,have training examples,110,23,1,0.5703,0.5703
+a53c2ac1-f107-53b6-ba11-fe130ee061a9,if transpose,119,24,1,0.5703,0.5703
+c6b363b3-7f41-5561-b0ff-46bed74fc216,fitting our parameters,460,86,2,0.5702,0.5675
+013a3c90-5733-5553-a760-5594514f0008,problem of estimating,477,89,1,0.5701,0.5701
+25781b3e-b5fb-5884-8d79-083d371f3ea9,zero equals 360,36,8,1,0.5701,0.5701
+0f07dab6-1f8f-59f6-acfe-1e6934781f6e,has feature vector,542,99,1,0.57,0.57
+52184ecf-26c4-57e8-8d78-7f5df16a0f59,parameter for pca,453,85,1,0.5699,0.5699
+0ae6f9e8-30b8-599f-b686-2a277fe0dd97,this covariance matrix,448,83,2,0.5698,0.5633
+43317a0d-3327-53b4-8f56-dc03c1535ec0,different distributions,508,93,1,0.5695,0.5695
+09fc90fa-0f0e-5c42-aee9-95ce4f4b0f6f,forward propagation view,240,46,1,0.5695,0.5695
+8ca8a090-469c-5537-a927-d1fbc16f53f1,network representations,238,46,1,0.5694,0.5694
+f735a263-d6a3-5188-9635-94c397045323,feature vector xi,531,97,1,0.5693,0.5693
+6cdea783-07ba-57ed-b0a2-350033c929b8,usually use gradient,114,23,1,0.5691,0.5691
+42bbd334-6f37-5f1e-9ce0-58595a4658c9,develop photo ocr,593,108,1,0.5689,0.5689
+e93d1b73-9aa2-59f3-8e69-ce8e1a0f7ff0,pca algorithm,453,85,1,0.5688,0.5688
+4b9596ab-ec34-5ec6-8d9a-897f6c18e06b,about the kernels,387,73,1,0.5686,0.5686
+0ca6826c-5e8f-594a-a7f7-0c1d73b49fe7,variance so how,455,85,1,0.5685,0.5685
+f573ec87-ac32-56cc-9423-90008c23fa8e,theta zero equals,36,8,1,0.5684,0.5684
+d0295b88-1d26-5625-b791-37576272f486,the hidden units,236,45,1,0.5683,0.5683
+bc7faec6-825f-5a4a-bc6c-7856cf6d49d6,market segmentation,14,4,2,0.568,0.563
+9c311a89-aff0-540b-a51d-2efe12c60eca,single neuron network,245,47,1,0.568,0.568
+69d22d5b-6a07-5944-93ba-2355851ed2f0,advantages of gradient,114,23,1,0.5679,0.5679
+5968f6a0-7660-5189-b4e2-169d2db9bd38,preferences for movies,531,97,1,0.5678,0.5678
+344f27af-13e3-5b92-a840-8309bd24ae44,decision boundary like,385,72,1,0.5677,0.5677
+6b770054-7945-5a5e-8a1f-c0732beb81d8,explaining pca,441,82,1,0.5677,0.5677
+e88573ed-7787-5d8b-8083-b3e1126e2801,call svd once,457,85,1,0.5674,0.5674
+b4262a71-8447-5e1c-9540-40c20155c478,romantic movies and,530,97,1,0.5674,0.5674
+83430084-c954-519b-8e53-2389fb00281a,supervised learning within,593,108,1,0.5672,0.5672
+c3f78185-26c5-561b-a569-6fc815885d96,kernels you use,399,74,1,0.5669,0.5669
+e46ed7ed-6bf6-5e21-98e8-6510efc82f41,weight theta,266,52,1,0.5668,0.5668
+f64c4e8f-b074-5975-be90-769625ba6dba,gaussian distribution with,475,88,1,0.5667,0.5667
+1bfa2f37-35b7-5e63-93ff-31f266870590,probability distributions,508,93,1,0.5665,0.5665
+8d4b47e0-9ccc-57d8-af52-fa39ee8d971e,get gaussian distribution,507,93,1,0.5664,0.5664
+0ba0bbd3-1281-53e2-97a1-b27d120f1734,model selection algorithms,206,39,1,0.5662,0.5662
+b9179179-f619-592e-9a5a-018aef4dd3e8,matrix sigma it,446,83,1,0.5661,0.5661
+9d05fc30-4cb0-5aee-a20e-f5da2fe14326,take the vector,370,71,1,0.5661,0.5661
+7e077b7e-07db-5ca5-aadb-0961c64e7497,very different algorithms,442,82,1,0.5658,0.5658
+d2036227-1ace-5d30-bf8c-b062079f0ea4,gradient descent it,563,104,1,0.5653,0.5653
+d6dc2c6b-a466-5e8c-8cc4-f21114d867e5,my cluster centroid,412,76,1,0.5653,0.5653
+66665f1d-144a-50c6-aded-6c5fb95bbe67,represent the hypothesis,237,45,1,0.5653,0.5653
+b52abf33-4df2-5744-b719-86adae5d285f,this multivariate gaussian,508,93,1,0.5652,0.5652
+9c8146e4-999e-5ac9-a121-21f1b4e09961,computer this means,41,9,1,0.5651,0.5651
+9d9de5d3-0cfe-5b10-98ac-574fe757392a,squared parameters,514,94,1,0.565,0.565
+4b528024-fefb-52dc-96d6-11e55f0cfb74,predict eve rates,546,100,1,0.5649,0.5649
+b3f1a59f-1681-5875-89d1-bbb99b22aef7,feature falls away,384,72,1,0.5647,0.5647
+c529f1bd-c6a9-56be-96ea-ac3db1d4bad3,of gaussian distributions,510,94,1,0.5645,0.5645
+1fb514fc-0d49-5e64-9e8a-b10dfa898b25,to put landmarks,387,73,1,0.5645,0.5645
+76417a85-91c8-5792-83b7-03ae3cf56222,these clustering algorithms,14,4,1,0.5644,0.5644
+66005475-0db8-5d06-8dba-5da95b74a848,what support vector,362,69,1,0.5644,0.5644
+ce7fb0e5-7985-58c9-ba2c-28bf41b2d4ed,gaussian random variable,128,26,1,0.5643,0.5643
+5f83b652-4582-546e-94d7-d0bdcd4ebfd2,the summation notation,477,89,1,0.564,0.564
+1d1c7069-ef17-5bd3-b1dc-468956a4d5e5,given new example,510,94,1,0.5635,0.5635
+1fbbd170-03d8-5325-a2e3-80aa3de283b9,that means increment,41,9,1,0.5635,0.5635
+24a43a3a-ac4c-5268-8fba-7788b5264088,my neural network,256,50,1,0.5626,0.5626
+3eb6e3fb-fcb2-5b7f-bede-5ffd120a3810,confident and so,201,38,1,0.5618,0.5618
+3ab1e924-2bf1-546d-8ea8-8fce1e0904b4,of x2 test,481,89,1,0.5615,0.5615
+88a5f319-1f06-5816-aada-5bd16c925f47,reduce matrix transpose,448,83,1,0.5614,0.5614
+1e7ee6e5-1736-5ca2-9ee1-3765413eaaf6,three dimensional data,442,82,1,0.5612,0.5612
+80c13bcd-43cf-5a78-8e4d-1157e3e85f6f,gaussian random,128,26,1,0.5609,0.5609
+3e141f73-fda5-579b-8354-c3b956115cd9,network representations might,238,46,1,0.5609,0.5609
+57f00071-554a-5dec-ad7d-a83b729424eb,average squared projection,453,85,1,0.5608,0.5608
+6e5e22d4-401f-554f-938b-6c19e32c60a8,compress the data,455,85,1,0.5603,0.5603
+e2424ab0-0db0-5a1f-b1eb-908b9fbea6c8,tool for deciding,343,66,1,0.5603,0.5603
+094d9ba2-a40f-50b9-821b-ed5f9e52d28c,squared projection,442,82,1,0.5594,0.5594
+39351b85-7a97-563d-ae9e-f94793de773e,your algorithm and,343,66,1,0.5591,0.5591
+ed38176f-28d3-58be-aa9b-f171fe8dd968,quickly make decisions,343,66,1,0.5587,0.5587
+e23ad464-f5c3-5e3c-a579-03c88571b864,and write equals,41,9,1,0.5586,0.5586
+d6671e5c-f91c-5373-b6ad-551465468bdc,back propagation,264,51,1,0.5586,0.5586
+2b289a66-0ceb-5c12-8963-da8182c363f4,of training examples,21,5,1,0.5586,0.5586
+17bab1f2-4ff8-5f67-a061-294e0794105a,then matrix transpose,118,24,1,0.5584,0.5584
+912adbf9-b3b4-5945-a9dc-d5608173c990,lower dimensional data,461,86,1,0.5583,0.5583
+3e323185-c639-5bfe-b61d-8df906ccf917,pca algorithm we,453,85,1,0.5583,0.5583
+13c4915b-39c1-5a7f-9b41-6b607d7e9617,variance is,474,88,1,0.5583,0.5583
+6fd5017a-9c73-5020-aab7-800a43c6220f,to use pca,462,86,1,0.5578,0.5578
+c8dbfe86-8179-5887-9042-c5f6dd9eb8c5,the vector onto,370,71,1,0.5577,0.5577
+51bd751e-4918-56fc-8246-e89b3a22cb24,0x0 plus theta,89,18,1,0.5574,0.5574
+51dd9ff2-e95f-5efa-8875-2f21186780ea,hypothesis exactly predicts,182,35,1,0.5572,0.5572
+5358265b-a22b-5b0c-aeeb-3d6cbeab254a,x1 through xn,477,89,1,0.557,0.557
+efb6417c-0bed-5d93-b653-0bd79fe2e8fd,and function,245,47,1,0.5569,0.5569
+69cb9dd2-01cf-5858-9e6d-651b62a41b96,the computer operation,41,9,1,0.5569,0.5569
+c1ce4afb-d827-5fe9-b992-ee441c3e94de,different algorithms so,442,82,1,0.5568,0.5568
+08f71fe0-7e99-5014-89c4-54ee48455071,to choose features,531,97,1,0.5568,0.5568
+0ae4071c-1f60-503b-bfef-0ff10046a8a2,training examples so,21,5,1,0.5566,0.5566
+a14bb344-67e5-5780-8190-0be9aa7fe082,this learning algorithm,461,86,1,0.5565,0.5565
+f19b3730-edce-51d2-97ed-e7099e6dc5c8,vectorize this computation,238,46,1,0.5562,0.5562
+de376258-c075-55ea-912d-d2a9ff0de27a,the cross function,358,69,1,0.5558,0.5558
+312906a4-bb5b-5584-a92f-0d60cee217aa,vector and project,370,71,1,0.5555,0.5555
+7e457baa-e8fb-59e5-8a68-d4010e9b2190,can be predicted,355,68,1,0.5554,0.5554
+a20c0b0b-fd84-57ee-80ec-74369915232a,algorithm as trying,418,77,1,0.5546,0.5546
+4c8249bf-0daf-5a6e-9725-14676a982f82,svd once,457,85,1,0.5544,0.5544
+6be65ca2-1bd6-5e47-bc88-9e6f00939b32,matrix transpose would,118,24,1,0.5541,0.5541
+03294716-5cfd-53c7-ae48-d3f0ca4484ca,vector becomes,89,18,1,0.554,0.554
+24d05852-9961-5eb2-9cb6-e858f95a58c3,notation so gonna,21,5,1,0.5534,0.5534
+d7dd0e5d-8cd1-5bff-ae3a-d320341f67ed,inverting the matrix,114,23,1,0.5531,0.5531
+3bbacbf1-c636-544d-a5b5-6ccf15d638d6,use the multivariate,513,94,1,0.5531,0.5531
+87e2f2e3-3479-5347-be46-16f806a8e7fa,normal equation would,108,23,1,0.553,0.553
+958e9e37-2e1a-51b5-a9a7-a82016a9f2df,normal equation which,108,23,1,0.5526,0.5526
+81597271-594f-52f0-9eb3-aa95dc5bf6bb,the parameters mu,474,88,1,0.5526,0.5526
+d1bfefbf-2e4f-51a5-b973-d0aa7bf50b95,gaussian distribution is,507,93,1,0.5524,0.5524
+e62f113f-a48b-5f3f-b1c1-2603fdef4832,just run svd,457,85,1,0.5524,0.5524
+bc787449-9d66-5041-af9e-8e0aabba4fd5,so just compute,456,85,1,0.5522,0.5522
+1ae8a7de-9d3a-5409-ad49-b3bd95c054cf,gaussian distributions so,505,93,1,0.5518,0.5518
+d1b64667-5ead-57cc-9c73-75e35ba653de,training example contributes,357,69,1,0.5517,0.5517
+5a55ad26-67bd-554c-927c-e9b101507dd0,well the variance,474,88,1,0.5513,0.5513
+d0fadf91-d4b3-502f-b017-3c16f149ef6b,an additional zero,89,18,1,0.5509,0.5509
+699e7502-a982-5eb6-a679-830488b56882,this notation,21,5,1,0.5509,0.5509
+ee3d5dbe-93a2-5e53-b491-2e910e23ae7f,like summation,477,89,1,0.5504,0.5504
+41d702d9-1c88-5700-863d-e79cddb78399,the input variables,21,5,1,0.55,0.55
+2e6133d6-de8a-5bfb-90fe-40fb84c6695b,ratings to,518,95,1,0.5491,0.5491
+445ff04a-49fe-5a96-b903-46d4ebd120dd,using pca to,462,86,1,0.5491,0.5491
+b583623c-ad55-5d8b-b563-456b64c9807d,that hypothesis predicts,182,35,1,0.5488,0.5488
+da50b15b-e460-59c1-baa2-9a4baebd3456,ratings,518,95,1,0.5486,0.5486
+4280b471-0d13-51e5-b946-822f3d1d2f45,have five movies,518,95,1,0.5483,0.5483
+606cba66-4857-5c9c-98fa-14ffcb663553,logistic regression but,358,69,1,0.5474,0.5474
+38eb1cdb-fcb0-5901-aad1-626072539b4e,probability of x1,505,93,1,0.5474,0.5474
+181fc89b-9704-5408-a977-72ee83279cd7,hypothesis rewritten,89,18,1,0.5472,0.5472
+a0500811-31e0-52b5-8a6a-d3ea22195cd9,summation notation,477,89,1,0.5468,0.5468
+d8db3c6d-9c00-5c3f-a124-ea449e2caa2f,use pca,462,86,1,0.5468,0.5468
+4de659c9-d068-5fb4-a433-8bb967a8acd5,across four machines,577,106,1,0.5466,0.5466
+7207183b-679e-5fdb-8381-37855cc69542,logistic regression now,357,69,1,0.5455,0.5455
+cac6b6b2-a5ef-5b97-a272-96428398feec,that lasts romance,518,95,1,0.5452,0.5452
+65d486bb-83cd-53d0-a85e-4a317f837856,likes,518,95,1,0.5448,0.5448
+ea95c94e-088f-5bab-82de-b4639f6012dc,this gaussian distribution,505,93,1,0.5447,0.5447
+90b72046-2153-5d38-be90-d30f3fc9ebf9,transpose is non,118,24,1,0.5434,0.5434
+f9232d9c-711c-594c-955e-34e552796ebc,model will usually,512,94,1,0.5431,0.5431
+59e7472e-ec38-5de9-8d08-bb9a30ec2ae9,similar to logistic,358,69,1,0.5429,0.5429
+12ed6c54-d87d-5b4b-bb00-da2b94c7d6f2,you can design,414,76,1,0.5421,0.5421
+9cb7f2cc-3ff3-5de6-b584-94487279dc5e,the data into,414,76,1,0.5417,0.5417
+6302a64c-7d15-57f1-814b-cacd942cf7af,multivariate gaussian distributions,505,93,1,0.5414,0.5414
+7eafc843-cfbe-5869-8cdd-9f84ce3b3027,sum from one,456,85,1,0.5359,0.5359
+2c9a1731-3df9-5a82-9f0b-dbb2555ee433,explaining the algebra,118,24,1,0.5327,0.5327
+11fbaad6-89db-5087-bbdc-40d6a27ce9a5,compute the numerator,456,85,1,0.5226,0.5226
+c1f0875e-9424-53e2-8b36-581774877797,just compute,456,85,1,0.5224,0.5224
+1741b523-f896-57c7-a4ef-66f16791ba55,just compute the,456,85,1,0.5224,0.5224

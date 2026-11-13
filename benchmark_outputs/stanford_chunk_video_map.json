@@ -1,0 +1,4935 @@
+{
+  "jsonl_path": "data/benchmark/Captions_machine-learning_Stanford.json",
+  "num_videos": 111,
+  "num_chunks": 614,
+  "removed_subtitle_tags": {
+    "[XX]": 13,
+    "[INAUDIBLE]": 8,
+    "[SOUND]": 3,
+    ">>": 2,
+    "[HELICOPTER WHIRLING]": 1,
+    "[SHOULD BE 0.58]": 1,
+    "[THE INTERCEPT SHOULD BE +900]": 1,
+    "[IT SHOULD BE 7,12]": 1,
+    "[HE MEANS HOUSING SIZES]": 1,
+    "[IT SHOULD BE 3]": 1,
+    "[IT SHOULD BE A 1 BY (N+1) MATRIX]": 1,
+    "[J]": 1,
+    "[MUSIC]": 1,
+    "[SP?]": 1
+  },
+  "chunk_to_video": {
+    "__bench_doc_stanford__:0": {
+      "chunk_id": "__bench_doc_stanford__:0",
+      "chunk_index": 0,
+      "video_ID": 1,
+      "title": "welcome to machine learning",
+      "char_start": 0,
+      "char_end": 1506
+    },
+    "__bench_doc_stanford__:1": {
+      "chunk_id": "__bench_doc_stanford__:1",
+      "chunk_index": 1,
+      "video_ID": 2,
+      "title": "welcome",
+      "char_start": 0,
+      "char_end": 2270
+    },
+    "__bench_doc_stanford__:2": {
+      "chunk_id": "__bench_doc_stanford__:2",
+      "chunk_index": 2,
+      "video_ID": 2,
+      "title": "welcome",
+      "char_start": 2055,
+      "char_end": 4360
+    },
+    "__bench_doc_stanford__:3": {
+      "chunk_id": "__bench_doc_stanford__:3",
+      "chunk_index": 3,
+      "video_ID": 2,
+      "title": "welcome",
+      "char_start": 4150,
+      "char_end": 6483
+    },
+    "__bench_doc_stanford__:4": {
+      "chunk_id": "__bench_doc_stanford__:4",
+      "chunk_index": 4,
+      "video_ID": 2,
+      "title": "welcome",
+      "char_start": 6268,
+      "char_end": 6812
+    },
+    "__bench_doc_stanford__:5": {
+      "chunk_id": "__bench_doc_stanford__:5",
+      "chunk_index": 5,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 0,
+      "char_end": 2118
+    },
+    "__bench_doc_stanford__:6": {
+      "chunk_id": "__bench_doc_stanford__:6",
+      "chunk_index": 6,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 1915,
+      "char_end": 3980
+    },
+    "__bench_doc_stanford__:7": {
+      "chunk_id": "__bench_doc_stanford__:7",
+      "chunk_index": 7,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 3776,
+      "char_end": 5874
+    },
+    "__bench_doc_stanford__:8": {
+      "chunk_id": "__bench_doc_stanford__:8",
+      "chunk_index": 8,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 5700,
+      "char_end": 7867
+    },
+    "__bench_doc_stanford__:9": {
+      "chunk_id": "__bench_doc_stanford__:9",
+      "chunk_index": 9,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 7656,
+      "char_end": 9839
+    },
+    "__bench_doc_stanford__:10": {
+      "chunk_id": "__bench_doc_stanford__:10",
+      "chunk_index": 10,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 9605,
+      "char_end": 11678
+    },
+    "__bench_doc_stanford__:11": {
+      "chunk_id": "__bench_doc_stanford__:11",
+      "chunk_index": 11,
+      "video_ID": 3,
+      "title": "supervised learning",
+      "char_start": 11563,
+      "char_end": 11678
+    },
+    "__bench_doc_stanford__:12": {
+      "chunk_id": "__bench_doc_stanford__:12",
+      "chunk_index": 12,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 0,
+      "char_end": 2074
+    },
+    "__bench_doc_stanford__:13": {
+      "chunk_id": "__bench_doc_stanford__:13",
+      "chunk_index": 13,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 1868,
+      "char_end": 4128
+    },
+    "__bench_doc_stanford__:14": {
+      "chunk_id": "__bench_doc_stanford__:14",
+      "chunk_index": 14,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 3860,
+      "char_end": 6208
+    },
+    "__bench_doc_stanford__:15": {
+      "chunk_id": "__bench_doc_stanford__:15",
+      "chunk_index": 15,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 5980,
+      "char_end": 7989
+    },
+    "__bench_doc_stanford__:16": {
+      "chunk_id": "__bench_doc_stanford__:16",
+      "chunk_index": 16,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 7802,
+      "char_end": 9815
+    },
+    "__bench_doc_stanford__:17": {
+      "chunk_id": "__bench_doc_stanford__:17",
+      "chunk_index": 17,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 9603,
+      "char_end": 11718
+    },
+    "__bench_doc_stanford__:18": {
+      "chunk_id": "__bench_doc_stanford__:18",
+      "chunk_index": 18,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 11509,
+      "char_end": 13712
+    },
+    "__bench_doc_stanford__:19": {
+      "chunk_id": "__bench_doc_stanford__:19",
+      "chunk_index": 19,
+      "video_ID": 4,
+      "title": "unsupervised learning",
+      "char_start": 13510,
+      "char_end": 13834
+    },
+    "__bench_doc_stanford__:20": {
+      "chunk_id": "__bench_doc_stanford__:20",
+      "chunk_index": 20,
+      "video_ID": 5,
+      "title": "model representation",
+      "char_start": 0,
+      "char_end": 2104
+    },
+    "__bench_doc_stanford__:21": {
+      "chunk_id": "__bench_doc_stanford__:21",
+      "chunk_index": 21,
+      "video_ID": 5,
+      "title": "model representation",
+      "char_start": 1914,
+      "char_end": 3782
+    },
+    "__bench_doc_stanford__:22": {
+      "chunk_id": "__bench_doc_stanford__:22",
+      "chunk_index": 22,
+      "video_ID": 5,
+      "title": "model representation",
+      "char_start": 3564,
+      "char_end": 5619
+    },
+    "__bench_doc_stanford__:23": {
+      "chunk_id": "__bench_doc_stanford__:23",
+      "chunk_index": 23,
+      "video_ID": 5,
+      "title": "model representation",
+      "char_start": 5484,
+      "char_end": 6869
+    },
+    "__bench_doc_stanford__:24": {
+      "chunk_id": "__bench_doc_stanford__:24",
+      "chunk_index": 24,
+      "video_ID": 6,
+      "title": "cost function",
+      "char_start": 0,
+      "char_end": 1983
+    },
+    "__bench_doc_stanford__:25": {
+      "chunk_id": "__bench_doc_stanford__:25",
+      "chunk_index": 25,
+      "video_ID": 6,
+      "title": "cost function",
+      "char_start": 1788,
+      "char_end": 3764
+    },
+    "__bench_doc_stanford__:26": {
+      "chunk_id": "__bench_doc_stanford__:26",
+      "chunk_index": 26,
+      "video_ID": 6,
+      "title": "cost function",
+      "char_start": 3551,
+      "char_end": 5538
+    },
+    "__bench_doc_stanford__:27": {
+      "chunk_id": "__bench_doc_stanford__:27",
+      "chunk_index": 27,
+      "video_ID": 6,
+      "title": "cost function",
+      "char_start": 5348,
+      "char_end": 6579
+    },
+    "__bench_doc_stanford__:28": {
+      "chunk_id": "__bench_doc_stanford__:28",
+      "chunk_index": 28,
+      "video_ID": 7,
+      "title": "cost function intuition i",
+      "char_start": 0,
+      "char_end": 2054
+    },
+    "__bench_doc_stanford__:29": {
+      "chunk_id": "__bench_doc_stanford__:29",
+      "chunk_index": 29,
+      "video_ID": 7,
+      "title": "cost function intuition i",
+      "char_start": 1856,
+      "char_end": 3661
+    },
+    "__bench_doc_stanford__:30": {
+      "chunk_id": "__bench_doc_stanford__:30",
+      "chunk_index": 30,
+      "video_ID": 7,
+      "title": "cost function intuition i",
+      "char_start": 3451,
+      "char_end": 5326
+    },
+    "__bench_doc_stanford__:31": {
+      "chunk_id": "__bench_doc_stanford__:31",
+      "chunk_index": 31,
+      "video_ID": 7,
+      "title": "cost function intuition i",
+      "char_start": 5150,
+      "char_end": 7106
+    },
+    "__bench_doc_stanford__:32": {
+      "chunk_id": "__bench_doc_stanford__:32",
+      "chunk_index": 32,
+      "video_ID": 7,
+      "title": "cost function intuition i",
+      "char_start": 6883,
+      "char_end": 8434
+    },
+    "__bench_doc_stanford__:33": {
+      "chunk_id": "__bench_doc_stanford__:33",
+      "chunk_index": 33,
+      "video_ID": 8,
+      "title": "cost function intuition ii",
+      "char_start": 0,
+      "char_end": 2026
+    },
+    "__bench_doc_stanford__:34": {
+      "chunk_id": "__bench_doc_stanford__:34",
+      "chunk_index": 34,
+      "video_ID": 8,
+      "title": "cost function intuition ii",
+      "char_start": 1834,
+      "char_end": 3708
+    },
+    "__bench_doc_stanford__:35": {
+      "chunk_id": "__bench_doc_stanford__:35",
+      "chunk_index": 35,
+      "video_ID": 8,
+      "title": "cost function intuition ii",
+      "char_start": 3523,
+      "char_end": 5386
+    },
+    "__bench_doc_stanford__:36": {
+      "chunk_id": "__bench_doc_stanford__:36",
+      "chunk_index": 36,
+      "video_ID": 8,
+      "title": "cost function intuition ii",
+      "char_start": 5222,
+      "char_end": 7177
+    },
+    "__bench_doc_stanford__:37": {
+      "chunk_id": "__bench_doc_stanford__:37",
+      "chunk_index": 37,
+      "video_ID": 8,
+      "title": "cost function intuition ii",
+      "char_start": 6992,
+      "char_end": 7787
+    },
+    "__bench_doc_stanford__:38": {
+      "chunk_id": "__bench_doc_stanford__:38",
+      "chunk_index": 38,
+      "video_ID": 9,
+      "title": "gradient descent",
+      "char_start": 0,
+      "char_end": 1941
+    },
+    "__bench_doc_stanford__:39": {
+      "chunk_id": "__bench_doc_stanford__:39",
+      "chunk_index": 39,
+      "video_ID": 9,
+      "title": "gradient descent",
+      "char_start": 1776,
+      "char_end": 3736
+    },
+    "__bench_doc_stanford__:40": {
+      "chunk_id": "__bench_doc_stanford__:40",
+      "chunk_index": 40,
+      "video_ID": 9,
+      "title": "gradient descent",
+      "char_start": 3525,
+      "char_end": 5557
+    },
+    "__bench_doc_stanford__:41": {
+      "chunk_id": "__bench_doc_stanford__:41",
+      "chunk_index": 41,
+      "video_ID": 9,
+      "title": "gradient descent",
+      "char_start": 5373,
+      "char_end": 7264
+    },
+    "__bench_doc_stanford__:42": {
+      "chunk_id": "__bench_doc_stanford__:42",
+      "chunk_index": 42,
+      "video_ID": 9,
+      "title": "gradient descent",
+      "char_start": 7085,
+      "char_end": 9019
+    },
+    "__bench_doc_stanford__:43": {
+      "chunk_id": "__bench_doc_stanford__:43",
+      "chunk_index": 43,
+      "video_ID": 9,
+      "title": "gradient descent",
+      "char_start": 8833,
+      "char_end": 10541
+    },
+    "__bench_doc_stanford__:44": {
+      "chunk_id": "__bench_doc_stanford__:44",
+      "chunk_index": 44,
+      "video_ID": 10,
+      "title": "gradient descent intuition",
+      "char_start": 0,
+      "char_end": 2027
+    },
+    "__bench_doc_stanford__:45": {
+      "chunk_id": "__bench_doc_stanford__:45",
+      "chunk_index": 45,
+      "video_ID": 10,
+      "title": "gradient descent intuition",
+      "char_start": 1830,
+      "char_end": 3751
+    },
+    "__bench_doc_stanford__:46": {
+      "chunk_id": "__bench_doc_stanford__:46",
+      "chunk_index": 46,
+      "video_ID": 10,
+      "title": "gradient descent intuition",
+      "char_start": 3551,
+      "char_end": 5482
+    },
+    "__bench_doc_stanford__:47": {
+      "chunk_id": "__bench_doc_stanford__:47",
+      "chunk_index": 47,
+      "video_ID": 10,
+      "title": "gradient descent intuition",
+      "char_start": 5285,
+      "char_end": 7262
+    },
+    "__bench_doc_stanford__:48": {
+      "chunk_id": "__bench_doc_stanford__:48",
+      "chunk_index": 48,
+      "video_ID": 10,
+      "title": "gradient descent intuition",
+      "char_start": 7066,
+      "char_end": 9110
+    },
+    "__bench_doc_stanford__:49": {
+      "chunk_id": "__bench_doc_stanford__:49",
+      "chunk_index": 49,
+      "video_ID": 10,
+      "title": "gradient descent intuition",
+      "char_start": 8906,
+      "char_end": 10310
+    },
+    "__bench_doc_stanford__:50": {
+      "chunk_id": "__bench_doc_stanford__:50",
+      "chunk_index": 50,
+      "video_ID": 11,
+      "title": "gradient descent for linear regression",
+      "char_start": 0,
+      "char_end": 2014
+    },
+    "__bench_doc_stanford__:51": {
+      "chunk_id": "__bench_doc_stanford__:51",
+      "chunk_index": 51,
+      "video_ID": 11,
+      "title": "gradient descent for linear regression",
+      "char_start": 1810,
+      "char_end": 3911
+    },
+    "__bench_doc_stanford__:52": {
+      "chunk_id": "__bench_doc_stanford__:52",
+      "chunk_index": 52,
+      "video_ID": 11,
+      "title": "gradient descent for linear regression",
+      "char_start": 3693,
+      "char_end": 5698
+    },
+    "__bench_doc_stanford__:53": {
+      "chunk_id": "__bench_doc_stanford__:53",
+      "chunk_index": 53,
+      "video_ID": 11,
+      "title": "gradient descent for linear regression",
+      "char_start": 5486,
+      "char_end": 7602
+    },
+    "__bench_doc_stanford__:54": {
+      "chunk_id": "__bench_doc_stanford__:54",
+      "chunk_index": 54,
+      "video_ID": 11,
+      "title": "gradient descent for linear regression",
+      "char_start": 7373,
+      "char_end": 8605
+    },
+    "__bench_doc_stanford__:55": {
+      "chunk_id": "__bench_doc_stanford__:55",
+      "chunk_index": 55,
+      "video_ID": 12,
+      "title": "matrices and vectors",
+      "char_start": 0,
+      "char_end": 1807
+    },
+    "__bench_doc_stanford__:56": {
+      "chunk_id": "__bench_doc_stanford__:56",
+      "chunk_index": 56,
+      "video_ID": 12,
+      "title": "matrices and vectors",
+      "char_start": 1617,
+      "char_end": 3331
+    },
+    "__bench_doc_stanford__:57": {
+      "chunk_id": "__bench_doc_stanford__:57",
+      "chunk_index": 57,
+      "video_ID": 12,
+      "title": "matrices and vectors",
+      "char_start": 3158,
+      "char_end": 4983
+    },
+    "__bench_doc_stanford__:58": {
+      "chunk_id": "__bench_doc_stanford__:58",
+      "chunk_index": 58,
+      "video_ID": 12,
+      "title": "matrices and vectors",
+      "char_start": 4823,
+      "char_end": 6847
+    },
+    "__bench_doc_stanford__:59": {
+      "chunk_id": "__bench_doc_stanford__:59",
+      "chunk_index": 59,
+      "video_ID": 12,
+      "title": "matrices and vectors",
+      "char_start": 6653,
+      "char_end": 7006
+    },
+    "__bench_doc_stanford__:60": {
+      "chunk_id": "__bench_doc_stanford__:60",
+      "chunk_index": 60,
+      "video_ID": 13,
+      "title": "addition and scalar multiplication",
+      "char_start": 0,
+      "char_end": 1877
+    },
+    "__bench_doc_stanford__:61": {
+      "chunk_id": "__bench_doc_stanford__:61",
+      "chunk_index": 61,
+      "video_ID": 13,
+      "title": "addition and scalar multiplication",
+      "char_start": 1700,
+      "char_end": 3614
+    },
+    "__bench_doc_stanford__:62": {
+      "chunk_id": "__bench_doc_stanford__:62",
+      "chunk_index": 62,
+      "video_ID": 13,
+      "title": "addition and scalar multiplication",
+      "char_start": 3394,
+      "char_end": 5339
+    },
+    "__bench_doc_stanford__:63": {
+      "chunk_id": "__bench_doc_stanford__:63",
+      "chunk_index": 63,
+      "video_ID": 13,
+      "title": "addition and scalar multiplication",
+      "char_start": 5153,
+      "char_end": 5461
+    },
+    "__bench_doc_stanford__:64": {
+      "chunk_id": "__bench_doc_stanford__:64",
+      "chunk_index": 64,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 0,
+      "char_end": 1895
+    },
+    "__bench_doc_stanford__:65": {
+      "chunk_id": "__bench_doc_stanford__:65",
+      "chunk_index": 65,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 1689,
+      "char_end": 3481
+    },
+    "__bench_doc_stanford__:66": {
+      "chunk_id": "__bench_doc_stanford__:66",
+      "chunk_index": 66,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 3272,
+      "char_end": 5074
+    },
+    "__bench_doc_stanford__:67": {
+      "chunk_id": "__bench_doc_stanford__:67",
+      "chunk_index": 67,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 4881,
+      "char_end": 6737
+    },
+    "__bench_doc_stanford__:68": {
+      "chunk_id": "__bench_doc_stanford__:68",
+      "chunk_index": 68,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 6541,
+      "char_end": 8370
+    },
+    "__bench_doc_stanford__:69": {
+      "chunk_id": "__bench_doc_stanford__:69",
+      "chunk_index": 69,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 8170,
+      "char_end": 10234
+    },
+    "__bench_doc_stanford__:70": {
+      "chunk_id": "__bench_doc_stanford__:70",
+      "chunk_index": 70,
+      "video_ID": 14,
+      "title": "matrix vector multiplication",
+      "char_start": 10024,
+      "char_end": 10715
+    },
+    "__bench_doc_stanford__:71": {
+      "chunk_id": "__bench_doc_stanford__:71",
+      "chunk_index": 71,
+      "video_ID": 15,
+      "title": "matrix matrix multiplication",
+      "char_start": 0,
+      "char_end": 1912
+    },
+    "__bench_doc_stanford__:72": {
+      "chunk_id": "__bench_doc_stanford__:72",
+      "chunk_index": 72,
+      "video_ID": 15,
+      "title": "matrix matrix multiplication",
+      "char_start": 1730,
+      "char_end": 3567
+    },
+    "__bench_doc_stanford__:73": {
+      "chunk_id": "__bench_doc_stanford__:73",
+      "chunk_index": 73,
+      "video_ID": 15,
+      "title": "matrix matrix multiplication",
+      "char_start": 3404,
+      "char_end": 5090
+    },
+    "__bench_doc_stanford__:74": {
+      "chunk_id": "__bench_doc_stanford__:74",
+      "chunk_index": 74,
+      "video_ID": 15,
+      "title": "matrix matrix multiplication",
+      "char_start": 4942,
+      "char_end": 6793
+    },
+    "__bench_doc_stanford__:75": {
+      "chunk_id": "__bench_doc_stanford__:75",
+      "chunk_index": 75,
+      "video_ID": 15,
+      "title": "matrix matrix multiplication",
+      "char_start": 6583,
+      "char_end": 8507
+    },
+    "__bench_doc_stanford__:76": {
+      "chunk_id": "__bench_doc_stanford__:76",
+      "chunk_index": 76,
+      "video_ID": 16,
+      "title": "matrix multiplication properties",
+      "char_start": 0,
+      "char_end": 1969
+    },
+    "__bench_doc_stanford__:77": {
+      "chunk_id": "__bench_doc_stanford__:77",
+      "chunk_index": 77,
+      "video_ID": 16,
+      "title": "matrix multiplication properties",
+      "char_start": 1758,
+      "char_end": 3614
+    },
+    "__bench_doc_stanford__:78": {
+      "chunk_id": "__bench_doc_stanford__:78",
+      "chunk_index": 78,
+      "video_ID": 16,
+      "title": "matrix multiplication properties",
+      "char_start": 3391,
+      "char_end": 5317
+    },
+    "__bench_doc_stanford__:79": {
+      "chunk_id": "__bench_doc_stanford__:79",
+      "chunk_index": 79,
+      "video_ID": 16,
+      "title": "matrix multiplication properties",
+      "char_start": 5115,
+      "char_end": 7074
+    },
+    "__bench_doc_stanford__:80": {
+      "chunk_id": "__bench_doc_stanford__:80",
+      "chunk_index": 80,
+      "video_ID": 16,
+      "title": "matrix multiplication properties",
+      "char_start": 6852,
+      "char_end": 7183
+    },
+    "__bench_doc_stanford__:81": {
+      "chunk_id": "__bench_doc_stanford__:81",
+      "chunk_index": 81,
+      "video_ID": 17,
+      "title": "inverse and transpose",
+      "char_start": 0,
+      "char_end": 1998
+    },
+    "__bench_doc_stanford__:82": {
+      "chunk_id": "__bench_doc_stanford__:82",
+      "chunk_index": 82,
+      "video_ID": 17,
+      "title": "inverse and transpose",
+      "char_start": 1826,
+      "char_end": 3714
+    },
+    "__bench_doc_stanford__:83": {
+      "chunk_id": "__bench_doc_stanford__:83",
+      "chunk_index": 83,
+      "video_ID": 17,
+      "title": "inverse and transpose",
+      "char_start": 3544,
+      "char_end": 5523
+    },
+    "__bench_doc_stanford__:84": {
+      "chunk_id": "__bench_doc_stanford__:84",
+      "chunk_index": 84,
+      "video_ID": 17,
+      "title": "inverse and transpose",
+      "char_start": 5319,
+      "char_end": 7253
+    },
+    "__bench_doc_stanford__:85": {
+      "chunk_id": "__bench_doc_stanford__:85",
+      "chunk_index": 85,
+      "video_ID": 17,
+      "title": "inverse and transpose",
+      "char_start": 7073,
+      "char_end": 9060
+    },
+    "__bench_doc_stanford__:86": {
+      "chunk_id": "__bench_doc_stanford__:86",
+      "chunk_index": 86,
+      "video_ID": 17,
+      "title": "inverse and transpose",
+      "char_start": 8853,
+      "char_end": 9226
+    },
+    "__bench_doc_stanford__:87": {
+      "chunk_id": "__bench_doc_stanford__:87",
+      "chunk_index": 87,
+      "video_ID": 18,
+      "title": "multiple features",
+      "char_start": 0,
+      "char_end": 2014
+    },
+    "__bench_doc_stanford__:88": {
+      "chunk_id": "__bench_doc_stanford__:88",
+      "chunk_index": 88,
+      "video_ID": 18,
+      "title": "multiple features",
+      "char_start": 1827,
+      "char_end": 3837
+    },
+    "__bench_doc_stanford__:89": {
+      "chunk_id": "__bench_doc_stanford__:89",
+      "chunk_index": 89,
+      "video_ID": 18,
+      "title": "multiple features",
+      "char_start": 3600,
+      "char_end": 5529
+    },
+    "__bench_doc_stanford__:90": {
+      "chunk_id": "__bench_doc_stanford__:90",
+      "chunk_index": 90,
+      "video_ID": 18,
+      "title": "multiple features",
+      "char_start": 5340,
+      "char_end": 6343
+    },
+    "__bench_doc_stanford__:91": {
+      "chunk_id": "__bench_doc_stanford__:91",
+      "chunk_index": 91,
+      "video_ID": 19,
+      "title": "gradient descent for multiple variables",
+      "char_start": 0,
+      "char_end": 2095
+    },
+    "__bench_doc_stanford__:92": {
+      "chunk_id": "__bench_doc_stanford__:92",
+      "chunk_index": 92,
+      "video_ID": 19,
+      "title": "gradient descent for multiple variables",
+      "char_start": 1872,
+      "char_end": 3914
+    },
+    "__bench_doc_stanford__:93": {
+      "chunk_id": "__bench_doc_stanford__:93",
+      "chunk_index": 93,
+      "video_ID": 19,
+      "title": "gradient descent for multiple variables",
+      "char_start": 3742,
+      "char_end": 4360
+    },
+    "__bench_doc_stanford__:94": {
+      "chunk_id": "__bench_doc_stanford__:94",
+      "chunk_index": 94,
+      "video_ID": 20,
+      "title": "gradient descent in practice i feature scaling",
+      "char_start": 0,
+      "char_end": 2026
+    },
+    "__bench_doc_stanford__:95": {
+      "chunk_id": "__bench_doc_stanford__:95",
+      "chunk_index": 95,
+      "video_ID": 20,
+      "title": "gradient descent in practice i feature scaling",
+      "char_start": 1815,
+      "char_end": 3900
+    },
+    "__bench_doc_stanford__:96": {
+      "chunk_id": "__bench_doc_stanford__:96",
+      "chunk_index": 96,
+      "video_ID": 20,
+      "title": "gradient descent in practice i feature scaling",
+      "char_start": 3680,
+      "char_end": 5830
+    },
+    "__bench_doc_stanford__:97": {
+      "chunk_id": "__bench_doc_stanford__:97",
+      "chunk_index": 97,
+      "video_ID": 20,
+      "title": "gradient descent in practice i feature scaling",
+      "char_start": 5616,
+      "char_end": 7691
+    },
+    "__bench_doc_stanford__:98": {
+      "chunk_id": "__bench_doc_stanford__:98",
+      "chunk_index": 98,
+      "video_ID": 20,
+      "title": "gradient descent in practice i feature scaling",
+      "char_start": 7518,
+      "char_end": 7691
+    },
+    "__bench_doc_stanford__:99": {
+      "chunk_id": "__bench_doc_stanford__:99",
+      "chunk_index": 99,
+      "video_ID": 21,
+      "title": "gradient descent in practice ii learning rate",
+      "char_start": 0,
+      "char_end": 1982
+    },
+    "__bench_doc_stanford__:100": {
+      "chunk_id": "__bench_doc_stanford__:100",
+      "chunk_index": 100,
+      "video_ID": 21,
+      "title": "gradient descent in practice ii learning rate",
+      "char_start": 1766,
+      "char_end": 3813
+    },
+    "__bench_doc_stanford__:101": {
+      "chunk_id": "__bench_doc_stanford__:101",
+      "chunk_index": 101,
+      "video_ID": 21,
+      "title": "gradient descent in practice ii learning rate",
+      "char_start": 3599,
+      "char_end": 5678
+    },
+    "__bench_doc_stanford__:102": {
+      "chunk_id": "__bench_doc_stanford__:102",
+      "chunk_index": 102,
+      "video_ID": 21,
+      "title": "gradient descent in practice ii learning rate",
+      "char_start": 5462,
+      "char_end": 7467
+    },
+    "__bench_doc_stanford__:103": {
+      "chunk_id": "__bench_doc_stanford__:103",
+      "chunk_index": 103,
+      "video_ID": 21,
+      "title": "gradient descent in practice ii learning rate",
+      "char_start": 7271,
+      "char_end": 8164
+    },
+    "__bench_doc_stanford__:104": {
+      "chunk_id": "__bench_doc_stanford__:104",
+      "chunk_index": 104,
+      "video_ID": 22,
+      "title": "features and polynomial regression",
+      "char_start": 0,
+      "char_end": 2151
+    },
+    "__bench_doc_stanford__:105": {
+      "chunk_id": "__bench_doc_stanford__:105",
+      "chunk_index": 105,
+      "video_ID": 22,
+      "title": "features and polynomial regression",
+      "char_start": 1919,
+      "char_end": 4021
+    },
+    "__bench_doc_stanford__:106": {
+      "chunk_id": "__bench_doc_stanford__:106",
+      "chunk_index": 106,
+      "video_ID": 22,
+      "title": "features and polynomial regression",
+      "char_start": 3821,
+      "char_end": 5902
+    },
+    "__bench_doc_stanford__:107": {
+      "chunk_id": "__bench_doc_stanford__:107",
+      "chunk_index": 107,
+      "video_ID": 22,
+      "title": "features and polynomial regression",
+      "char_start": 5719,
+      "char_end": 7333
+    },
+    "__bench_doc_stanford__:108": {
+      "chunk_id": "__bench_doc_stanford__:108",
+      "chunk_index": 108,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 0,
+      "char_end": 2047
+    },
+    "__bench_doc_stanford__:109": {
+      "chunk_id": "__bench_doc_stanford__:109",
+      "chunk_index": 109,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 1844,
+      "char_end": 3861
+    },
+    "__bench_doc_stanford__:110": {
+      "chunk_id": "__bench_doc_stanford__:110",
+      "chunk_index": 110,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 3679,
+      "char_end": 5591
+    },
+    "__bench_doc_stanford__:111": {
+      "chunk_id": "__bench_doc_stanford__:111",
+      "chunk_index": 111,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 5409,
+      "char_end": 7236
+    },
+    "__bench_doc_stanford__:112": {
+      "chunk_id": "__bench_doc_stanford__:112",
+      "chunk_index": 112,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 7042,
+      "char_end": 8810
+    },
+    "__bench_doc_stanford__:113": {
+      "chunk_id": "__bench_doc_stanford__:113",
+      "chunk_index": 113,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 8609,
+      "char_end": 10690
+    },
+    "__bench_doc_stanford__:114": {
+      "chunk_id": "__bench_doc_stanford__:114",
+      "chunk_index": 114,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 10488,
+      "char_end": 12456
+    },
+    "__bench_doc_stanford__:115": {
+      "chunk_id": "__bench_doc_stanford__:115",
+      "chunk_index": 115,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 12279,
+      "char_end": 14358
+    },
+    "__bench_doc_stanford__:116": {
+      "chunk_id": "__bench_doc_stanford__:116",
+      "chunk_index": 116,
+      "video_ID": 23,
+      "title": "normal equation",
+      "char_start": 14152,
+      "char_end": 14620
+    },
+    "__bench_doc_stanford__:117": {
+      "chunk_id": "__bench_doc_stanford__:117",
+      "chunk_index": 117,
+      "video_ID": 24,
+      "title": "normal equation noninvertibility",
+      "char_start": 0,
+      "char_end": 2045
+    },
+    "__bench_doc_stanford__:118": {
+      "chunk_id": "__bench_doc_stanford__:118",
+      "chunk_index": 118,
+      "video_ID": 24,
+      "title": "normal equation noninvertibility",
+      "char_start": 1851,
+      "char_end": 3884
+    },
+    "__bench_doc_stanford__:119": {
+      "chunk_id": "__bench_doc_stanford__:119",
+      "chunk_index": 119,
+      "video_ID": 24,
+      "title": "normal equation noninvertibility",
+      "char_start": 3662,
+      "char_end": 5634
+    },
+    "__bench_doc_stanford__:120": {
+      "chunk_id": "__bench_doc_stanford__:120",
+      "chunk_index": 120,
+      "video_ID": 24,
+      "title": "normal equation noninvertibility",
+      "char_start": 5596,
+      "char_end": 5634
+    },
+    "__bench_doc_stanford__:121": {
+      "chunk_id": "__bench_doc_stanford__:121",
+      "chunk_index": 121,
+      "video_ID": 25,
+      "title": "working on and submitting programming assignments",
+      "char_start": 0,
+      "char_end": 1861
+    },
+    "__bench_doc_stanford__:122": {
+      "chunk_id": "__bench_doc_stanford__:122",
+      "chunk_index": 122,
+      "video_ID": 25,
+      "title": "working on and submitting programming assignments",
+      "char_start": 1667,
+      "char_end": 3014
+    },
+    "__bench_doc_stanford__:123": {
+      "chunk_id": "__bench_doc_stanford__:123",
+      "chunk_index": 123,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 0,
+      "char_end": 2141
+    },
+    "__bench_doc_stanford__:124": {
+      "chunk_id": "__bench_doc_stanford__:124",
+      "chunk_index": 124,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 1928,
+      "char_end": 3968
+    },
+    "__bench_doc_stanford__:125": {
+      "chunk_id": "__bench_doc_stanford__:125",
+      "chunk_index": 125,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 3764,
+      "char_end": 5655
+    },
+    "__bench_doc_stanford__:126": {
+      "chunk_id": "__bench_doc_stanford__:126",
+      "chunk_index": 126,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 5447,
+      "char_end": 7299
+    },
+    "__bench_doc_stanford__:127": {
+      "chunk_id": "__bench_doc_stanford__:127",
+      "chunk_index": 127,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 7128,
+      "char_end": 8861
+    },
+    "__bench_doc_stanford__:128": {
+      "chunk_id": "__bench_doc_stanford__:128",
+      "chunk_index": 128,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 8667,
+      "char_end": 10630
+    },
+    "__bench_doc_stanford__:129": {
+      "chunk_id": "__bench_doc_stanford__:129",
+      "chunk_index": 129,
+      "video_ID": 26,
+      "title": "basic operations",
+      "char_start": 10423,
+      "char_end": 11479
+    },
+    "__bench_doc_stanford__:130": {
+      "chunk_id": "__bench_doc_stanford__:130",
+      "chunk_index": 130,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 0,
+      "char_end": 1899
+    },
+    "__bench_doc_stanford__:131": {
+      "chunk_id": "__bench_doc_stanford__:131",
+      "chunk_index": 131,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 1722,
+      "char_end": 3601
+    },
+    "__bench_doc_stanford__:132": {
+      "chunk_id": "__bench_doc_stanford__:132",
+      "chunk_index": 132,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 3412,
+      "char_end": 5336
+    },
+    "__bench_doc_stanford__:133": {
+      "chunk_id": "__bench_doc_stanford__:133",
+      "chunk_index": 133,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 5177,
+      "char_end": 7014
+    },
+    "__bench_doc_stanford__:134": {
+      "chunk_id": "__bench_doc_stanford__:134",
+      "chunk_index": 134,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 6845,
+      "char_end": 8648
+    },
+    "__bench_doc_stanford__:135": {
+      "chunk_id": "__bench_doc_stanford__:135",
+      "chunk_index": 135,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 8497,
+      "char_end": 10263
+    },
+    "__bench_doc_stanford__:136": {
+      "chunk_id": "__bench_doc_stanford__:136",
+      "chunk_index": 136,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 10082,
+      "char_end": 12079
+    },
+    "__bench_doc_stanford__:137": {
+      "chunk_id": "__bench_doc_stanford__:137",
+      "chunk_index": 137,
+      "video_ID": 27,
+      "title": "moving data around",
+      "char_start": 11883,
+      "char_end": 12749
+    },
+    "__bench_doc_stanford__:138": {
+      "chunk_id": "__bench_doc_stanford__:138",
+      "chunk_index": 138,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 0,
+      "char_end": 1756
+    },
+    "__bench_doc_stanford__:139": {
+      "chunk_id": "__bench_doc_stanford__:139",
+      "chunk_index": 139,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 1564,
+      "char_end": 3338
+    },
+    "__bench_doc_stanford__:140": {
+      "chunk_id": "__bench_doc_stanford__:140",
+      "chunk_index": 140,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 3135,
+      "char_end": 5056
+    },
+    "__bench_doc_stanford__:141": {
+      "chunk_id": "__bench_doc_stanford__:141",
+      "chunk_index": 141,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 4865,
+      "char_end": 6767
+    },
+    "__bench_doc_stanford__:142": {
+      "chunk_id": "__bench_doc_stanford__:142",
+      "chunk_index": 142,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 6580,
+      "char_end": 8328
+    },
+    "__bench_doc_stanford__:143": {
+      "chunk_id": "__bench_doc_stanford__:143",
+      "chunk_index": 143,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 8189,
+      "char_end": 9971
+    },
+    "__bench_doc_stanford__:144": {
+      "chunk_id": "__bench_doc_stanford__:144",
+      "chunk_index": 144,
+      "video_ID": 28,
+      "title": "computing on data",
+      "char_start": 9795,
+      "char_end": 10611
+    },
+    "__bench_doc_stanford__:145": {
+      "chunk_id": "__bench_doc_stanford__:145",
+      "chunk_index": 145,
+      "video_ID": 29,
+      "title": "plotting data",
+      "char_start": 0,
+      "char_end": 1949
+    },
+    "__bench_doc_stanford__:146": {
+      "chunk_id": "__bench_doc_stanford__:146",
+      "chunk_index": 146,
+      "video_ID": 29,
+      "title": "plotting data",
+      "char_start": 1763,
+      "char_end": 3686
+    },
+    "__bench_doc_stanford__:147": {
+      "chunk_id": "__bench_doc_stanford__:147",
+      "chunk_index": 147,
+      "video_ID": 29,
+      "title": "plotting data",
+      "char_start": 3503,
+      "char_end": 5383
+    },
+    "__bench_doc_stanford__:148": {
+      "chunk_id": "__bench_doc_stanford__:148",
+      "chunk_index": 148,
+      "video_ID": 29,
+      "title": "plotting data",
+      "char_start": 5204,
+      "char_end": 7069
+    },
+    "__bench_doc_stanford__:149": {
+      "chunk_id": "__bench_doc_stanford__:149",
+      "chunk_index": 149,
+      "video_ID": 29,
+      "title": "plotting data",
+      "char_start": 6888,
+      "char_end": 7668
+    },
+    "__bench_doc_stanford__:150": {
+      "chunk_id": "__bench_doc_stanford__:150",
+      "chunk_index": 150,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 0,
+      "char_end": 1789
+    },
+    "__bench_doc_stanford__:151": {
+      "chunk_id": "__bench_doc_stanford__:151",
+      "chunk_index": 151,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 1591,
+      "char_end": 3436
+    },
+    "__bench_doc_stanford__:152": {
+      "chunk_id": "__bench_doc_stanford__:152",
+      "chunk_index": 152,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 3248,
+      "char_end": 5190
+    },
+    "__bench_doc_stanford__:153": {
+      "chunk_id": "__bench_doc_stanford__:153",
+      "chunk_index": 153,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 5001,
+      "char_end": 6992
+    },
+    "__bench_doc_stanford__:154": {
+      "chunk_id": "__bench_doc_stanford__:154",
+      "chunk_index": 154,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 6793,
+      "char_end": 8732
+    },
+    "__bench_doc_stanford__:155": {
+      "chunk_id": "__bench_doc_stanford__:155",
+      "chunk_index": 155,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 8502,
+      "char_end": 10524
+    },
+    "__bench_doc_stanford__:156": {
+      "chunk_id": "__bench_doc_stanford__:156",
+      "chunk_index": 156,
+      "video_ID": 30,
+      "title": "control statements for while if statement",
+      "char_start": 10312,
+      "char_end": 10550
+    },
+    "__bench_doc_stanford__:157": {
+      "chunk_id": "__bench_doc_stanford__:157",
+      "chunk_index": 157,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 0,
+      "char_end": 2080
+    },
+    "__bench_doc_stanford__:158": {
+      "chunk_id": "__bench_doc_stanford__:158",
+      "chunk_index": 158,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 1933,
+      "char_end": 3825
+    },
+    "__bench_doc_stanford__:159": {
+      "chunk_id": "__bench_doc_stanford__:159",
+      "chunk_index": 159,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 3616,
+      "char_end": 5540
+    },
+    "__bench_doc_stanford__:160": {
+      "chunk_id": "__bench_doc_stanford__:160",
+      "chunk_index": 160,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 5348,
+      "char_end": 7212
+    },
+    "__bench_doc_stanford__:161": {
+      "chunk_id": "__bench_doc_stanford__:161",
+      "chunk_index": 161,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 7037,
+      "char_end": 8783
+    },
+    "__bench_doc_stanford__:162": {
+      "chunk_id": "__bench_doc_stanford__:162",
+      "chunk_index": 162,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 8599,
+      "char_end": 10693
+    },
+    "__bench_doc_stanford__:163": {
+      "chunk_id": "__bench_doc_stanford__:163",
+      "chunk_index": 163,
+      "video_ID": 31,
+      "title": "vectorization",
+      "char_start": 10486,
+      "char_end": 11148
+    },
+    "__bench_doc_stanford__:164": {
+      "chunk_id": "__bench_doc_stanford__:164",
+      "chunk_index": 164,
+      "video_ID": 32,
+      "title": "classification",
+      "char_start": 0,
+      "char_end": 2265
+    },
+    "__bench_doc_stanford__:165": {
+      "chunk_id": "__bench_doc_stanford__:165",
+      "chunk_index": 165,
+      "video_ID": 32,
+      "title": "classification",
+      "char_start": 2045,
+      "char_end": 4245
+    },
+    "__bench_doc_stanford__:166": {
+      "chunk_id": "__bench_doc_stanford__:166",
+      "chunk_index": 166,
+      "video_ID": 32,
+      "title": "classification",
+      "char_start": 3985,
+      "char_end": 6314
+    },
+    "__bench_doc_stanford__:167": {
+      "chunk_id": "__bench_doc_stanford__:167",
+      "chunk_index": 167,
+      "video_ID": 32,
+      "title": "classification",
+      "char_start": 6088,
+      "char_end": 7474
+    },
+    "__bench_doc_stanford__:168": {
+      "chunk_id": "__bench_doc_stanford__:168",
+      "chunk_index": 168,
+      "video_ID": 33,
+      "title": "hypothesis representation",
+      "char_start": 0,
+      "char_end": 1969
+    },
+    "__bench_doc_stanford__:169": {
+      "chunk_id": "__bench_doc_stanford__:169",
+      "chunk_index": 169,
+      "video_ID": 33,
+      "title": "hypothesis representation",
+      "char_start": 1786,
+      "char_end": 3698
+    },
+    "__bench_doc_stanford__:170": {
+      "chunk_id": "__bench_doc_stanford__:170",
+      "chunk_index": 170,
+      "video_ID": 33,
+      "title": "hypothesis representation",
+      "char_start": 3504,
+      "char_end": 5557
+    },
+    "__bench_doc_stanford__:171": {
+      "chunk_id": "__bench_doc_stanford__:171",
+      "chunk_index": 171,
+      "video_ID": 33,
+      "title": "hypothesis representation",
+      "char_start": 5363,
+      "char_end": 6239
+    },
+    "__bench_doc_stanford__:172": {
+      "chunk_id": "__bench_doc_stanford__:172",
+      "chunk_index": 172,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 0,
+      "char_end": 2113
+    },
+    "__bench_doc_stanford__:173": {
+      "chunk_id": "__bench_doc_stanford__:173",
+      "chunk_index": 173,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 1903,
+      "char_end": 3858
+    },
+    "__bench_doc_stanford__:174": {
+      "chunk_id": "__bench_doc_stanford__:174",
+      "chunk_index": 174,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 3675,
+      "char_end": 5567
+    },
+    "__bench_doc_stanford__:175": {
+      "chunk_id": "__bench_doc_stanford__:175",
+      "chunk_index": 175,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 5368,
+      "char_end": 7375
+    },
+    "__bench_doc_stanford__:176": {
+      "chunk_id": "__bench_doc_stanford__:176",
+      "chunk_index": 176,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 7171,
+      "char_end": 9191
+    },
+    "__bench_doc_stanford__:177": {
+      "chunk_id": "__bench_doc_stanford__:177",
+      "chunk_index": 177,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 9001,
+      "char_end": 10939
+    },
+    "__bench_doc_stanford__:178": {
+      "chunk_id": "__bench_doc_stanford__:178",
+      "chunk_index": 178,
+      "video_ID": 34,
+      "title": "decision boundary",
+      "char_start": 10728,
+      "char_end": 11839
+    },
+    "__bench_doc_stanford__:179": {
+      "chunk_id": "__bench_doc_stanford__:179",
+      "chunk_index": 179,
+      "video_ID": 35,
+      "title": "cost function",
+      "char_start": 0,
+      "char_end": 2051
+    },
+    "__bench_doc_stanford__:180": {
+      "chunk_id": "__bench_doc_stanford__:180",
+      "chunk_index": 180,
+      "video_ID": 35,
+      "title": "cost function",
+      "char_start": 1855,
+      "char_end": 3908
+    },
+    "__bench_doc_stanford__:181": {
+      "chunk_id": "__bench_doc_stanford__:181",
+      "chunk_index": 181,
+      "video_ID": 35,
+      "title": "cost function",
+      "char_start": 3695,
+      "char_end": 5570
+    },
+    "__bench_doc_stanford__:182": {
+      "chunk_id": "__bench_doc_stanford__:182",
+      "chunk_index": 182,
+      "video_ID": 35,
+      "title": "cost function",
+      "char_start": 5383,
+      "char_end": 7266
+    },
+    "__bench_doc_stanford__:183": {
+      "chunk_id": "__bench_doc_stanford__:183",
+      "chunk_index": 183,
+      "video_ID": 35,
+      "title": "cost function",
+      "char_start": 7075,
+      "char_end": 9048
+    },
+    "__bench_doc_stanford__:184": {
+      "chunk_id": "__bench_doc_stanford__:184",
+      "chunk_index": 184,
+      "video_ID": 35,
+      "title": "cost function",
+      "char_start": 8827,
+      "char_end": 9489
+    },
+    "__bench_doc_stanford__:185": {
+      "chunk_id": "__bench_doc_stanford__:185",
+      "chunk_index": 185,
+      "video_ID": 36,
+      "title": "simplified cost function and gradient descent",
+      "char_start": 0,
+      "char_end": 1994
+    },
+    "__bench_doc_stanford__:186": {
+      "chunk_id": "__bench_doc_stanford__:186",
+      "chunk_index": 186,
+      "video_ID": 36,
+      "title": "simplified cost function and gradient descent",
+      "char_start": 1823,
+      "char_end": 3806
+    },
+    "__bench_doc_stanford__:187": {
+      "chunk_id": "__bench_doc_stanford__:187",
+      "chunk_index": 187,
+      "video_ID": 36,
+      "title": "simplified cost function and gradient descent",
+      "char_start": 3593,
+      "char_end": 5650
+    },
+    "__bench_doc_stanford__:188": {
+      "chunk_id": "__bench_doc_stanford__:188",
+      "chunk_index": 188,
+      "video_ID": 36,
+      "title": "simplified cost function and gradient descent",
+      "char_start": 5470,
+      "char_end": 7593
+    },
+    "__bench_doc_stanford__:189": {
+      "chunk_id": "__bench_doc_stanford__:189",
+      "chunk_index": 189,
+      "video_ID": 36,
+      "title": "simplified cost function and gradient descent",
+      "char_start": 7362,
+      "char_end": 8974
+    },
+    "__bench_doc_stanford__:190": {
+      "chunk_id": "__bench_doc_stanford__:190",
+      "chunk_index": 190,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 0,
+      "char_end": 2101
+    },
+    "__bench_doc_stanford__:191": {
+      "chunk_id": "__bench_doc_stanford__:191",
+      "chunk_index": 191,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 1904,
+      "char_end": 4074
+    },
+    "__bench_doc_stanford__:192": {
+      "chunk_id": "__bench_doc_stanford__:192",
+      "chunk_index": 192,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 3863,
+      "char_end": 5971
+    },
+    "__bench_doc_stanford__:193": {
+      "chunk_id": "__bench_doc_stanford__:193",
+      "chunk_index": 193,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 5780,
+      "char_end": 7820
+    },
+    "__bench_doc_stanford__:194": {
+      "chunk_id": "__bench_doc_stanford__:194",
+      "chunk_index": 194,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 7614,
+      "char_end": 9628
+    },
+    "__bench_doc_stanford__:195": {
+      "chunk_id": "__bench_doc_stanford__:195",
+      "chunk_index": 195,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 9408,
+      "char_end": 11404
+    },
+    "__bench_doc_stanford__:196": {
+      "chunk_id": "__bench_doc_stanford__:196",
+      "chunk_index": 196,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 11238,
+      "char_end": 13330
+    },
+    "__bench_doc_stanford__:197": {
+      "chunk_id": "__bench_doc_stanford__:197",
+      "chunk_index": 197,
+      "video_ID": 37,
+      "title": "advanced optimization",
+      "char_start": 13103,
+      "char_end": 13361
+    },
+    "__bench_doc_stanford__:198": {
+      "chunk_id": "__bench_doc_stanford__:198",
+      "chunk_index": 198,
+      "video_ID": 38,
+      "title": "multiclass classification one vs all",
+      "char_start": 0,
+      "char_end": 2104
+    },
+    "__bench_doc_stanford__:199": {
+      "chunk_id": "__bench_doc_stanford__:199",
+      "chunk_index": 199,
+      "video_ID": 38,
+      "title": "multiclass classification one vs all",
+      "char_start": 1881,
+      "char_end": 3984
+    },
+    "__bench_doc_stanford__:200": {
+      "chunk_id": "__bench_doc_stanford__:200",
+      "chunk_index": 200,
+      "video_ID": 38,
+      "title": "multiclass classification one vs all",
+      "char_start": 3775,
+      "char_end": 5774
+    },
+    "__bench_doc_stanford__:201": {
+      "chunk_id": "__bench_doc_stanford__:201",
+      "chunk_index": 201,
+      "video_ID": 38,
+      "title": "multiclass classification one vs all",
+      "char_start": 5570,
+      "char_end": 5962
+    },
+    "__bench_doc_stanford__:202": {
+      "chunk_id": "__bench_doc_stanford__:202",
+      "chunk_index": 202,
+      "video_ID": 39,
+      "title": "the problem of overfitting",
+      "char_start": 0,
+      "char_end": 2135
+    },
+    "__bench_doc_stanford__:203": {
+      "chunk_id": "__bench_doc_stanford__:203",
+      "chunk_index": 203,
+      "video_ID": 39,
+      "title": "the problem of overfitting",
+      "char_start": 1947,
+      "char_end": 3944
+    },
+    "__bench_doc_stanford__:204": {
+      "chunk_id": "__bench_doc_stanford__:204",
+      "chunk_index": 204,
+      "video_ID": 39,
+      "title": "the problem of overfitting",
+      "char_start": 3744,
+      "char_end": 5784
+    },
+    "__bench_doc_stanford__:205": {
+      "chunk_id": "__bench_doc_stanford__:205",
+      "chunk_index": 205,
+      "video_ID": 39,
+      "title": "the problem of overfitting",
+      "char_start": 5573,
+      "char_end": 7755
+    },
+    "__bench_doc_stanford__:206": {
+      "chunk_id": "__bench_doc_stanford__:206",
+      "chunk_index": 206,
+      "video_ID": 39,
+      "title": "the problem of overfitting",
+      "char_start": 7507,
+      "char_end": 9179
+    },
+    "__bench_doc_stanford__:207": {
+      "chunk_id": "__bench_doc_stanford__:207",
+      "chunk_index": 207,
+      "video_ID": 40,
+      "title": "cost function",
+      "char_start": 0,
+      "char_end": 1956
+    },
+    "__bench_doc_stanford__:208": {
+      "chunk_id": "__bench_doc_stanford__:208",
+      "chunk_index": 208,
+      "video_ID": 40,
+      "title": "cost function",
+      "char_start": 1778,
+      "char_end": 3887
+    },
+    "__bench_doc_stanford__:209": {
+      "chunk_id": "__bench_doc_stanford__:209",
+      "chunk_index": 209,
+      "video_ID": 40,
+      "title": "cost function",
+      "char_start": 3694,
+      "char_end": 5659
+    },
+    "__bench_doc_stanford__:210": {
+      "chunk_id": "__bench_doc_stanford__:210",
+      "chunk_index": 210,
+      "video_ID": 40,
+      "title": "cost function",
+      "char_start": 5453,
+      "char_end": 7539
+    },
+    "__bench_doc_stanford__:211": {
+      "chunk_id": "__bench_doc_stanford__:211",
+      "chunk_index": 211,
+      "video_ID": 40,
+      "title": "cost function",
+      "char_start": 7375,
+      "char_end": 9083
+    },
+    "__bench_doc_stanford__:212": {
+      "chunk_id": "__bench_doc_stanford__:212",
+      "chunk_index": 212,
+      "video_ID": 41,
+      "title": "regularized linear regression",
+      "char_start": 0,
+      "char_end": 2045
+    },
+    "__bench_doc_stanford__:213": {
+      "chunk_id": "__bench_doc_stanford__:213",
+      "chunk_index": 213,
+      "video_ID": 41,
+      "title": "regularized linear regression",
+      "char_start": 1853,
+      "char_end": 3759
+    },
+    "__bench_doc_stanford__:214": {
+      "chunk_id": "__bench_doc_stanford__:214",
+      "chunk_index": 214,
+      "video_ID": 41,
+      "title": "regularized linear regression",
+      "char_start": 3586,
+      "char_end": 5580
+    },
+    "__bench_doc_stanford__:215": {
+      "chunk_id": "__bench_doc_stanford__:215",
+      "chunk_index": 215,
+      "video_ID": 41,
+      "title": "regularized linear regression",
+      "char_start": 5375,
+      "char_end": 7354
+    },
+    "__bench_doc_stanford__:216": {
+      "chunk_id": "__bench_doc_stanford__:216",
+      "chunk_index": 216,
+      "video_ID": 41,
+      "title": "regularized linear regression",
+      "char_start": 7156,
+      "char_end": 9242
+    },
+    "__bench_doc_stanford__:217": {
+      "chunk_id": "__bench_doc_stanford__:217",
+      "chunk_index": 217,
+      "video_ID": 41,
+      "title": "regularized linear regression",
+      "char_start": 9014,
+      "char_end": 9307
+    },
+    "__bench_doc_stanford__:218": {
+      "chunk_id": "__bench_doc_stanford__:218",
+      "chunk_index": 218,
+      "video_ID": 42,
+      "title": "regularized logistic regression",
+      "char_start": 0,
+      "char_end": 2140
+    },
+    "__bench_doc_stanford__:219": {
+      "chunk_id": "__bench_doc_stanford__:219",
+      "chunk_index": 219,
+      "video_ID": 42,
+      "title": "regularized logistic regression",
+      "char_start": 1905,
+      "char_end": 4051
+    },
+    "__bench_doc_stanford__:220": {
+      "chunk_id": "__bench_doc_stanford__:220",
+      "chunk_index": 220,
+      "video_ID": 42,
+      "title": "regularized logistic regression",
+      "char_start": 3860,
+      "char_end": 5904
+    },
+    "__bench_doc_stanford__:221": {
+      "chunk_id": "__bench_doc_stanford__:221",
+      "chunk_index": 221,
+      "video_ID": 42,
+      "title": "regularized logistic regression",
+      "char_start": 5702,
+      "char_end": 7969
+    },
+    "__bench_doc_stanford__:222": {
+      "chunk_id": "__bench_doc_stanford__:222",
+      "chunk_index": 222,
+      "video_ID": 42,
+      "title": "regularized logistic regression",
+      "char_start": 7746,
+      "char_end": 7969
+    },
+    "__bench_doc_stanford__:223": {
+      "chunk_id": "__bench_doc_stanford__:223",
+      "chunk_index": 223,
+      "video_ID": 43,
+      "title": "non linear hypotheses",
+      "char_start": 0,
+      "char_end": 2213
+    },
+    "__bench_doc_stanford__:224": {
+      "chunk_id": "__bench_doc_stanford__:224",
+      "chunk_index": 224,
+      "video_ID": 43,
+      "title": "non linear hypotheses",
+      "char_start": 2051,
+      "char_end": 3930
+    },
+    "__bench_doc_stanford__:225": {
+      "chunk_id": "__bench_doc_stanford__:225",
+      "chunk_index": 225,
+      "video_ID": 43,
+      "title": "non linear hypotheses",
+      "char_start": 3775,
+      "char_end": 5875
+    },
+    "__bench_doc_stanford__:226": {
+      "chunk_id": "__bench_doc_stanford__:226",
+      "chunk_index": 226,
+      "video_ID": 43,
+      "title": "non linear hypotheses",
+      "char_start": 5678,
+      "char_end": 7657
+    },
+    "__bench_doc_stanford__:227": {
+      "chunk_id": "__bench_doc_stanford__:227",
+      "chunk_index": 227,
+      "video_ID": 43,
+      "title": "non linear hypotheses",
+      "char_start": 7469,
+      "char_end": 8690
+    },
+    "__bench_doc_stanford__:228": {
+      "chunk_id": "__bench_doc_stanford__:228",
+      "chunk_index": 228,
+      "video_ID": 44,
+      "title": "neurons and the brain",
+      "char_start": 0,
+      "char_end": 2279
+    },
+    "__bench_doc_stanford__:229": {
+      "chunk_id": "__bench_doc_stanford__:229",
+      "chunk_index": 229,
+      "video_ID": 44,
+      "title": "neurons and the brain",
+      "char_start": 2030,
+      "char_end": 4269
+    },
+    "__bench_doc_stanford__:230": {
+      "chunk_id": "__bench_doc_stanford__:230",
+      "chunk_index": 230,
+      "video_ID": 44,
+      "title": "neurons and the brain",
+      "char_start": 4026,
+      "char_end": 6086
+    },
+    "__bench_doc_stanford__:231": {
+      "chunk_id": "__bench_doc_stanford__:231",
+      "chunk_index": 231,
+      "video_ID": 44,
+      "title": "neurons and the brain",
+      "char_start": 5885,
+      "char_end": 7589
+    },
+    "__bench_doc_stanford__:232": {
+      "chunk_id": "__bench_doc_stanford__:232",
+      "chunk_index": 232,
+      "video_ID": 45,
+      "title": "model representation i",
+      "char_start": 0,
+      "char_end": 2070
+    },
+    "__bench_doc_stanford__:233": {
+      "chunk_id": "__bench_doc_stanford__:233",
+      "chunk_index": 233,
+      "video_ID": 45,
+      "title": "model representation i",
+      "char_start": 1881,
+      "char_end": 3862
+    },
+    "__bench_doc_stanford__:234": {
+      "chunk_id": "__bench_doc_stanford__:234",
+      "chunk_index": 234,
+      "video_ID": 45,
+      "title": "model representation i",
+      "char_start": 3630,
+      "char_end": 5675
+    },
+    "__bench_doc_stanford__:235": {
+      "chunk_id": "__bench_doc_stanford__:235",
+      "chunk_index": 235,
+      "video_ID": 45,
+      "title": "model representation i",
+      "char_start": 5477,
+      "char_end": 7531
+    },
+    "__bench_doc_stanford__:236": {
+      "chunk_id": "__bench_doc_stanford__:236",
+      "chunk_index": 236,
+      "video_ID": 45,
+      "title": "model representation i",
+      "char_start": 7323,
+      "char_end": 9248
+    },
+    "__bench_doc_stanford__:237": {
+      "chunk_id": "__bench_doc_stanford__:237",
+      "chunk_index": 237,
+      "video_ID": 45,
+      "title": "model representation i",
+      "char_start": 9040,
+      "char_end": 9448
+    },
+    "__bench_doc_stanford__:238": {
+      "chunk_id": "__bench_doc_stanford__:238",
+      "chunk_index": 238,
+      "video_ID": 46,
+      "title": "model representation ii",
+      "char_start": 0,
+      "char_end": 1986
+    },
+    "__bench_doc_stanford__:239": {
+      "chunk_id": "__bench_doc_stanford__:239",
+      "chunk_index": 239,
+      "video_ID": 46,
+      "title": "model representation ii",
+      "char_start": 1823,
+      "char_end": 3585
+    },
+    "__bench_doc_stanford__:240": {
+      "chunk_id": "__bench_doc_stanford__:240",
+      "chunk_index": 240,
+      "video_ID": 46,
+      "title": "model representation ii",
+      "char_start": 3389,
+      "char_end": 5459
+    },
+    "__bench_doc_stanford__:241": {
+      "chunk_id": "__bench_doc_stanford__:241",
+      "chunk_index": 241,
+      "video_ID": 46,
+      "title": "model representation ii",
+      "char_start": 5262,
+      "char_end": 7250
+    },
+    "__bench_doc_stanford__:242": {
+      "chunk_id": "__bench_doc_stanford__:242",
+      "chunk_index": 242,
+      "video_ID": 46,
+      "title": "model representation ii",
+      "char_start": 7073,
+      "char_end": 9244
+    },
+    "__bench_doc_stanford__:243": {
+      "chunk_id": "__bench_doc_stanford__:243",
+      "chunk_index": 243,
+      "video_ID": 46,
+      "title": "model representation ii",
+      "char_start": 9027,
+      "char_end": 10051
+    },
+    "__bench_doc_stanford__:244": {
+      "chunk_id": "__bench_doc_stanford__:244",
+      "chunk_index": 244,
+      "video_ID": 47,
+      "title": "examples and intuitions i",
+      "char_start": 0,
+      "char_end": 2027
+    },
+    "__bench_doc_stanford__:245": {
+      "chunk_id": "__bench_doc_stanford__:245",
+      "chunk_index": 245,
+      "video_ID": 47,
+      "title": "examples and intuitions i",
+      "char_start": 1849,
+      "char_end": 3683
+    },
+    "__bench_doc_stanford__:246": {
+      "chunk_id": "__bench_doc_stanford__:246",
+      "chunk_index": 246,
+      "video_ID": 47,
+      "title": "examples and intuitions i",
+      "char_start": 3505,
+      "char_end": 5464
+    },
+    "__bench_doc_stanford__:247": {
+      "chunk_id": "__bench_doc_stanford__:247",
+      "chunk_index": 247,
+      "video_ID": 47,
+      "title": "examples and intuitions i",
+      "char_start": 5255,
+      "char_end": 5464
+    },
+    "__bench_doc_stanford__:248": {
+      "chunk_id": "__bench_doc_stanford__:248",
+      "chunk_index": 248,
+      "video_ID": 48,
+      "title": "examples and intuitions ii",
+      "char_start": 0,
+      "char_end": 1901
+    },
+    "__bench_doc_stanford__:249": {
+      "chunk_id": "__bench_doc_stanford__:249",
+      "chunk_index": 249,
+      "video_ID": 48,
+      "title": "examples and intuitions ii",
+      "char_start": 1701,
+      "char_end": 3563
+    },
+    "__bench_doc_stanford__:250": {
+      "chunk_id": "__bench_doc_stanford__:250",
+      "chunk_index": 250,
+      "video_ID": 48,
+      "title": "examples and intuitions ii",
+      "char_start": 3398,
+      "char_end": 5419
+    },
+    "__bench_doc_stanford__:251": {
+      "chunk_id": "__bench_doc_stanford__:251",
+      "chunk_index": 251,
+      "video_ID": 48,
+      "title": "examples and intuitions ii",
+      "char_start": 5197,
+      "char_end": 7374
+    },
+    "__bench_doc_stanford__:252": {
+      "chunk_id": "__bench_doc_stanford__:252",
+      "chunk_index": 252,
+      "video_ID": 48,
+      "title": "examples and intuitions ii",
+      "char_start": 7146,
+      "char_end": 7374
+    },
+    "__bench_doc_stanford__:253": {
+      "chunk_id": "__bench_doc_stanford__:253",
+      "chunk_index": 253,
+      "video_ID": 49,
+      "title": "multiclass classification",
+      "char_start": 0,
+      "char_end": 1996
+    },
+    "__bench_doc_stanford__:254": {
+      "chunk_id": "__bench_doc_stanford__:254",
+      "chunk_index": 254,
+      "video_ID": 49,
+      "title": "multiclass classification",
+      "char_start": 1764,
+      "char_end": 3387
+    },
+    "__bench_doc_stanford__:255": {
+      "chunk_id": "__bench_doc_stanford__:255",
+      "chunk_index": 255,
+      "video_ID": 50,
+      "title": "cost function",
+      "char_start": 0,
+      "char_end": 2037
+    },
+    "__bench_doc_stanford__:256": {
+      "chunk_id": "__bench_doc_stanford__:256",
+      "chunk_index": 256,
+      "video_ID": 50,
+      "title": "cost function",
+      "char_start": 1836,
+      "char_end": 3889
+    },
+    "__bench_doc_stanford__:257": {
+      "chunk_id": "__bench_doc_stanford__:257",
+      "chunk_index": 257,
+      "video_ID": 50,
+      "title": "cost function",
+      "char_start": 3687,
+      "char_end": 5730
+    },
+    "__bench_doc_stanford__:258": {
+      "chunk_id": "__bench_doc_stanford__:258",
+      "chunk_index": 258,
+      "video_ID": 50,
+      "title": "cost function",
+      "char_start": 5509,
+      "char_end": 5830
+    },
+    "__bench_doc_stanford__:259": {
+      "chunk_id": "__bench_doc_stanford__:259",
+      "chunk_index": 259,
+      "video_ID": 51,
+      "title": "backpropagation algorithm",
+      "char_start": 0,
+      "char_end": 2058
+    },
+    "__bench_doc_stanford__:260": {
+      "chunk_id": "__bench_doc_stanford__:260",
+      "chunk_index": 260,
+      "video_ID": 51,
+      "title": "backpropagation algorithm",
+      "char_start": 1864,
+      "char_end": 3935
+    },
+    "__bench_doc_stanford__:261": {
+      "chunk_id": "__bench_doc_stanford__:261",
+      "chunk_index": 261,
+      "video_ID": 51,
+      "title": "backpropagation algorithm",
+      "char_start": 3740,
+      "char_end": 5770
+    },
+    "__bench_doc_stanford__:262": {
+      "chunk_id": "__bench_doc_stanford__:262",
+      "chunk_index": 262,
+      "video_ID": 51,
+      "title": "backpropagation algorithm",
+      "char_start": 5530,
+      "char_end": 7666
+    },
+    "__bench_doc_stanford__:263": {
+      "chunk_id": "__bench_doc_stanford__:263",
+      "chunk_index": 263,
+      "video_ID": 51,
+      "title": "backpropagation algorithm",
+      "char_start": 7463,
+      "char_end": 9501
+    },
+    "__bench_doc_stanford__:264": {
+      "chunk_id": "__bench_doc_stanford__:264",
+      "chunk_index": 264,
+      "video_ID": 51,
+      "title": "backpropagation algorithm",
+      "char_start": 9293,
+      "char_end": 10305
+    },
+    "__bench_doc_stanford__:265": {
+      "chunk_id": "__bench_doc_stanford__:265",
+      "chunk_index": 265,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 0,
+      "char_end": 2142
+    },
+    "__bench_doc_stanford__:266": {
+      "chunk_id": "__bench_doc_stanford__:266",
+      "chunk_index": 266,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 1941,
+      "char_end": 3875
+    },
+    "__bench_doc_stanford__:267": {
+      "chunk_id": "__bench_doc_stanford__:267",
+      "chunk_index": 267,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 3685,
+      "char_end": 5766
+    },
+    "__bench_doc_stanford__:268": {
+      "chunk_id": "__bench_doc_stanford__:268",
+      "chunk_index": 268,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 5524,
+      "char_end": 7677
+    },
+    "__bench_doc_stanford__:269": {
+      "chunk_id": "__bench_doc_stanford__:269",
+      "chunk_index": 269,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 7469,
+      "char_end": 9369
+    },
+    "__bench_doc_stanford__:270": {
+      "chunk_id": "__bench_doc_stanford__:270",
+      "chunk_index": 270,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 9204,
+      "char_end": 11210
+    },
+    "__bench_doc_stanford__:271": {
+      "chunk_id": "__bench_doc_stanford__:271",
+      "chunk_index": 271,
+      "video_ID": 52,
+      "title": "backpropagation intuition",
+      "char_start": 11030,
+      "char_end": 11210
+    },
+    "__bench_doc_stanford__:272": {
+      "chunk_id": "__bench_doc_stanford__:272",
+      "chunk_index": 272,
+      "video_ID": 53,
+      "title": "implementation note unrolling parameters",
+      "char_start": 0,
+      "char_end": 2091
+    },
+    "__bench_doc_stanford__:273": {
+      "chunk_id": "__bench_doc_stanford__:273",
+      "chunk_index": 273,
+      "video_ID": 53,
+      "title": "implementation note unrolling parameters",
+      "char_start": 1895,
+      "char_end": 3768
+    },
+    "__bench_doc_stanford__:274": {
+      "chunk_id": "__bench_doc_stanford__:274",
+      "chunk_index": 274,
+      "video_ID": 53,
+      "title": "implementation note unrolling parameters",
+      "char_start": 3614,
+      "char_end": 5417
+    },
+    "__bench_doc_stanford__:275": {
+      "chunk_id": "__bench_doc_stanford__:275",
+      "chunk_index": 275,
+      "video_ID": 53,
+      "title": "implementation note unrolling parameters",
+      "char_start": 5241,
+      "char_end": 6787
+    },
+    "__bench_doc_stanford__:276": {
+      "chunk_id": "__bench_doc_stanford__:276",
+      "chunk_index": 276,
+      "video_ID": 54,
+      "title": "gradient checking",
+      "char_start": 0,
+      "char_end": 2220
+    },
+    "__bench_doc_stanford__:277": {
+      "chunk_id": "__bench_doc_stanford__:277",
+      "chunk_index": 277,
+      "video_ID": 54,
+      "title": "gradient checking",
+      "char_start": 2018,
+      "char_end": 3934
+    },
+    "__bench_doc_stanford__:278": {
+      "chunk_id": "__bench_doc_stanford__:278",
+      "chunk_index": 278,
+      "video_ID": 54,
+      "title": "gradient checking",
+      "char_start": 3755,
+      "char_end": 5733
+    },
+    "__bench_doc_stanford__:279": {
+      "chunk_id": "__bench_doc_stanford__:279",
+      "chunk_index": 279,
+      "video_ID": 54,
+      "title": "gradient checking",
+      "char_start": 5536,
+      "char_end": 7498
+    },
+    "__bench_doc_stanford__:280": {
+      "chunk_id": "__bench_doc_stanford__:280",
+      "chunk_index": 280,
+      "video_ID": 54,
+      "title": "gradient checking",
+      "char_start": 7306,
+      "char_end": 9449
+    },
+    "__bench_doc_stanford__:281": {
+      "chunk_id": "__bench_doc_stanford__:281",
+      "chunk_index": 281,
+      "video_ID": 54,
+      "title": "gradient checking",
+      "char_start": 9249,
+      "char_end": 11160
+    },
+    "__bench_doc_stanford__:282": {
+      "chunk_id": "__bench_doc_stanford__:282",
+      "chunk_index": 282,
+      "video_ID": 55,
+      "title": "random initialization",
+      "char_start": 0,
+      "char_end": 2076
+    },
+    "__bench_doc_stanford__:283": {
+      "chunk_id": "__bench_doc_stanford__:283",
+      "chunk_index": 283,
+      "video_ID": 55,
+      "title": "random initialization",
+      "char_start": 1871,
+      "char_end": 4000
+    },
+    "__bench_doc_stanford__:284": {
+      "chunk_id": "__bench_doc_stanford__:284",
+      "chunk_index": 284,
+      "video_ID": 55,
+      "title": "random initialization",
+      "char_start": 3772,
+      "char_end": 5884
+    },
+    "__bench_doc_stanford__:285": {
+      "chunk_id": "__bench_doc_stanford__:285",
+      "chunk_index": 285,
+      "video_ID": 55,
+      "title": "random initialization",
+      "char_start": 5678,
+      "char_end": 6717
+    },
+    "__bench_doc_stanford__:286": {
+      "chunk_id": "__bench_doc_stanford__:286",
+      "chunk_index": 286,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 0,
+      "char_end": 2090
+    },
+    "__bench_doc_stanford__:287": {
+      "chunk_id": "__bench_doc_stanford__:287",
+      "chunk_index": 287,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 1873,
+      "char_end": 4125
+    },
+    "__bench_doc_stanford__:288": {
+      "chunk_id": "__bench_doc_stanford__:288",
+      "chunk_index": 288,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 3919,
+      "char_end": 6058
+    },
+    "__bench_doc_stanford__:289": {
+      "chunk_id": "__bench_doc_stanford__:289",
+      "chunk_index": 289,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 5852,
+      "char_end": 7981
+    },
+    "__bench_doc_stanford__:290": {
+      "chunk_id": "__bench_doc_stanford__:290",
+      "chunk_index": 290,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 7769,
+      "char_end": 9855
+    },
+    "__bench_doc_stanford__:291": {
+      "chunk_id": "__bench_doc_stanford__:291",
+      "chunk_index": 291,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 9663,
+      "char_end": 11776
+    },
+    "__bench_doc_stanford__:292": {
+      "chunk_id": "__bench_doc_stanford__:292",
+      "chunk_index": 292,
+      "video_ID": 56,
+      "title": "putting it together",
+      "char_start": 11545,
+      "char_end": 13007
+    },
+    "__bench_doc_stanford__:293": {
+      "chunk_id": "__bench_doc_stanford__:293",
+      "chunk_index": 293,
+      "video_ID": 57,
+      "title": "autonomous driving",
+      "char_start": 0,
+      "char_end": 2229
+    },
+    "__bench_doc_stanford__:294": {
+      "chunk_id": "__bench_doc_stanford__:294",
+      "chunk_index": 294,
+      "video_ID": 57,
+      "title": "autonomous driving",
+      "char_start": 1990,
+      "char_end": 4153
+    },
+    "__bench_doc_stanford__:295": {
+      "chunk_id": "__bench_doc_stanford__:295",
+      "chunk_index": 295,
+      "video_ID": 57,
+      "title": "autonomous driving",
+      "char_start": 3958,
+      "char_end": 4567
+    },
+    "__bench_doc_stanford__:296": {
+      "chunk_id": "__bench_doc_stanford__:296",
+      "chunk_index": 296,
+      "video_ID": 58,
+      "title": "deciding what to try next",
+      "char_start": 0,
+      "char_end": 2303
+    },
+    "__bench_doc_stanford__:297": {
+      "chunk_id": "__bench_doc_stanford__:297",
+      "chunk_index": 297,
+      "video_ID": 58,
+      "title": "deciding what to try next",
+      "char_start": 2068,
+      "char_end": 4287
+    },
+    "__bench_doc_stanford__:298": {
+      "chunk_id": "__bench_doc_stanford__:298",
+      "chunk_index": 298,
+      "video_ID": 58,
+      "title": "deciding what to try next",
+      "char_start": 4070,
+      "char_end": 5902
+    },
+    "__bench_doc_stanford__:299": {
+      "chunk_id": "__bench_doc_stanford__:299",
+      "chunk_index": 299,
+      "video_ID": 59,
+      "title": "evaluating a hypothesis",
+      "char_start": 0,
+      "char_end": 2205
+    },
+    "__bench_doc_stanford__:300": {
+      "chunk_id": "__bench_doc_stanford__:300",
+      "chunk_index": 300,
+      "video_ID": 59,
+      "title": "evaluating a hypothesis",
+      "char_start": 2010,
+      "char_end": 4179
+    },
+    "__bench_doc_stanford__:301": {
+      "chunk_id": "__bench_doc_stanford__:301",
+      "chunk_index": 301,
+      "video_ID": 59,
+      "title": "evaluating a hypothesis",
+      "char_start": 3945,
+      "char_end": 6111
+    },
+    "__bench_doc_stanford__:302": {
+      "chunk_id": "__bench_doc_stanford__:302",
+      "chunk_index": 302,
+      "video_ID": 59,
+      "title": "evaluating a hypothesis",
+      "char_start": 5896,
+      "char_end": 6328
+    },
+    "__bench_doc_stanford__:303": {
+      "chunk_id": "__bench_doc_stanford__:303",
+      "chunk_index": 303,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 0,
+      "char_end": 2047
+    },
+    "__bench_doc_stanford__:304": {
+      "chunk_id": "__bench_doc_stanford__:304",
+      "chunk_index": 304,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 1866,
+      "char_end": 3866
+    },
+    "__bench_doc_stanford__:305": {
+      "chunk_id": "__bench_doc_stanford__:305",
+      "chunk_index": 305,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 3660,
+      "char_end": 5638
+    },
+    "__bench_doc_stanford__:306": {
+      "chunk_id": "__bench_doc_stanford__:306",
+      "chunk_index": 306,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 5431,
+      "char_end": 7500
+    },
+    "__bench_doc_stanford__:307": {
+      "chunk_id": "__bench_doc_stanford__:307",
+      "chunk_index": 307,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 7299,
+      "char_end": 9307
+    },
+    "__bench_doc_stanford__:308": {
+      "chunk_id": "__bench_doc_stanford__:308",
+      "chunk_index": 308,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 9105,
+      "char_end": 11071
+    },
+    "__bench_doc_stanford__:309": {
+      "chunk_id": "__bench_doc_stanford__:309",
+      "chunk_index": 309,
+      "video_ID": 60,
+      "title": "model selection and train validation test sets",
+      "char_start": 10937,
+      "char_end": 11071
+    },
+    "__bench_doc_stanford__:310": {
+      "chunk_id": "__bench_doc_stanford__:310",
+      "chunk_index": 310,
+      "video_ID": 61,
+      "title": "diagnosing bias vs variance",
+      "char_start": 0,
+      "char_end": 2163
+    },
+    "__bench_doc_stanford__:311": {
+      "chunk_id": "__bench_doc_stanford__:311",
+      "chunk_index": 311,
+      "video_ID": 61,
+      "title": "diagnosing bias vs variance",
+      "char_start": 1962,
+      "char_end": 3992
+    },
+    "__bench_doc_stanford__:312": {
+      "chunk_id": "__bench_doc_stanford__:312",
+      "chunk_index": 312,
+      "video_ID": 61,
+      "title": "diagnosing bias vs variance",
+      "char_start": 3812,
+      "char_end": 5882
+    },
+    "__bench_doc_stanford__:313": {
+      "chunk_id": "__bench_doc_stanford__:313",
+      "chunk_index": 313,
+      "video_ID": 61,
+      "title": "diagnosing bias vs variance",
+      "char_start": 5677,
+      "char_end": 7704
+    },
+    "__bench_doc_stanford__:314": {
+      "chunk_id": "__bench_doc_stanford__:314",
+      "chunk_index": 314,
+      "video_ID": 61,
+      "title": "diagnosing bias vs variance",
+      "char_start": 7634,
+      "char_end": 7704
+    },
+    "__bench_doc_stanford__:315": {
+      "chunk_id": "__bench_doc_stanford__:315",
+      "chunk_index": 315,
+      "video_ID": 62,
+      "title": "regularization and bias variance",
+      "char_start": 0,
+      "char_end": 2031
+    },
+    "__bench_doc_stanford__:316": {
+      "chunk_id": "__bench_doc_stanford__:316",
+      "chunk_index": 316,
+      "video_ID": 62,
+      "title": "regularization and bias variance",
+      "char_start": 1816,
+      "char_end": 3947
+    },
+    "__bench_doc_stanford__:317": {
+      "chunk_id": "__bench_doc_stanford__:317",
+      "chunk_index": 317,
+      "video_ID": 62,
+      "title": "regularization and bias variance",
+      "char_start": 3724,
+      "char_end": 5746
+    },
+    "__bench_doc_stanford__:318": {
+      "chunk_id": "__bench_doc_stanford__:318",
+      "chunk_index": 318,
+      "video_ID": 62,
+      "title": "regularization and bias variance",
+      "char_start": 5574,
+      "char_end": 7580
+    },
+    "__bench_doc_stanford__:319": {
+      "chunk_id": "__bench_doc_stanford__:319",
+      "chunk_index": 319,
+      "video_ID": 62,
+      "title": "regularization and bias variance",
+      "char_start": 7379,
+      "char_end": 9463
+    },
+    "__bench_doc_stanford__:320": {
+      "chunk_id": "__bench_doc_stanford__:320",
+      "chunk_index": 320,
+      "video_ID": 62,
+      "title": "regularization and bias variance",
+      "char_start": 9217,
+      "char_end": 9967
+    },
+    "__bench_doc_stanford__:321": {
+      "chunk_id": "__bench_doc_stanford__:321",
+      "chunk_index": 321,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 0,
+      "char_end": 2076
+    },
+    "__bench_doc_stanford__:322": {
+      "chunk_id": "__bench_doc_stanford__:322",
+      "chunk_index": 322,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 1876,
+      "char_end": 4048
+    },
+    "__bench_doc_stanford__:323": {
+      "chunk_id": "__bench_doc_stanford__:323",
+      "chunk_index": 323,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 3829,
+      "char_end": 5929
+    },
+    "__bench_doc_stanford__:324": {
+      "chunk_id": "__bench_doc_stanford__:324",
+      "chunk_index": 324,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 5701,
+      "char_end": 7933
+    },
+    "__bench_doc_stanford__:325": {
+      "chunk_id": "__bench_doc_stanford__:325",
+      "chunk_index": 325,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 7697,
+      "char_end": 9857
+    },
+    "__bench_doc_stanford__:326": {
+      "chunk_id": "__bench_doc_stanford__:326",
+      "chunk_index": 326,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 9646,
+      "char_end": 11621
+    },
+    "__bench_doc_stanford__:327": {
+      "chunk_id": "__bench_doc_stanford__:327",
+      "chunk_index": 327,
+      "video_ID": 63,
+      "title": "learning curves",
+      "char_start": 11593,
+      "char_end": 11621
+    },
+    "__bench_doc_stanford__:328": {
+      "chunk_id": "__bench_doc_stanford__:328",
+      "chunk_index": 328,
+      "video_ID": 64,
+      "title": "deciding what to do next revisited",
+      "char_start": 0,
+      "char_end": 2201
+    },
+    "__bench_doc_stanford__:329": {
+      "chunk_id": "__bench_doc_stanford__:329",
+      "chunk_index": 329,
+      "video_ID": 64,
+      "title": "deciding what to do next revisited",
+      "char_start": 1973,
+      "char_end": 4082
+    },
+    "__bench_doc_stanford__:330": {
+      "chunk_id": "__bench_doc_stanford__:330",
+      "chunk_index": 330,
+      "video_ID": 64,
+      "title": "deciding what to do next revisited",
+      "char_start": 3863,
+      "char_end": 6000
+    },
+    "__bench_doc_stanford__:331": {
+      "chunk_id": "__bench_doc_stanford__:331",
+      "chunk_index": 331,
+      "video_ID": 64,
+      "title": "deciding what to do next revisited",
+      "char_start": 5800,
+      "char_end": 6769
+    },
+    "__bench_doc_stanford__:332": {
+      "chunk_id": "__bench_doc_stanford__:332",
+      "chunk_index": 332,
+      "video_ID": 65,
+      "title": "prioritizing what to work on",
+      "char_start": 0,
+      "char_end": 2121
+    },
+    "__bench_doc_stanford__:333": {
+      "chunk_id": "__bench_doc_stanford__:333",
+      "chunk_index": 333,
+      "video_ID": 65,
+      "title": "prioritizing what to work on",
+      "char_start": 1940,
+      "char_end": 3821
+    },
+    "__bench_doc_stanford__:334": {
+      "chunk_id": "__bench_doc_stanford__:334",
+      "chunk_index": 334,
+      "video_ID": 65,
+      "title": "prioritizing what to work on",
+      "char_start": 3602,
+      "char_end": 5855
+    },
+    "__bench_doc_stanford__:335": {
+      "chunk_id": "__bench_doc_stanford__:335",
+      "chunk_index": 335,
+      "video_ID": 65,
+      "title": "prioritizing what to work on",
+      "char_start": 5638,
+      "char_end": 7851
+    },
+    "__bench_doc_stanford__:336": {
+      "chunk_id": "__bench_doc_stanford__:336",
+      "chunk_index": 336,
+      "video_ID": 65,
+      "title": "prioritizing what to work on",
+      "char_start": 7617,
+      "char_end": 9049
+    },
+    "__bench_doc_stanford__:337": {
+      "chunk_id": "__bench_doc_stanford__:337",
+      "chunk_index": 337,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 0,
+      "char_end": 2276
+    },
+    "__bench_doc_stanford__:338": {
+      "chunk_id": "__bench_doc_stanford__:338",
+      "chunk_index": 338,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 2038,
+      "char_end": 4159
+    },
+    "__bench_doc_stanford__:339": {
+      "chunk_id": "__bench_doc_stanford__:339",
+      "chunk_index": 339,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 3960,
+      "char_end": 6140
+    },
+    "__bench_doc_stanford__:340": {
+      "chunk_id": "__bench_doc_stanford__:340",
+      "chunk_index": 340,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 5903,
+      "char_end": 8180
+    },
+    "__bench_doc_stanford__:341": {
+      "chunk_id": "__bench_doc_stanford__:341",
+      "chunk_index": 341,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 7960,
+      "char_end": 10145
+    },
+    "__bench_doc_stanford__:342": {
+      "chunk_id": "__bench_doc_stanford__:342",
+      "chunk_index": 342,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 9942,
+      "char_end": 12171
+    },
+    "__bench_doc_stanford__:343": {
+      "chunk_id": "__bench_doc_stanford__:343",
+      "chunk_index": 343,
+      "video_ID": 66,
+      "title": "error analysis",
+      "char_start": 11938,
+      "char_end": 12656
+    },
+    "__bench_doc_stanford__:344": {
+      "chunk_id": "__bench_doc_stanford__:344",
+      "chunk_index": 344,
+      "video_ID": 67,
+      "title": "error metrics for skewed classes",
+      "char_start": 0,
+      "char_end": 2211
+    },
+    "__bench_doc_stanford__:345": {
+      "chunk_id": "__bench_doc_stanford__:345",
+      "chunk_index": 345,
+      "video_ID": 67,
+      "title": "error metrics for skewed classes",
+      "char_start": 2013,
+      "char_end": 4118
+    },
+    "__bench_doc_stanford__:346": {
+      "chunk_id": "__bench_doc_stanford__:346",
+      "chunk_index": 346,
+      "video_ID": 67,
+      "title": "error metrics for skewed classes",
+      "char_start": 3880,
+      "char_end": 6084
+    },
+    "__bench_doc_stanford__:347": {
+      "chunk_id": "__bench_doc_stanford__:347",
+      "chunk_index": 347,
+      "video_ID": 67,
+      "title": "error metrics for skewed classes",
+      "char_start": 5880,
+      "char_end": 8039
+    },
+    "__bench_doc_stanford__:348": {
+      "chunk_id": "__bench_doc_stanford__:348",
+      "chunk_index": 348,
+      "video_ID": 67,
+      "title": "error metrics for skewed classes",
+      "char_start": 7798,
+      "char_end": 9958
+    },
+    "__bench_doc_stanford__:349": {
+      "chunk_id": "__bench_doc_stanford__:349",
+      "chunk_index": 349,
+      "video_ID": 67,
+      "title": "error metrics for skewed classes",
+      "char_start": 9708,
+      "char_end": 10105
+    },
+    "__bench_doc_stanford__:350": {
+      "chunk_id": "__bench_doc_stanford__:350",
+      "chunk_index": 350,
+      "video_ID": 68,
+      "title": "data for machine learning",
+      "char_start": 0,
+      "char_end": 2299
+    },
+    "__bench_doc_stanford__:351": {
+      "chunk_id": "__bench_doc_stanford__:351",
+      "chunk_index": 351,
+      "video_ID": 68,
+      "title": "data for machine learning",
+      "char_start": 2044,
+      "char_end": 4386
+    },
+    "__bench_doc_stanford__:352": {
+      "chunk_id": "__bench_doc_stanford__:352",
+      "chunk_index": 352,
+      "video_ID": 68,
+      "title": "data for machine learning",
+      "char_start": 4170,
+      "char_end": 6361
+    },
+    "__bench_doc_stanford__:353": {
+      "chunk_id": "__bench_doc_stanford__:353",
+      "chunk_index": 353,
+      "video_ID": 68,
+      "title": "data for machine learning",
+      "char_start": 6132,
+      "char_end": 8397
+    },
+    "__bench_doc_stanford__:354": {
+      "chunk_id": "__bench_doc_stanford__:354",
+      "chunk_index": 354,
+      "video_ID": 68,
+      "title": "data for machine learning",
+      "char_start": 8168,
+      "char_end": 10432
+    },
+    "__bench_doc_stanford__:355": {
+      "chunk_id": "__bench_doc_stanford__:355",
+      "chunk_index": 355,
+      "video_ID": 68,
+      "title": "data for machine learning",
+      "char_start": 10207,
+      "char_end": 10685
+    },
+    "__bench_doc_stanford__:356": {
+      "chunk_id": "__bench_doc_stanford__:356",
+      "chunk_index": 356,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 0,
+      "char_end": 2202
+    },
+    "__bench_doc_stanford__:357": {
+      "chunk_id": "__bench_doc_stanford__:357",
+      "chunk_index": 357,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 2012,
+      "char_end": 4080
+    },
+    "__bench_doc_stanford__:358": {
+      "chunk_id": "__bench_doc_stanford__:358",
+      "chunk_index": 358,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 3892,
+      "char_end": 5907
+    },
+    "__bench_doc_stanford__:359": {
+      "chunk_id": "__bench_doc_stanford__:359",
+      "chunk_index": 359,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 5699,
+      "char_end": 7748
+    },
+    "__bench_doc_stanford__:360": {
+      "chunk_id": "__bench_doc_stanford__:360",
+      "chunk_index": 360,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 7561,
+      "char_end": 9632
+    },
+    "__bench_doc_stanford__:361": {
+      "chunk_id": "__bench_doc_stanford__:361",
+      "chunk_index": 361,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 9428,
+      "char_end": 11567
+    },
+    "__bench_doc_stanford__:362": {
+      "chunk_id": "__bench_doc_stanford__:362",
+      "chunk_index": 362,
+      "video_ID": 69,
+      "title": "optimization objective",
+      "char_start": 11345,
+      "char_end": 13028
+    },
+    "__bench_doc_stanford__:363": {
+      "chunk_id": "__bench_doc_stanford__:363",
+      "chunk_index": 363,
+      "video_ID": 70,
+      "title": "large margin intuition",
+      "char_start": 0,
+      "char_end": 2092
+    },
+    "__bench_doc_stanford__:364": {
+      "chunk_id": "__bench_doc_stanford__:364",
+      "chunk_index": 364,
+      "video_ID": 70,
+      "title": "large margin intuition",
+      "char_start": 1858,
+      "char_end": 3942
+    },
+    "__bench_doc_stanford__:365": {
+      "chunk_id": "__bench_doc_stanford__:365",
+      "chunk_index": 365,
+      "video_ID": 70,
+      "title": "large margin intuition",
+      "char_start": 3761,
+      "char_end": 5984
+    },
+    "__bench_doc_stanford__:366": {
+      "chunk_id": "__bench_doc_stanford__:366",
+      "chunk_index": 366,
+      "video_ID": 70,
+      "title": "large margin intuition",
+      "char_start": 5748,
+      "char_end": 7963
+    },
+    "__bench_doc_stanford__:367": {
+      "chunk_id": "__bench_doc_stanford__:367",
+      "chunk_index": 367,
+      "video_ID": 70,
+      "title": "large margin intuition",
+      "char_start": 7755,
+      "char_end": 9878
+    },
+    "__bench_doc_stanford__:368": {
+      "chunk_id": "__bench_doc_stanford__:368",
+      "chunk_index": 368,
+      "video_ID": 70,
+      "title": "large margin intuition",
+      "char_start": 9743,
+      "char_end": 9878
+    },
+    "__bench_doc_stanford__:369": {
+      "chunk_id": "__bench_doc_stanford__:369",
+      "chunk_index": 369,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 0,
+      "char_end": 1894
+    },
+    "__bench_doc_stanford__:370": {
+      "chunk_id": "__bench_doc_stanford__:370",
+      "chunk_index": 370,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 1724,
+      "char_end": 3613
+    },
+    "__bench_doc_stanford__:371": {
+      "chunk_id": "__bench_doc_stanford__:371",
+      "chunk_index": 371,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 3399,
+      "char_end": 5447
+    },
+    "__bench_doc_stanford__:372": {
+      "chunk_id": "__bench_doc_stanford__:372",
+      "chunk_index": 372,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 5286,
+      "char_end": 7146
+    },
+    "__bench_doc_stanford__:373": {
+      "chunk_id": "__bench_doc_stanford__:373",
+      "chunk_index": 373,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 6945,
+      "char_end": 8840
+    },
+    "__bench_doc_stanford__:374": {
+      "chunk_id": "__bench_doc_stanford__:374",
+      "chunk_index": 374,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 8658,
+      "char_end": 10635
+    },
+    "__bench_doc_stanford__:375": {
+      "chunk_id": "__bench_doc_stanford__:375",
+      "chunk_index": 375,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 10462,
+      "char_end": 12428
+    },
+    "__bench_doc_stanford__:376": {
+      "chunk_id": "__bench_doc_stanford__:376",
+      "chunk_index": 376,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 12216,
+      "char_end": 14233
+    },
+    "__bench_doc_stanford__:377": {
+      "chunk_id": "__bench_doc_stanford__:377",
+      "chunk_index": 377,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 14015,
+      "char_end": 16165
+    },
+    "__bench_doc_stanford__:378": {
+      "chunk_id": "__bench_doc_stanford__:378",
+      "chunk_index": 378,
+      "video_ID": 71,
+      "title": "mathematics behind large margin classification",
+      "char_start": 15923,
+      "char_end": 16241
+    },
+    "__bench_doc_stanford__:379": {
+      "chunk_id": "__bench_doc_stanford__:379",
+      "chunk_index": 379,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 0,
+      "char_end": 1961
+    },
+    "__bench_doc_stanford__:380": {
+      "chunk_id": "__bench_doc_stanford__:380",
+      "chunk_index": 380,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 1735,
+      "char_end": 3667
+    },
+    "__bench_doc_stanford__:381": {
+      "chunk_id": "__bench_doc_stanford__:381",
+      "chunk_index": 381,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 3461,
+      "char_end": 5483
+    },
+    "__bench_doc_stanford__:382": {
+      "chunk_id": "__bench_doc_stanford__:382",
+      "chunk_index": 382,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 5295,
+      "char_end": 7167
+    },
+    "__bench_doc_stanford__:383": {
+      "chunk_id": "__bench_doc_stanford__:383",
+      "chunk_index": 383,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 7009,
+      "char_end": 8909
+    },
+    "__bench_doc_stanford__:384": {
+      "chunk_id": "__bench_doc_stanford__:384",
+      "chunk_index": 384,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 8714,
+      "char_end": 10597
+    },
+    "__bench_doc_stanford__:385": {
+      "chunk_id": "__bench_doc_stanford__:385",
+      "chunk_index": 385,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 10415,
+      "char_end": 12340
+    },
+    "__bench_doc_stanford__:386": {
+      "chunk_id": "__bench_doc_stanford__:386",
+      "chunk_index": 386,
+      "video_ID": 72,
+      "title": "kernels i",
+      "char_start": 12132,
+      "char_end": 13065
+    },
+    "__bench_doc_stanford__:387": {
+      "chunk_id": "__bench_doc_stanford__:387",
+      "chunk_index": 387,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 0,
+      "char_end": 2065
+    },
+    "__bench_doc_stanford__:388": {
+      "chunk_id": "__bench_doc_stanford__:388",
+      "chunk_index": 388,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 1869,
+      "char_end": 3740
+    },
+    "__bench_doc_stanford__:389": {
+      "chunk_id": "__bench_doc_stanford__:389",
+      "chunk_index": 389,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 3556,
+      "char_end": 5394
+    },
+    "__bench_doc_stanford__:390": {
+      "chunk_id": "__bench_doc_stanford__:390",
+      "chunk_index": 390,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 5241,
+      "char_end": 7240
+    },
+    "__bench_doc_stanford__:391": {
+      "chunk_id": "__bench_doc_stanford__:391",
+      "chunk_index": 391,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 7024,
+      "char_end": 9149
+    },
+    "__bench_doc_stanford__:392": {
+      "chunk_id": "__bench_doc_stanford__:392",
+      "chunk_index": 392,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 8955,
+      "char_end": 11176
+    },
+    "__bench_doc_stanford__:393": {
+      "chunk_id": "__bench_doc_stanford__:393",
+      "chunk_index": 393,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 10957,
+      "char_end": 13068
+    },
+    "__bench_doc_stanford__:394": {
+      "chunk_id": "__bench_doc_stanford__:394",
+      "chunk_index": 394,
+      "video_ID": 73,
+      "title": "kernels ii",
+      "char_start": 12883,
+      "char_end": 14352
+    },
+    "__bench_doc_stanford__:395": {
+      "chunk_id": "__bench_doc_stanford__:395",
+      "chunk_index": 395,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 0,
+      "char_end": 2138
+    },
+    "__bench_doc_stanford__:396": {
+      "chunk_id": "__bench_doc_stanford__:396",
+      "chunk_index": 396,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 1974,
+      "char_end": 3948
+    },
+    "__bench_doc_stanford__:397": {
+      "chunk_id": "__bench_doc_stanford__:397",
+      "chunk_index": 397,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 3788,
+      "char_end": 5785
+    },
+    "__bench_doc_stanford__:398": {
+      "chunk_id": "__bench_doc_stanford__:398",
+      "chunk_index": 398,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 5586,
+      "char_end": 7507
+    },
+    "__bench_doc_stanford__:399": {
+      "chunk_id": "__bench_doc_stanford__:399",
+      "chunk_index": 399,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 7320,
+      "char_end": 9429
+    },
+    "__bench_doc_stanford__:400": {
+      "chunk_id": "__bench_doc_stanford__:400",
+      "chunk_index": 400,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 9217,
+      "char_end": 11237
+    },
+    "__bench_doc_stanford__:401": {
+      "chunk_id": "__bench_doc_stanford__:401",
+      "chunk_index": 401,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 11030,
+      "char_end": 13139
+    },
+    "__bench_doc_stanford__:402": {
+      "chunk_id": "__bench_doc_stanford__:402",
+      "chunk_index": 402,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 12947,
+      "char_end": 15133
+    },
+    "__bench_doc_stanford__:403": {
+      "chunk_id": "__bench_doc_stanford__:403",
+      "chunk_index": 403,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 14918,
+      "char_end": 16937
+    },
+    "__bench_doc_stanford__:404": {
+      "chunk_id": "__bench_doc_stanford__:404",
+      "chunk_index": 404,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 16719,
+      "char_end": 18881
+    },
+    "__bench_doc_stanford__:405": {
+      "chunk_id": "__bench_doc_stanford__:405",
+      "chunk_index": 405,
+      "video_ID": 74,
+      "title": "using an svm",
+      "char_start": 18682,
+      "char_end": 20550
+    },
+    "__bench_doc_stanford__:406": {
+      "chunk_id": "__bench_doc_stanford__:406",
+      "chunk_index": 406,
+      "video_ID": 75,
+      "title": "unsupervised learning introduction",
+      "char_start": 0,
+      "char_end": 2115
+    },
+    "__bench_doc_stanford__:407": {
+      "chunk_id": "__bench_doc_stanford__:407",
+      "chunk_index": 407,
+      "video_ID": 75,
+      "title": "unsupervised learning introduction",
+      "char_start": 1853,
+      "char_end": 3306
+    },
+    "__bench_doc_stanford__:408": {
+      "chunk_id": "__bench_doc_stanford__:408",
+      "chunk_index": 408,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 0,
+      "char_end": 2085
+    },
+    "__bench_doc_stanford__:409": {
+      "chunk_id": "__bench_doc_stanford__:409",
+      "chunk_index": 409,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 1867,
+      "char_end": 3907
+    },
+    "__bench_doc_stanford__:410": {
+      "chunk_id": "__bench_doc_stanford__:410",
+      "chunk_index": 410,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 3711,
+      "char_end": 5725
+    },
+    "__bench_doc_stanford__:411": {
+      "chunk_id": "__bench_doc_stanford__:411",
+      "chunk_index": 411,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 5520,
+      "char_end": 7540
+    },
+    "__bench_doc_stanford__:412": {
+      "chunk_id": "__bench_doc_stanford__:412",
+      "chunk_index": 412,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 7352,
+      "char_end": 9304
+    },
+    "__bench_doc_stanford__:413": {
+      "chunk_id": "__bench_doc_stanford__:413",
+      "chunk_index": 413,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 9091,
+      "char_end": 11142
+    },
+    "__bench_doc_stanford__:414": {
+      "chunk_id": "__bench_doc_stanford__:414",
+      "chunk_index": 414,
+      "video_ID": 76,
+      "title": "k means algorithm",
+      "char_start": 10929,
+      "char_end": 11963
+    },
+    "__bench_doc_stanford__:415": {
+      "chunk_id": "__bench_doc_stanford__:415",
+      "chunk_index": 415,
+      "video_ID": 77,
+      "title": "optimization objective",
+      "char_start": 0,
+      "char_end": 2071
+    },
+    "__bench_doc_stanford__:416": {
+      "chunk_id": "__bench_doc_stanford__:416",
+      "chunk_index": 416,
+      "video_ID": 77,
+      "title": "optimization objective",
+      "char_start": 1860,
+      "char_end": 3879
+    },
+    "__bench_doc_stanford__:417": {
+      "chunk_id": "__bench_doc_stanford__:417",
+      "chunk_index": 417,
+      "video_ID": 77,
+      "title": "optimization objective",
+      "char_start": 3682,
+      "char_end": 5654
+    },
+    "__bench_doc_stanford__:418": {
+      "chunk_id": "__bench_doc_stanford__:418",
+      "chunk_index": 418,
+      "video_ID": 77,
+      "title": "optimization objective",
+      "char_start": 5470,
+      "char_end": 6187
+    },
+    "__bench_doc_stanford__:419": {
+      "chunk_id": "__bench_doc_stanford__:419",
+      "chunk_index": 419,
+      "video_ID": 78,
+      "title": "random initialization",
+      "char_start": 0,
+      "char_end": 1991
+    },
+    "__bench_doc_stanford__:420": {
+      "chunk_id": "__bench_doc_stanford__:420",
+      "chunk_index": 420,
+      "video_ID": 78,
+      "title": "random initialization",
+      "char_start": 1789,
+      "char_end": 3875
+    },
+    "__bench_doc_stanford__:421": {
+      "chunk_id": "__bench_doc_stanford__:421",
+      "chunk_index": 421,
+      "video_ID": 78,
+      "title": "random initialization",
+      "char_start": 3649,
+      "char_end": 5680
+    },
+    "__bench_doc_stanford__:422": {
+      "chunk_id": "__bench_doc_stanford__:422",
+      "chunk_index": 422,
+      "video_ID": 78,
+      "title": "random initialization",
+      "char_start": 5489,
+      "char_end": 7672
+    },
+    "__bench_doc_stanford__:423": {
+      "chunk_id": "__bench_doc_stanford__:423",
+      "chunk_index": 423,
+      "video_ID": 78,
+      "title": "random initialization",
+      "char_start": 7444,
+      "char_end": 7753
+    },
+    "__bench_doc_stanford__:424": {
+      "chunk_id": "__bench_doc_stanford__:424",
+      "chunk_index": 424,
+      "video_ID": 79,
+      "title": "choosing the number of clusters",
+      "char_start": 0,
+      "char_end": 2157
+    },
+    "__bench_doc_stanford__:425": {
+      "chunk_id": "__bench_doc_stanford__:425",
+      "chunk_index": 425,
+      "video_ID": 79,
+      "title": "choosing the number of clusters",
+      "char_start": 1940,
+      "char_end": 3897
+    },
+    "__bench_doc_stanford__:426": {
+      "chunk_id": "__bench_doc_stanford__:426",
+      "chunk_index": 426,
+      "video_ID": 79,
+      "title": "choosing the number of clusters",
+      "char_start": 3691,
+      "char_end": 5723
+    },
+    "__bench_doc_stanford__:427": {
+      "chunk_id": "__bench_doc_stanford__:427",
+      "chunk_index": 427,
+      "video_ID": 79,
+      "title": "choosing the number of clusters",
+      "char_start": 5551,
+      "char_end": 7495
+    },
+    "__bench_doc_stanford__:428": {
+      "chunk_id": "__bench_doc_stanford__:428",
+      "chunk_index": 428,
+      "video_ID": 79,
+      "title": "choosing the number of clusters",
+      "char_start": 7292,
+      "char_end": 8300
+    },
+    "__bench_doc_stanford__:429": {
+      "chunk_id": "__bench_doc_stanford__:429",
+      "chunk_index": 429,
+      "video_ID": 80,
+      "title": "motivation i data compression",
+      "char_start": 0,
+      "char_end": 2222
+    },
+    "__bench_doc_stanford__:430": {
+      "chunk_id": "__bench_doc_stanford__:430",
+      "chunk_index": 430,
+      "video_ID": 80,
+      "title": "motivation i data compression",
+      "char_start": 2035,
+      "char_end": 4065
+    },
+    "__bench_doc_stanford__:431": {
+      "chunk_id": "__bench_doc_stanford__:431",
+      "chunk_index": 431,
+      "video_ID": 80,
+      "title": "motivation i data compression",
+      "char_start": 3871,
+      "char_end": 5993
+    },
+    "__bench_doc_stanford__:432": {
+      "chunk_id": "__bench_doc_stanford__:432",
+      "chunk_index": 432,
+      "video_ID": 80,
+      "title": "motivation i data compression",
+      "char_start": 5782,
+      "char_end": 7600
+    },
+    "__bench_doc_stanford__:433": {
+      "chunk_id": "__bench_doc_stanford__:433",
+      "chunk_index": 433,
+      "video_ID": 80,
+      "title": "motivation i data compression",
+      "char_start": 7439,
+      "char_end": 9151
+    },
+    "__bench_doc_stanford__:434": {
+      "chunk_id": "__bench_doc_stanford__:434",
+      "chunk_index": 434,
+      "video_ID": 80,
+      "title": "motivation i data compression",
+      "char_start": 9062,
+      "char_end": 9151
+    },
+    "__bench_doc_stanford__:435": {
+      "chunk_id": "__bench_doc_stanford__:435",
+      "chunk_index": 435,
+      "video_ID": 81,
+      "title": "motivation ii visualization",
+      "char_start": 0,
+      "char_end": 2063
+    },
+    "__bench_doc_stanford__:436": {
+      "chunk_id": "__bench_doc_stanford__:436",
+      "chunk_index": 436,
+      "video_ID": 81,
+      "title": "motivation ii visualization",
+      "char_start": 1877,
+      "char_end": 3977
+    },
+    "__bench_doc_stanford__:437": {
+      "chunk_id": "__bench_doc_stanford__:437",
+      "chunk_index": 437,
+      "video_ID": 81,
+      "title": "motivation ii visualization",
+      "char_start": 3746,
+      "char_end": 4609
+    },
+    "__bench_doc_stanford__:438": {
+      "chunk_id": "__bench_doc_stanford__:438",
+      "chunk_index": 438,
+      "video_ID": 82,
+      "title": "principal component analysis problem formulation",
+      "char_start": 0,
+      "char_end": 2052
+    },
+    "__bench_doc_stanford__:439": {
+      "chunk_id": "__bench_doc_stanford__:439",
+      "chunk_index": 439,
+      "video_ID": 82,
+      "title": "principal component analysis problem formulation",
+      "char_start": 1851,
+      "char_end": 3799
+    },
+    "__bench_doc_stanford__:440": {
+      "chunk_id": "__bench_doc_stanford__:440",
+      "chunk_index": 440,
+      "video_ID": 82,
+      "title": "principal component analysis problem formulation",
+      "char_start": 3599,
+      "char_end": 5540
+    },
+    "__bench_doc_stanford__:441": {
+      "chunk_id": "__bench_doc_stanford__:441",
+      "chunk_index": 441,
+      "video_ID": 82,
+      "title": "principal component analysis problem formulation",
+      "char_start": 5337,
+      "char_end": 7450
+    },
+    "__bench_doc_stanford__:442": {
+      "chunk_id": "__bench_doc_stanford__:442",
+      "chunk_index": 442,
+      "video_ID": 82,
+      "title": "principal component analysis problem formulation",
+      "char_start": 7272,
+      "char_end": 8463
+    },
+    "__bench_doc_stanford__:443": {
+      "chunk_id": "__bench_doc_stanford__:443",
+      "chunk_index": 443,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 0,
+      "char_end": 2039
+    },
+    "__bench_doc_stanford__:444": {
+      "chunk_id": "__bench_doc_stanford__:444",
+      "chunk_index": 444,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 1857,
+      "char_end": 3700
+    },
+    "__bench_doc_stanford__:445": {
+      "chunk_id": "__bench_doc_stanford__:445",
+      "chunk_index": 445,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 3508,
+      "char_end": 5477
+    },
+    "__bench_doc_stanford__:446": {
+      "chunk_id": "__bench_doc_stanford__:446",
+      "chunk_index": 446,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 5254,
+      "char_end": 7277
+    },
+    "__bench_doc_stanford__:447": {
+      "chunk_id": "__bench_doc_stanford__:447",
+      "chunk_index": 447,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 7123,
+      "char_end": 8831
+    },
+    "__bench_doc_stanford__:448": {
+      "chunk_id": "__bench_doc_stanford__:448",
+      "chunk_index": 448,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 8676,
+      "char_end": 10577
+    },
+    "__bench_doc_stanford__:449": {
+      "chunk_id": "__bench_doc_stanford__:449",
+      "chunk_index": 449,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 10377,
+      "char_end": 12414
+    },
+    "__bench_doc_stanford__:450": {
+      "chunk_id": "__bench_doc_stanford__:450",
+      "chunk_index": 450,
+      "video_ID": 83,
+      "title": "principal component analysis algorithm",
+      "char_start": 12212,
+      "char_end": 12700
+    },
+    "__bench_doc_stanford__:451": {
+      "chunk_id": "__bench_doc_stanford__:451",
+      "chunk_index": 451,
+      "video_ID": 84,
+      "title": "reconstruction from compressed representation",
+      "char_start": 0,
+      "char_end": 2029
+    },
+    "__bench_doc_stanford__:452": {
+      "chunk_id": "__bench_doc_stanford__:452",
+      "chunk_index": 452,
+      "video_ID": 84,
+      "title": "reconstruction from compressed representation",
+      "char_start": 1820,
+      "char_end": 3371
+    },
+    "__bench_doc_stanford__:453": {
+      "chunk_id": "__bench_doc_stanford__:453",
+      "chunk_index": 453,
+      "video_ID": 85,
+      "title": "choosing the number of principal components",
+      "char_start": 0,
+      "char_end": 2112
+    },
+    "__bench_doc_stanford__:454": {
+      "chunk_id": "__bench_doc_stanford__:454",
+      "chunk_index": 454,
+      "video_ID": 85,
+      "title": "choosing the number of principal components",
+      "char_start": 1890,
+      "char_end": 3935
+    },
+    "__bench_doc_stanford__:455": {
+      "chunk_id": "__bench_doc_stanford__:455",
+      "chunk_index": 455,
+      "video_ID": 85,
+      "title": "choosing the number of principal components",
+      "char_start": 3726,
+      "char_end": 5578
+    },
+    "__bench_doc_stanford__:456": {
+      "chunk_id": "__bench_doc_stanford__:456",
+      "chunk_index": 456,
+      "video_ID": 85,
+      "title": "choosing the number of principal components",
+      "char_start": 5396,
+      "char_end": 7260
+    },
+    "__bench_doc_stanford__:457": {
+      "chunk_id": "__bench_doc_stanford__:457",
+      "chunk_index": 457,
+      "video_ID": 85,
+      "title": "choosing the number of principal components",
+      "char_start": 7052,
+      "char_end": 9208
+    },
+    "__bench_doc_stanford__:458": {
+      "chunk_id": "__bench_doc_stanford__:458",
+      "chunk_index": 458,
+      "video_ID": 85,
+      "title": "choosing the number of principal components",
+      "char_start": 8977,
+      "char_end": 9552
+    },
+    "__bench_doc_stanford__:459": {
+      "chunk_id": "__bench_doc_stanford__:459",
+      "chunk_index": 459,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 0,
+      "char_end": 2083
+    },
+    "__bench_doc_stanford__:460": {
+      "chunk_id": "__bench_doc_stanford__:460",
+      "chunk_index": 460,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 1867,
+      "char_end": 3858
+    },
+    "__bench_doc_stanford__:461": {
+      "chunk_id": "__bench_doc_stanford__:461",
+      "chunk_index": 461,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 3652,
+      "char_end": 5801
+    },
+    "__bench_doc_stanford__:462": {
+      "chunk_id": "__bench_doc_stanford__:462",
+      "chunk_index": 462,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 5581,
+      "char_end": 7663
+    },
+    "__bench_doc_stanford__:463": {
+      "chunk_id": "__bench_doc_stanford__:463",
+      "chunk_index": 463,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 7462,
+      "char_end": 9572
+    },
+    "__bench_doc_stanford__:464": {
+      "chunk_id": "__bench_doc_stanford__:464",
+      "chunk_index": 464,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 9372,
+      "char_end": 11490
+    },
+    "__bench_doc_stanford__:465": {
+      "chunk_id": "__bench_doc_stanford__:465",
+      "chunk_index": 465,
+      "video_ID": 86,
+      "title": "advice for applying pca",
+      "char_start": 11308,
+      "char_end": 12163
+    },
+    "__bench_doc_stanford__:466": {
+      "chunk_id": "__bench_doc_stanford__:466",
+      "chunk_index": 466,
+      "video_ID": 87,
+      "title": "problem motivation",
+      "char_start": 0,
+      "char_end": 2004
+    },
+    "__bench_doc_stanford__:467": {
+      "chunk_id": "__bench_doc_stanford__:467",
+      "chunk_index": 467,
+      "video_ID": 87,
+      "title": "problem motivation",
+      "char_start": 1826,
+      "char_end": 3762
+    },
+    "__bench_doc_stanford__:468": {
+      "chunk_id": "__bench_doc_stanford__:468",
+      "chunk_index": 468,
+      "video_ID": 87,
+      "title": "problem motivation",
+      "char_start": 3569,
+      "char_end": 5812
+    },
+    "__bench_doc_stanford__:469": {
+      "chunk_id": "__bench_doc_stanford__:469",
+      "chunk_index": 469,
+      "video_ID": 87,
+      "title": "problem motivation",
+      "char_start": 5559,
+      "char_end": 7427
+    },
+    "__bench_doc_stanford__:470": {
+      "chunk_id": "__bench_doc_stanford__:470",
+      "chunk_index": 470,
+      "video_ID": 88,
+      "title": "gaussian distribution",
+      "char_start": 0,
+      "char_end": 2020
+    },
+    "__bench_doc_stanford__:471": {
+      "chunk_id": "__bench_doc_stanford__:471",
+      "chunk_index": 471,
+      "video_ID": 88,
+      "title": "gaussian distribution",
+      "char_start": 1812,
+      "char_end": 3623
+    },
+    "__bench_doc_stanford__:472": {
+      "chunk_id": "__bench_doc_stanford__:472",
+      "chunk_index": 472,
+      "video_ID": 88,
+      "title": "gaussian distribution",
+      "char_start": 3428,
+      "char_end": 5425
+    },
+    "__bench_doc_stanford__:473": {
+      "chunk_id": "__bench_doc_stanford__:473",
+      "chunk_index": 473,
+      "video_ID": 88,
+      "title": "gaussian distribution",
+      "char_start": 5235,
+      "char_end": 7293
+    },
+    "__bench_doc_stanford__:474": {
+      "chunk_id": "__bench_doc_stanford__:474",
+      "chunk_index": 474,
+      "video_ID": 88,
+      "title": "gaussian distribution",
+      "char_start": 7119,
+      "char_end": 9232
+    },
+    "__bench_doc_stanford__:475": {
+      "chunk_id": "__bench_doc_stanford__:475",
+      "chunk_index": 475,
+      "video_ID": 88,
+      "title": "gaussian distribution",
+      "char_start": 9017,
+      "char_end": 9498
+    },
+    "__bench_doc_stanford__:476": {
+      "chunk_id": "__bench_doc_stanford__:476",
+      "chunk_index": 476,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 0,
+      "char_end": 1902
+    },
+    "__bench_doc_stanford__:477": {
+      "chunk_id": "__bench_doc_stanford__:477",
+      "chunk_index": 477,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 1714,
+      "char_end": 3785
+    },
+    "__bench_doc_stanford__:478": {
+      "chunk_id": "__bench_doc_stanford__:478",
+      "chunk_index": 478,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 3583,
+      "char_end": 5547
+    },
+    "__bench_doc_stanford__:479": {
+      "chunk_id": "__bench_doc_stanford__:479",
+      "chunk_index": 479,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 5386,
+      "char_end": 7303
+    },
+    "__bench_doc_stanford__:480": {
+      "chunk_id": "__bench_doc_stanford__:480",
+      "chunk_index": 480,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 7117,
+      "char_end": 8916
+    },
+    "__bench_doc_stanford__:481": {
+      "chunk_id": "__bench_doc_stanford__:481",
+      "chunk_index": 481,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 8720,
+      "char_end": 10589
+    },
+    "__bench_doc_stanford__:482": {
+      "chunk_id": "__bench_doc_stanford__:482",
+      "chunk_index": 482,
+      "video_ID": 89,
+      "title": "algorithm",
+      "char_start": 10475,
+      "char_end": 10589
+    },
+    "__bench_doc_stanford__:483": {
+      "chunk_id": "__bench_doc_stanford__:483",
+      "chunk_index": 483,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 0,
+      "char_end": 2120
+    },
+    "__bench_doc_stanford__:484": {
+      "chunk_id": "__bench_doc_stanford__:484",
+      "chunk_index": 484,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 1932,
+      "char_end": 3917
+    },
+    "__bench_doc_stanford__:485": {
+      "chunk_id": "__bench_doc_stanford__:485",
+      "chunk_index": 485,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 3721,
+      "char_end": 5630
+    },
+    "__bench_doc_stanford__:486": {
+      "chunk_id": "__bench_doc_stanford__:486",
+      "chunk_index": 486,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 5416,
+      "char_end": 7474
+    },
+    "__bench_doc_stanford__:487": {
+      "chunk_id": "__bench_doc_stanford__:487",
+      "chunk_index": 487,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 7293,
+      "char_end": 9212
+    },
+    "__bench_doc_stanford__:488": {
+      "chunk_id": "__bench_doc_stanford__:488",
+      "chunk_index": 488,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 9023,
+      "char_end": 11096
+    },
+    "__bench_doc_stanford__:489": {
+      "chunk_id": "__bench_doc_stanford__:489",
+      "chunk_index": 489,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 10885,
+      "char_end": 12843
+    },
+    "__bench_doc_stanford__:490": {
+      "chunk_id": "__bench_doc_stanford__:490",
+      "chunk_index": 490,
+      "video_ID": 90,
+      "title": "developing and evaluating an anomaly detection system",
+      "char_start": 12764,
+      "char_end": 12843
+    },
+    "__bench_doc_stanford__:491": {
+      "chunk_id": "__bench_doc_stanford__:491",
+      "chunk_index": 491,
+      "video_ID": 91,
+      "title": "anomaly detection vs supervised learning",
+      "char_start": 0,
+      "char_end": 2114
+    },
+    "__bench_doc_stanford__:492": {
+      "chunk_id": "__bench_doc_stanford__:492",
+      "chunk_index": 492,
+      "video_ID": 91,
+      "title": "anomaly detection vs supervised learning",
+      "char_start": 1913,
+      "char_end": 4101
+    },
+    "__bench_doc_stanford__:493": {
+      "chunk_id": "__bench_doc_stanford__:493",
+      "chunk_index": 493,
+      "video_ID": 91,
+      "title": "anomaly detection vs supervised learning",
+      "char_start": 3883,
+      "char_end": 6112
+    },
+    "__bench_doc_stanford__:494": {
+      "chunk_id": "__bench_doc_stanford__:494",
+      "chunk_index": 494,
+      "video_ID": 91,
+      "title": "anomaly detection vs supervised learning",
+      "char_start": 5883,
+      "char_end": 7421
+    },
+    "__bench_doc_stanford__:495": {
+      "chunk_id": "__bench_doc_stanford__:495",
+      "chunk_index": 495,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 0,
+      "char_end": 1942
+    },
+    "__bench_doc_stanford__:496": {
+      "chunk_id": "__bench_doc_stanford__:496",
+      "chunk_index": 496,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 1731,
+      "char_end": 3722
+    },
+    "__bench_doc_stanford__:497": {
+      "chunk_id": "__bench_doc_stanford__:497",
+      "chunk_index": 497,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 3526,
+      "char_end": 5380
+    },
+    "__bench_doc_stanford__:498": {
+      "chunk_id": "__bench_doc_stanford__:498",
+      "chunk_index": 498,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 5157,
+      "char_end": 7200
+    },
+    "__bench_doc_stanford__:499": {
+      "chunk_id": "__bench_doc_stanford__:499",
+      "chunk_index": 499,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 6969,
+      "char_end": 9086
+    },
+    "__bench_doc_stanford__:500": {
+      "chunk_id": "__bench_doc_stanford__:500",
+      "chunk_index": 500,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 8868,
+      "char_end": 10912
+    },
+    "__bench_doc_stanford__:501": {
+      "chunk_id": "__bench_doc_stanford__:501",
+      "chunk_index": 501,
+      "video_ID": 92,
+      "title": "choosing what features to use",
+      "char_start": 10691,
+      "char_end": 11620
+    },
+    "__bench_doc_stanford__:502": {
+      "chunk_id": "__bench_doc_stanford__:502",
+      "chunk_index": 502,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 0,
+      "char_end": 1864
+    },
+    "__bench_doc_stanford__:503": {
+      "chunk_id": "__bench_doc_stanford__:503",
+      "chunk_index": 503,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 1661,
+      "char_end": 3628
+    },
+    "__bench_doc_stanford__:504": {
+      "chunk_id": "__bench_doc_stanford__:504",
+      "chunk_index": 504,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 3415,
+      "char_end": 5398
+    },
+    "__bench_doc_stanford__:505": {
+      "chunk_id": "__bench_doc_stanford__:505",
+      "chunk_index": 505,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 5221,
+      "char_end": 7168
+    },
+    "__bench_doc_stanford__:506": {
+      "chunk_id": "__bench_doc_stanford__:506",
+      "chunk_index": 506,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 6989,
+      "char_end": 8894
+    },
+    "__bench_doc_stanford__:507": {
+      "chunk_id": "__bench_doc_stanford__:507",
+      "chunk_index": 507,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 8698,
+      "char_end": 10731
+    },
+    "__bench_doc_stanford__:508": {
+      "chunk_id": "__bench_doc_stanford__:508",
+      "chunk_index": 508,
+      "video_ID": 93,
+      "title": "multivariate gaussian distribution",
+      "char_start": 10542,
+      "char_end": 12252
+    },
+    "__bench_doc_stanford__:509": {
+      "chunk_id": "__bench_doc_stanford__:509",
+      "chunk_index": 509,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 0,
+      "char_end": 2034
+    },
+    "__bench_doc_stanford__:510": {
+      "chunk_id": "__bench_doc_stanford__:510",
+      "chunk_index": 510,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 1823,
+      "char_end": 3854
+    },
+    "__bench_doc_stanford__:511": {
+      "chunk_id": "__bench_doc_stanford__:511",
+      "chunk_index": 511,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 3637,
+      "char_end": 5548
+    },
+    "__bench_doc_stanford__:512": {
+      "chunk_id": "__bench_doc_stanford__:512",
+      "chunk_index": 512,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 5331,
+      "char_end": 7612
+    },
+    "__bench_doc_stanford__:513": {
+      "chunk_id": "__bench_doc_stanford__:513",
+      "chunk_index": 513,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 7388,
+      "char_end": 9333
+    },
+    "__bench_doc_stanford__:514": {
+      "chunk_id": "__bench_doc_stanford__:514",
+      "chunk_index": 514,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 9177,
+      "char_end": 11251
+    },
+    "__bench_doc_stanford__:515": {
+      "chunk_id": "__bench_doc_stanford__:515",
+      "chunk_index": 515,
+      "video_ID": 94,
+      "title": "anomaly detection using the multivariate gaussian distribution",
+      "char_start": 11031,
+      "char_end": 12836
+    },
+    "__bench_doc_stanford__:516": {
+      "chunk_id": "__bench_doc_stanford__:516",
+      "chunk_index": 516,
+      "video_ID": 95,
+      "title": "problem formulation",
+      "char_start": 0,
+      "char_end": 2424
+    },
+    "__bench_doc_stanford__:517": {
+      "chunk_id": "__bench_doc_stanford__:517",
+      "chunk_index": 517,
+      "video_ID": 95,
+      "title": "problem formulation",
+      "char_start": 2200,
+      "char_end": 4304
+    },
+    "__bench_doc_stanford__:518": {
+      "chunk_id": "__bench_doc_stanford__:518",
+      "chunk_index": 518,
+      "video_ID": 95,
+      "title": "problem formulation",
+      "char_start": 4147,
+      "char_end": 6012
+    },
+    "__bench_doc_stanford__:519": {
+      "chunk_id": "__bench_doc_stanford__:519",
+      "chunk_index": 519,
+      "video_ID": 95,
+      "title": "problem formulation",
+      "char_start": 5795,
+      "char_end": 7853
+    },
+    "__bench_doc_stanford__:520": {
+      "chunk_id": "__bench_doc_stanford__:520",
+      "chunk_index": 520,
+      "video_ID": 95,
+      "title": "problem formulation",
+      "char_start": 7626,
+      "char_end": 7853
+    },
+    "__bench_doc_stanford__:521": {
+      "chunk_id": "__bench_doc_stanford__:521",
+      "chunk_index": 521,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 0,
+      "char_end": 1984
+    },
+    "__bench_doc_stanford__:522": {
+      "chunk_id": "__bench_doc_stanford__:522",
+      "chunk_index": 522,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 1806,
+      "char_end": 3783
+    },
+    "__bench_doc_stanford__:523": {
+      "chunk_id": "__bench_doc_stanford__:523",
+      "chunk_index": 523,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 3558,
+      "char_end": 5562
+    },
+    "__bench_doc_stanford__:524": {
+      "chunk_id": "__bench_doc_stanford__:524",
+      "chunk_index": 524,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 5396,
+      "char_end": 7238
+    },
+    "__bench_doc_stanford__:525": {
+      "chunk_id": "__bench_doc_stanford__:525",
+      "chunk_index": 525,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 7041,
+      "char_end": 9012
+    },
+    "__bench_doc_stanford__:526": {
+      "chunk_id": "__bench_doc_stanford__:526",
+      "chunk_index": 526,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 8803,
+      "char_end": 10837
+    },
+    "__bench_doc_stanford__:527": {
+      "chunk_id": "__bench_doc_stanford__:527",
+      "chunk_index": 527,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 10615,
+      "char_end": 12704
+    },
+    "__bench_doc_stanford__:528": {
+      "chunk_id": "__bench_doc_stanford__:528",
+      "chunk_index": 528,
+      "video_ID": 96,
+      "title": "content based recommendations",
+      "char_start": 12640,
+      "char_end": 12704
+    },
+    "__bench_doc_stanford__:529": {
+      "chunk_id": "__bench_doc_stanford__:529",
+      "chunk_index": 529,
+      "video_ID": 97,
+      "title": "collaborative filtering",
+      "char_start": 0,
+      "char_end": 2139
+    },
+    "__bench_doc_stanford__:530": {
+      "chunk_id": "__bench_doc_stanford__:530",
+      "chunk_index": 530,
+      "video_ID": 97,
+      "title": "collaborative filtering",
+      "char_start": 1951,
+      "char_end": 3948
+    },
+    "__bench_doc_stanford__:531": {
+      "chunk_id": "__bench_doc_stanford__:531",
+      "chunk_index": 531,
+      "video_ID": 97,
+      "title": "collaborative filtering",
+      "char_start": 3764,
+      "char_end": 5841
+    },
+    "__bench_doc_stanford__:532": {
+      "chunk_id": "__bench_doc_stanford__:532",
+      "chunk_index": 532,
+      "video_ID": 97,
+      "title": "collaborative filtering",
+      "char_start": 5637,
+      "char_end": 7806
+    },
+    "__bench_doc_stanford__:533": {
+      "chunk_id": "__bench_doc_stanford__:533",
+      "chunk_index": 533,
+      "video_ID": 97,
+      "title": "collaborative filtering",
+      "char_start": 7568,
+      "char_end": 9402
+    },
+    "__bench_doc_stanford__:534": {
+      "chunk_id": "__bench_doc_stanford__:534",
+      "chunk_index": 534,
+      "video_ID": 98,
+      "title": "collaborative filtering algorithm",
+      "char_start": 0,
+      "char_end": 2081
+    },
+    "__bench_doc_stanford__:535": {
+      "chunk_id": "__bench_doc_stanford__:535",
+      "chunk_index": 535,
+      "video_ID": 98,
+      "title": "collaborative filtering algorithm",
+      "char_start": 1876,
+      "char_end": 3996
+    },
+    "__bench_doc_stanford__:536": {
+      "chunk_id": "__bench_doc_stanford__:536",
+      "chunk_index": 536,
+      "video_ID": 98,
+      "title": "collaborative filtering algorithm",
+      "char_start": 3759,
+      "char_end": 5929
+    },
+    "__bench_doc_stanford__:537": {
+      "chunk_id": "__bench_doc_stanford__:537",
+      "chunk_index": 537,
+      "video_ID": 98,
+      "title": "collaborative filtering algorithm",
+      "char_start": 5701,
+      "char_end": 7669
+    },
+    "__bench_doc_stanford__:538": {
+      "chunk_id": "__bench_doc_stanford__:538",
+      "chunk_index": 538,
+      "video_ID": 98,
+      "title": "collaborative filtering algorithm",
+      "char_start": 7597,
+      "char_end": 7669
+    },
+    "__bench_doc_stanford__:539": {
+      "chunk_id": "__bench_doc_stanford__:539",
+      "chunk_index": 539,
+      "video_ID": 99,
+      "title": "vectorization low rank matrix factorization",
+      "char_start": 0,
+      "char_end": 2085
+    },
+    "__bench_doc_stanford__:540": {
+      "chunk_id": "__bench_doc_stanford__:540",
+      "chunk_index": 540,
+      "video_ID": 99,
+      "title": "vectorization low rank matrix factorization",
+      "char_start": 1877,
+      "char_end": 3919
+    },
+    "__bench_doc_stanford__:541": {
+      "chunk_id": "__bench_doc_stanford__:541",
+      "chunk_index": 541,
+      "video_ID": 99,
+      "title": "vectorization low rank matrix factorization",
+      "char_start": 3710,
+      "char_end": 5994
+    },
+    "__bench_doc_stanford__:542": {
+      "chunk_id": "__bench_doc_stanford__:542",
+      "chunk_index": 542,
+      "video_ID": 99,
+      "title": "vectorization low rank matrix factorization",
+      "char_start": 5769,
+      "char_end": 7525
+    },
+    "__bench_doc_stanford__:543": {
+      "chunk_id": "__bench_doc_stanford__:543",
+      "chunk_index": 543,
+      "video_ID": 100,
+      "title": "implementational detail mean normalization",
+      "char_start": 0,
+      "char_end": 1972
+    },
+    "__bench_doc_stanford__:544": {
+      "chunk_id": "__bench_doc_stanford__:544",
+      "chunk_index": 544,
+      "video_ID": 100,
+      "title": "implementational detail mean normalization",
+      "char_start": 1781,
+      "char_end": 3714
+    },
+    "__bench_doc_stanford__:545": {
+      "chunk_id": "__bench_doc_stanford__:545",
+      "chunk_index": 545,
+      "video_ID": 100,
+      "title": "implementational detail mean normalization",
+      "char_start": 3546,
+      "char_end": 5389
+    },
+    "__bench_doc_stanford__:546": {
+      "chunk_id": "__bench_doc_stanford__:546",
+      "chunk_index": 546,
+      "video_ID": 100,
+      "title": "implementational detail mean normalization",
+      "char_start": 5218,
+      "char_end": 7205
+    },
+    "__bench_doc_stanford__:547": {
+      "chunk_id": "__bench_doc_stanford__:547",
+      "chunk_index": 547,
+      "video_ID": 100,
+      "title": "implementational detail mean normalization",
+      "char_start": 6998,
+      "char_end": 7531
+    },
+    "__bench_doc_stanford__:548": {
+      "chunk_id": "__bench_doc_stanford__:548",
+      "chunk_index": 548,
+      "video_ID": 101,
+      "title": "learning with large datasets",
+      "char_start": 0,
+      "char_end": 2093
+    },
+    "__bench_doc_stanford__:549": {
+      "chunk_id": "__bench_doc_stanford__:549",
+      "chunk_index": 549,
+      "video_ID": 101,
+      "title": "learning with large datasets",
+      "char_start": 1894,
+      "char_end": 4102
+    },
+    "__bench_doc_stanford__:550": {
+      "chunk_id": "__bench_doc_stanford__:550",
+      "chunk_index": 550,
+      "video_ID": 101,
+      "title": "learning with large datasets",
+      "char_start": 3885,
+      "char_end": 5439
+    },
+    "__bench_doc_stanford__:551": {
+      "chunk_id": "__bench_doc_stanford__:551",
+      "chunk_index": 551,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 0,
+      "char_end": 2220
+    },
+    "__bench_doc_stanford__:552": {
+      "chunk_id": "__bench_doc_stanford__:552",
+      "chunk_index": 552,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 2007,
+      "char_end": 4196
+    },
+    "__bench_doc_stanford__:553": {
+      "chunk_id": "__bench_doc_stanford__:553",
+      "chunk_index": 553,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 3976,
+      "char_end": 6003
+    },
+    "__bench_doc_stanford__:554": {
+      "chunk_id": "__bench_doc_stanford__:554",
+      "chunk_index": 554,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 5793,
+      "char_end": 7985
+    },
+    "__bench_doc_stanford__:555": {
+      "chunk_id": "__bench_doc_stanford__:555",
+      "chunk_index": 555,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 7766,
+      "char_end": 9941
+    },
+    "__bench_doc_stanford__:556": {
+      "chunk_id": "__bench_doc_stanford__:556",
+      "chunk_index": 556,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 9722,
+      "char_end": 11863
+    },
+    "__bench_doc_stanford__:557": {
+      "chunk_id": "__bench_doc_stanford__:557",
+      "chunk_index": 557,
+      "video_ID": 102,
+      "title": "stochastic gradient descent",
+      "char_start": 11642,
+      "char_end": 12958
+    },
+    "__bench_doc_stanford__:558": {
+      "chunk_id": "__bench_doc_stanford__:558",
+      "chunk_index": 558,
+      "video_ID": 103,
+      "title": "mini batch gradient descent",
+      "char_start": 0,
+      "char_end": 1882
+    },
+    "__bench_doc_stanford__:559": {
+      "chunk_id": "__bench_doc_stanford__:559",
+      "chunk_index": 559,
+      "video_ID": 103,
+      "title": "mini batch gradient descent",
+      "char_start": 1717,
+      "char_end": 3663
+    },
+    "__bench_doc_stanford__:560": {
+      "chunk_id": "__bench_doc_stanford__:560",
+      "chunk_index": 560,
+      "video_ID": 103,
+      "title": "mini batch gradient descent",
+      "char_start": 3464,
+      "char_end": 5561
+    },
+    "__bench_doc_stanford__:561": {
+      "chunk_id": "__bench_doc_stanford__:561",
+      "chunk_index": 561,
+      "video_ID": 103,
+      "title": "mini batch gradient descent",
+      "char_start": 5355,
+      "char_end": 5622
+    },
+    "__bench_doc_stanford__:562": {
+      "chunk_id": "__bench_doc_stanford__:562",
+      "chunk_index": 562,
+      "video_ID": 104,
+      "title": "stochastic gradient descent convergence",
+      "char_start": 0,
+      "char_end": 2162
+    },
+    "__bench_doc_stanford__:563": {
+      "chunk_id": "__bench_doc_stanford__:563",
+      "chunk_index": 563,
+      "video_ID": 104,
+      "title": "stochastic gradient descent convergence",
+      "char_start": 1970,
+      "char_end": 4072
+    },
+    "__bench_doc_stanford__:564": {
+      "chunk_id": "__bench_doc_stanford__:564",
+      "chunk_index": 564,
+      "video_ID": 104,
+      "title": "stochastic gradient descent convergence",
+      "char_start": 3853,
+      "char_end": 6050
+    },
+    "__bench_doc_stanford__:565": {
+      "chunk_id": "__bench_doc_stanford__:565",
+      "chunk_index": 565,
+      "video_ID": 104,
+      "title": "stochastic gradient descent convergence",
+      "char_start": 5850,
+      "char_end": 7974
+    },
+    "__bench_doc_stanford__:566": {
+      "chunk_id": "__bench_doc_stanford__:566",
+      "chunk_index": 566,
+      "video_ID": 104,
+      "title": "stochastic gradient descent convergence",
+      "char_start": 7763,
+      "char_end": 9927
+    },
+    "__bench_doc_stanford__:567": {
+      "chunk_id": "__bench_doc_stanford__:567",
+      "chunk_index": 567,
+      "video_ID": 104,
+      "title": "stochastic gradient descent convergence",
+      "char_start": 9697,
+      "char_end": 11743
+    },
+    "__bench_doc_stanford__:568": {
+      "chunk_id": "__bench_doc_stanford__:568",
+      "chunk_index": 568,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 0,
+      "char_end": 2298
+    },
+    "__bench_doc_stanford__:569": {
+      "chunk_id": "__bench_doc_stanford__:569",
+      "chunk_index": 569,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 2086,
+      "char_end": 4294
+    },
+    "__bench_doc_stanford__:570": {
+      "chunk_id": "__bench_doc_stanford__:570",
+      "chunk_index": 570,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 4067,
+      "char_end": 6466
+    },
+    "__bench_doc_stanford__:571": {
+      "chunk_id": "__bench_doc_stanford__:571",
+      "chunk_index": 571,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 6265,
+      "char_end": 8416
+    },
+    "__bench_doc_stanford__:572": {
+      "chunk_id": "__bench_doc_stanford__:572",
+      "chunk_index": 572,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 8179,
+      "char_end": 10364
+    },
+    "__bench_doc_stanford__:573": {
+      "chunk_id": "__bench_doc_stanford__:573",
+      "chunk_index": 573,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 10139,
+      "char_end": 12459
+    },
+    "__bench_doc_stanford__:574": {
+      "chunk_id": "__bench_doc_stanford__:574",
+      "chunk_index": 574,
+      "video_ID": 105,
+      "title": "online learning",
+      "char_start": 12213,
+      "char_end": 12655
+    },
+    "__bench_doc_stanford__:575": {
+      "chunk_id": "__bench_doc_stanford__:575",
+      "chunk_index": 575,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 0,
+      "char_end": 2177
+    },
+    "__bench_doc_stanford__:576": {
+      "chunk_id": "__bench_doc_stanford__:576",
+      "chunk_index": 576,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 1974,
+      "char_end": 3937
+    },
+    "__bench_doc_stanford__:577": {
+      "chunk_id": "__bench_doc_stanford__:577",
+      "chunk_index": 577,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 3717,
+      "char_end": 5826
+    },
+    "__bench_doc_stanford__:578": {
+      "chunk_id": "__bench_doc_stanford__:578",
+      "chunk_index": 578,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 5613,
+      "char_end": 7791
+    },
+    "__bench_doc_stanford__:579": {
+      "chunk_id": "__bench_doc_stanford__:579",
+      "chunk_index": 579,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 7557,
+      "char_end": 9764
+    },
+    "__bench_doc_stanford__:580": {
+      "chunk_id": "__bench_doc_stanford__:580",
+      "chunk_index": 580,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 9526,
+      "char_end": 11844
+    },
+    "__bench_doc_stanford__:581": {
+      "chunk_id": "__bench_doc_stanford__:581",
+      "chunk_index": 581,
+      "video_ID": 106,
+      "title": "map reduce and data parallelism",
+      "char_start": 11606,
+      "char_end": 13268
+    },
+    "__bench_doc_stanford__:582": {
+      "chunk_id": "__bench_doc_stanford__:582",
+      "chunk_index": 582,
+      "video_ID": 107,
+      "title": "problem description and pipeline",
+      "char_start": 0,
+      "char_end": 2291
+    },
+    "__bench_doc_stanford__:583": {
+      "chunk_id": "__bench_doc_stanford__:583",
+      "chunk_index": 583,
+      "video_ID": 107,
+      "title": "problem description and pipeline",
+      "char_start": 2081,
+      "char_end": 4291
+    },
+    "__bench_doc_stanford__:584": {
+      "chunk_id": "__bench_doc_stanford__:584",
+      "chunk_index": 584,
+      "video_ID": 107,
+      "title": "problem description and pipeline",
+      "char_start": 4101,
+      "char_end": 6410
+    },
+    "__bench_doc_stanford__:585": {
+      "chunk_id": "__bench_doc_stanford__:585",
+      "chunk_index": 585,
+      "video_ID": 107,
+      "title": "problem description and pipeline",
+      "char_start": 6181,
+      "char_end": 6826
+    },
+    "__bench_doc_stanford__:586": {
+      "chunk_id": "__bench_doc_stanford__:586",
+      "chunk_index": 586,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 0,
+      "char_end": 2162
+    },
+    "__bench_doc_stanford__:587": {
+      "chunk_id": "__bench_doc_stanford__:587",
+      "chunk_index": 587,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 1962,
+      "char_end": 4085
+    },
+    "__bench_doc_stanford__:588": {
+      "chunk_id": "__bench_doc_stanford__:588",
+      "chunk_index": 588,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 3859,
+      "char_end": 6015
+    },
+    "__bench_doc_stanford__:589": {
+      "chunk_id": "__bench_doc_stanford__:589",
+      "chunk_index": 589,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 5812,
+      "char_end": 7947
+    },
+    "__bench_doc_stanford__:590": {
+      "chunk_id": "__bench_doc_stanford__:590",
+      "chunk_index": 590,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 7723,
+      "char_end": 9767
+    },
+    "__bench_doc_stanford__:591": {
+      "chunk_id": "__bench_doc_stanford__:591",
+      "chunk_index": 591,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 9560,
+      "char_end": 11815
+    },
+    "__bench_doc_stanford__:592": {
+      "chunk_id": "__bench_doc_stanford__:592",
+      "chunk_index": 592,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 11575,
+      "char_end": 13816
+    },
+    "__bench_doc_stanford__:593": {
+      "chunk_id": "__bench_doc_stanford__:593",
+      "chunk_index": 593,
+      "video_ID": 108,
+      "title": "sliding windows",
+      "char_start": 13544,
+      "char_end": 14468
+    },
+    "__bench_doc_stanford__:594": {
+      "chunk_id": "__bench_doc_stanford__:594",
+      "chunk_index": 594,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 0,
+      "char_end": 2143
+    },
+    "__bench_doc_stanford__:595": {
+      "chunk_id": "__bench_doc_stanford__:595",
+      "chunk_index": 595,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 1928,
+      "char_end": 4165
+    },
+    "__bench_doc_stanford__:596": {
+      "chunk_id": "__bench_doc_stanford__:596",
+      "chunk_index": 596,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 3897,
+      "char_end": 6179
+    },
+    "__bench_doc_stanford__:597": {
+      "chunk_id": "__bench_doc_stanford__:597",
+      "chunk_index": 597,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 5962,
+      "char_end": 8179
+    },
+    "__bench_doc_stanford__:598": {
+      "chunk_id": "__bench_doc_stanford__:598",
+      "chunk_index": 598,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 7951,
+      "char_end": 10053
+    },
+    "__bench_doc_stanford__:599": {
+      "chunk_id": "__bench_doc_stanford__:599",
+      "chunk_index": 599,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 9819,
+      "char_end": 12084
+    },
+    "__bench_doc_stanford__:600": {
+      "chunk_id": "__bench_doc_stanford__:600",
+      "chunk_index": 600,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 11856,
+      "char_end": 14017
+    },
+    "__bench_doc_stanford__:601": {
+      "chunk_id": "__bench_doc_stanford__:601",
+      "chunk_index": 601,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 13802,
+      "char_end": 15957
+    },
+    "__bench_doc_stanford__:602": {
+      "chunk_id": "__bench_doc_stanford__:602",
+      "chunk_index": 602,
+      "video_ID": 109,
+      "title": "getting lots of data and artificial data",
+      "char_start": 15750,
+      "char_end": 16237
+    },
+    "__bench_doc_stanford__:603": {
+      "chunk_id": "__bench_doc_stanford__:603",
+      "chunk_index": 603,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 0,
+      "char_end": 2282
+    },
+    "__bench_doc_stanford__:604": {
+      "chunk_id": "__bench_doc_stanford__:604",
+      "chunk_index": 604,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 2025,
+      "char_end": 4180
+    },
+    "__bench_doc_stanford__:605": {
+      "chunk_id": "__bench_doc_stanford__:605",
+      "chunk_index": 605,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 3967,
+      "char_end": 6145
+    },
+    "__bench_doc_stanford__:606": {
+      "chunk_id": "__bench_doc_stanford__:606",
+      "chunk_index": 606,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 5920,
+      "char_end": 8234
+    },
+    "__bench_doc_stanford__:607": {
+      "chunk_id": "__bench_doc_stanford__:607",
+      "chunk_index": 607,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 8046,
+      "char_end": 10168
+    },
+    "__bench_doc_stanford__:608": {
+      "chunk_id": "__bench_doc_stanford__:608",
+      "chunk_index": 608,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 9958,
+      "char_end": 12235
+    },
+    "__bench_doc_stanford__:609": {
+      "chunk_id": "__bench_doc_stanford__:609",
+      "chunk_index": 609,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 11977,
+      "char_end": 14283
+    },
+    "__bench_doc_stanford__:610": {
+      "chunk_id": "__bench_doc_stanford__:610",
+      "chunk_index": 610,
+      "video_ID": 110,
+      "title": "ceiling analysis what part of the pipeline to work on next",
+      "char_start": 14106,
+      "char_end": 14283
+    },
+    "__bench_doc_stanford__:611": {
+      "chunk_id": "__bench_doc_stanford__:611",
+      "chunk_index": 611,
+      "video_ID": 111,
+      "title": "summary and thank you",
+      "char_start": 0,
+      "char_end": 2359
+    },
+    "__bench_doc_stanford__:612": {
+      "chunk_id": "__bench_doc_stanford__:612",
+      "chunk_index": 612,
+      "video_ID": 111,
+      "title": "summary and thank you",
+      "char_start": 2103,
+      "char_end": 4351
+    },
+    "__bench_doc_stanford__:613": {
+      "chunk_id": "__bench_doc_stanford__:613",
+      "chunk_index": 613,
+      "video_ID": 111,
+      "title": "summary and thank you",
+      "char_start": 4135,
+      "char_end": 4523
+    }
+  }
+}

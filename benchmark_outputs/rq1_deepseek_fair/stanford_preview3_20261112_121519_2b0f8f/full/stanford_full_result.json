@@ -1,0 +1,300 @@
+{
+  "run_id": "20261112_121519_2b0f8f",
+  "mode": "full",
+  "course_tag": "stanford",
+  "jsonl_path": "data/benchmark/Captions_machine-learning_Stanford.json",
+  "num_videos": 3,
+  "num_chunks": 12,
+  "is_partial_preview": true,
+  "is_valid_run": true,
+  "invalid_reasons": [],
+  "config_snapshot": {
+    "run_id": "20261112_121519_2b0f8f",
+    "mode": "full",
+    "use_keybert_hints": true,
+    "MODEL_MAIN": "dungcsnd113/DeepSeek-V4.1-Flash-1017",
+    "BASE_URL": "https://api.xah.io/v1",
+    "EXTRACT_PROMPT_VERSION": "v3-full-42103b25b568",
+    "PROMPT_SHA256_12": "42103b25b568",
+    "FAIR_CLEAN_NO_HINTS_PROMPT": false,
+    "TEMPERATURE": 0.0,
+    "MAX_TOKENS": 16384,
+    "RESPONSE_FORMAT": "json_object",
+    "FALLBACK_ENABLED": false,
+    "CHUNK_TOKENS": 500,
+    "CHUNK_OVERLAP": 50,
+    "CHUNKS_PER_LLM_CALL": 4,
+    "FUZZY_THRESHOLD": 90,
+    "MERGE_COSINE_MIN": 0.85,
+    "KEYBERT_TOP_N": 50,
+    "CONCURRENCY": 5,
+    "SEED": 42
+  },
+  "extraction_stats": {
+    "is_valid_run": true,
+    "invalid_reasons": [],
+    "total_returned_before_gate": 26,
+    "dropped_no_evidence": 0,
+    "dropped_format": 0,
+    "rejection_rate_no_evidence": 0.0,
+    "valid_before_merge": 26,
+    "unique_concepts_after_merge": 20,
+    "duration_s": 411.681,
+    "total_groups": 3,
+    "logical_groups_uncached": 2,
+    "logical_groups_cached": 1,
+    "http_200_attempts": 4,
+    "failed_calls": 0,
+    "truncated_calls": 0,
+    "prompt_tokens": 17656,
+    "completion_tokens": 43038,
+    "total_tokens": 60694,
+    "avg_output_tok_per_s": 87.37,
+    "observed_response_models": [
+      "dungcsnd113/DeepSeek-V4.1-Flash-1017"
+    ],
+    "model_mismatches_count": 0
+  },
+  "concept_coverage_eval_primary_strict_secondary_relaxed": {
+    "total_gold_concepts": 244,
+    "gold_concepts_present_in_text": 15,
+    "extracted_unique_concepts": 20,
+    "strict_hits_in_text": 10,
+    "strict_recall_in_text": 0.6666666666666666,
+    "strict_recall_all_244": 0.040983606557377046,
+    "relaxed_hits_in_text": 10,
+    "relaxed_recall_in_text": 0.6666666666666666,
+    "relaxed_recall_all_244": 0.040983606557377046,
+    "strict_matched_list": [
+      "classification problem",
+      "computer vision",
+      "features",
+      "learning method",
+      "machine learning",
+      "neural network",
+      "regression problem",
+      "supervised learning",
+      "support vector machine",
+      "unsupervised learning"
+    ],
+    "sample_missed_in_text": [
+      "data set",
+      "learning problem",
+      "machine learning algorithm",
+      "positive data",
+      "support vector"
+    ]
+  },
+  "strict_core_concepts_ml_reference": {
+    "total_gold_concepts": 244,
+    "gold_present_in_course_text": 15,
+    "strict_matched_in_course_text": 10,
+    "strict_matched_all_244": 10,
+    "strict_recall_in_course_text": 0.6667,
+    "strict_recall_all_244": 0.041,
+    "matched_gold_canonicals": [
+      "classification problem",
+      "features",
+      "computer vision",
+      "learning method",
+      "machine learning",
+      "neural network",
+      "regression problem",
+      "supervised learning",
+      "support vector machine",
+      "unsupervised learning"
+    ],
+    "present_gold_canonicals": [
+      "classification problem",
+      "features",
+      "computer vision",
+      "data set",
+      "learning method",
+      "learning problem",
+      "machine learning",
+      "machine learning algorithm",
+      "neural network",
+      "positive data",
+      "regression problem",
+      "supervised learning",
+      "support vector",
+      "support vector machine",
+      "unsupervised learning"
+    ]
+  },
+  "concept_name_in_text_eval": {
+    "total_extracted_unique_concepts": 20,
+    "concepts_with_name_or_alias_in_text": 19,
+    "concepts_name_out_of_text": 1,
+    "concepts_name_out_of_text_rate": 0.05,
+    "sample_name_out_of_text": [
+      "neural network"
+    ]
+  },
+  "model_mismatches": [],
+  "errors": [],
+  "artifacts": {
+    "prompt_used": "benchmark_outputs/rq1_deepseek_fair\\stanford_preview3_20261112_121519_2b0f8f\\full\\prompt_used.txt",
+    "raw_llm_responses": "benchmark_outputs/rq1_deepseek_fair\\stanford_preview3_20261112_121519_2b0f8f\\full\\raw_llm_responses.jsonl",
+    "raw_llm_concepts": "benchmark_outputs/rq1_deepseek_fair\\stanford_preview3_20261112_121519_2b0f8f\\full\\raw_llm_concepts.jsonl"
+  },
+  "raw_outputs": {
+    "concepts": [
+      {
+        "id": "a9e17fe3-35d9-4808-a6ca-8611eeed4ae0",
+        "name": "feature",
+        "aliases": [
+          "attribute"
+        ],
+        "order": 100008,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:8"
+      },
+      {
+        "id": "eb8f751e-d421-47ea-aec1-46f299cb0197",
+        "name": "regression",
+        "aliases": [
+          "regression problem"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      },
+      {
+        "id": "e3a18caf-3529-4880-9b57-a2bde8702ede",
+        "name": "benign tumor",
+        "aliases": [],
+        "order": 100006,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:6"
+      },
+      {
+        "id": "4fa4f53d-f0f7-4e2e-8edd-8adfe41e65b0",
+        "name": "neural network",
+        "aliases": [],
+        "order": 100000,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:0"
+      },
+      {
+        "id": "650e34db-f92e-4f97-b600-be4c45a21ff4",
+        "name": "classification",
+        "aliases": [
+          "classification problem"
+        ],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      },
+      {
+        "id": "c5cbc436-9847-4ab2-b8dd-ab00ce5d88dd",
+        "name": "computer vision",
+        "aliases": [],
+        "order": 100003,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:3"
+      },
+      {
+        "id": "ac364bc9-5220-40a8-9569-eadc6dc2de55",
+        "name": "malignant tumor",
+        "aliases": [],
+        "order": 100006,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:6"
+      },
+      {
+        "id": "f0658550-0a56-42f4-8ec7-0e43b80f9004",
+        "name": "machine learning",
+        "aliases": [],
+        "order": 100000,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:0"
+      },
+      {
+        "id": "8617d37e-360c-49f0-9aaa-f07fbdce9285",
+        "name": "clickstream data",
+        "aliases": [
+          "web click data"
+        ],
+        "order": 100002,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:2"
+      },
+      {
+        "id": "d177cff1-5c5f-40df-bdf6-6792d7d9d299",
+        "name": "learning algorithm",
+        "aliases": [],
+        "order": 100001,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:1"
+      },
+      {
+        "id": "baa6e48e-5a3f-4c0a-9931-3c1276b1ff59",
+        "name": "quadratic function",
+        "aliases": [
+          "second-order polynomial"
+        ],
+        "order": 100005,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:5"
+      },
+      {
+        "id": "2cce2686-74de-4b83-a394-a73c0d9437a5",
+        "name": "supervised learning",
+        "aliases": [],
+        "order": 100005,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:5"
+      },
+      {
+        "id": "6a436df6-3c38-4bcd-bb01-10aa06cab01f",
+        "name": "discrete value output",
+        "aliases": [],
+        "order": 100007,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:7"
+      },
+      {
+        "id": "2b323f6e-02dc-4c37-b3cd-fff9ccf61bec",
+        "name": "unsupervised learning",
+        "aliases": [],
+        "order": 100011,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:11"
+      },
+      {
+        "id": "ae8f2f22-09a9-4b46-aefd-7eee2e263076",
+        "name": "Support Vector Machine",
+        "aliases": [],
+        "order": 100009,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:9"
+      },
+      {
+        "id": "32a6c747-5974-4de2-b75c-c93ddd5085a7",
+        "name": "artificial intelligence",
+        "aliases": [
+          "AI"
+        ],
+        "order": 100000,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:0"
+      },
+      {
+        "id": "b792a939-bdf4-4645-88f4-3ea6b3116b18",
+        "name": "continuous value output",
+        "aliases": [],
+        "order": 100006,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:6"
+      },
+      {
+        "id": "ae638bb5-aa4d-450b-aa98-48e8b8922991",
+        "name": "natural language processing",
+        "aliases": [],
+        "order": 100003,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:3"
+      },
+      {
+        "id": "c5283659-eb51-4a0d-bc05-d66cfe3d56c7",
+        "name": "supervised learning algorithm",
+        "aliases": [],
+        "order": 100005,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:5"
+      },
+      {
+        "id": "f894d242-8429-4bff-91b3-ae17fee56f04",
+        "name": "positive and negative example",
+        "aliases": [
+          "negative and positive examples"
+        ],
+        "order": 100007,
+        "evidence_chunk_id": "__bench_doc_stanford_full__:7"
+      }
+    ],
+    "dropped_concepts": []
+  }
+}

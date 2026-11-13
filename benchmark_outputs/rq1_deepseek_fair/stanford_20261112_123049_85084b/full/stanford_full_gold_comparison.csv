@@ -1,0 +1,245 @@
+﻿gold_id,gold_canonical,gold_aliases,present_in_course_text,matched_strict,matched_relaxed_secondary,matched_extracted_names
+1,activation function,,True,True,True,activation function
+2,activation values,,True,True,True,activation value
+3,adaboost,,False,False,False,
+4,agglomerative clustering,,False,False,False,
+5,anomalous example,anomalous examples,True,False,True,non-anomalous example
+6,anomaly detection,,True,True,True,anomaly detection
+7,back prop,back propagation,True,True,True,backpropagation
+8,batch gradient descent,,True,True,True,batch gradient descent
+9,bayesian approach,,False,False,False,
+10,bayesian inference,,False,False,False,
+11,bias problem,,True,True,True,bias
+12,bias unit,bias units,True,True,True,bias unit
+13,bias variance trade-off,bias variance tradeoff,True,True,True,bias variance tradeoff
+14,big data sets,large data sets | large datasets,True,False,False,
+15,binary classification,,True,True,True,binary classification
+16,boosting algorithm,,False,False,False,
+17,character recognition,,True,True,True,character recognition
+18,character segmentation,,True,True,True,character segmentation
+19,classification accuracy,,True,True,True,classification accuracy
+20,classification approach,classification model | classification algorithm,True,True,True,classification algorithm
+21,classification error,,True,True,True,classification error
+22,classification problem,classification problems | classification task,True,True,True,classification
+23,cluster center,cluster centers | cluster centroid | cluster centroids,True,True,True,cluster centroid
+24,cluster,clusters,True,True,True,cluster
+25,clustering algorithm,clustering model,True,True,True,clustering
+26,collaborative filtering,,True,True,True,collaborative filtering
+27,features,feature,True,True,True,feature | input variable
+28,computer vision,,True,True,True,computer vision
+29,concave function,,False,False,True,convex function
+30,conditional distribution,,False,False,False,
+31,conditional probabilities,,False,False,False,
+32,confusion matrix,,False,False,False,
+33,conjugate gradient,,True,True,True,conjugate gradient
+34,convergence test,,True,False,False,
+35,convex function,convex functions,True,True,True,convex function
+36,coordinate descent,,False,False,False,
+37,covariance matrix,,True,True,True,covariance matrix
+38,cross validation,,True,True,True,cross-validation
+39,cross validation error,cross-validation error,True,True,True,cross validation error
+40,cross validation sets,,True,True,True,validation set
+41,data representation,,False,False,True,matrix representation
+42,data set,data sets,True,True,True,data set
+43,decision boundaries,decision boundary,True,True,True,decision boundary
+44,decision stamp,decision stumps,False,False,False,
+45,decision tree,decision trees,False,False,False,
+46,deep features,,False,False,False,
+47,deep learning,,False,False,False,
+48,deep neural network,deep neural networks,False,False,False,
+49,derivative term,derivative terms,True,True,True,derivative term
+50,design matrix,,True,True,True,design matrix
+51,dimensionality reduction,,True,True,True,dimensionality reduction
+52,document retrieval,,False,False,False,
+53,early stopping,,False,False,False,
+54,error analysis,,True,True,True,error analysis
+55,error cost function,,True,False,False,
+56,estimated parameters,,True,False,True,parameter estimation
+57,evaluation metrics,,True,True,True,evaluation metric
+58,expectation maximization,,False,False,False,
+59,f1 score,,True,True,True,f1 score
+60,face detection,,True,False,False,
+61,false negative,false negatives,True,True,True,false negative
+62,false positives,,True,True,True,false positive
+63,feature engineering,,False,False,False,
+64,feature extraction,feature extractor,False,False,False,
+65,feature scaling,,True,True,True,feature scaling
+66,feature selection,,False,False,False,
+67,feature space,,True,True,True,feature space
+68,feature vector,feature vectors,True,True,True,feature vector
+69,forward propagation,,True,True,True,forward propagation
+70,gaussian density,gaussian probability density | gaussian distribution | normal distribution,True,True,True,Gaussian density | Gaussian distribution
+71,gaussian kernel,,True,True,True,Gaussian kernel
+72,gaussian model,,True,False,False,
+73,gaussian random variable,,True,True,True,Gaussian random variable
+74,generalization error,,True,True,True,generalization error
+75,generalized linear models,,False,False,False,
+76,gibbs sampler,gibbs sampling,False,False,False,
+77,global minimum,,True,True,True,global optimum
+78,global optimum,,True,True,True,global optimum
+79,gradient algorithm,,False,False,False,
+80,gradient ascent,,False,False,True,gradient descent
+81,gradient checking,,True,True,True,gradient checking
+82,gradient descent,,True,True,True,gradient descent
+83,greedy algorithm,greedy algorithms,False,False,False,
+84,hidden layer,hidden layers,True,True,True,hidden layer
+85,hidden unit,hidden units,True,True,True,hidden unit
+86,hierarchical clustering,,False,False,False,
+87,high order polynomial,high order polynomials,True,True,True,high order polynomial
+88,precision,,True,True,True,precision
+89,recall,,True,True,True,recall
+90,hypothesis,,True,True,True,hypothesis
+91,identity matrics,identity matrix,True,True,True,identity matrix
+92,image classification,,False,False,False,
+93,image retrieval,,False,False,False,
+94,inner product,inner products,True,True,True,inner product
+95,input data,,True,False,False,
+96,input layer,,True,True,True,input layer
+97,input space,,False,False,False,
+98,input units,input wires,True,True,True,input unit
+99,iterative algorithm,,True,True,True,iterative algorithm
+100,joint model probability,,False,False,False,
+101,k means,k-means,True,True,True,K-means
+102,k nearest neighbors,k-nearest neighbor | k-nearest neighbors,False,False,False,
+103,k-means objective,,False,False,False,
+104,kernel function,,True,True,True,kernel function
+105,kernel regression,,False,False,False,
+106,l1 penalty,,False,False,False,
+107,labeled data,,True,True,True,labeled data
+108,large margin classifier,,True,True,True,large margin classifier
+109,lasso regression,,False,False,False,
+110,latent dirichlet allocation,lda model,False,False,False,
+111,learning curve,learning curves,True,True,True,learning curve
+112,learning method,learning methods | learning model | learning algorithm | learning algorithms,True,True,True,learning algorithm
+113,learning problem,learning problems | learning task,True,False,False,
+114,learning rate,,True,True,True,learning rate
+115,learning system,,True,False,False,
+116,least squares,,True,False,False,
+117,likelihood function,,False,False,False,
+118,linear algebra,,True,False,False,
+119,linear classifier,linear classifiers,True,True,True,linear classifier
+120,linear kernel,,True,True,True,linear kernel
+121,linear model,linear models,False,False,False,
+122,linear regression,,True,True,True,linear regression
+123,local minimum,,True,True,True,local minimum
+124,local optima,local optimum,True,True,True,local optimum | local optima
+125,locality sensitive hashing,,False,False,False,
+126,log likelihood,,False,False,False,
+127,logistic function,,True,True,True,logistic function
+128,logistic regression,,True,True,True,logistic regression
+129,loss function,loss functions | objective function | cost function | cost functions,True,True,True,distortion | objective function
+130,low rank matrix,,True,True,True,low rank matrix
+131,machine learning,,True,True,True,machine learning
+132,machine learning algorithm,machine learning algorithms | machine learning method | machine learning methods | machine learning model,True,False,True,online learning
+133,machine learning application,,True,False,False,
+134,machine learning system,,True,True,True,machine learning system
+135,massive training set,,True,False,False,
+136,matrix addition,,True,True,True,matrix addition
+137,matrix factorization,,True,False,False,
+138,matrix multiplication,matrix-matrix multiplication,True,True,True,matrix multiplication | matrix-matrix multiplication
+139,matrix transpose,,True,False,False,
+140,matrix vector multiplication,matrix-vector multiplication,True,True,True,matrix vector multiplication
+141,maximum likelihood,,True,False,False,
+142,maximum likelihood estimate,maximum likelihood estimation,True,True,True,maximum likelihood estimates
+143,mean normalization,,True,True,True,mean normalization
+144,mean square error,mean squared error,False,False,False,
+145,mini-batch gradient descent,,True,True,True,Mini-batch gradient descent
+146,mini-batch size,,True,True,True,mini batch size
+147,minimization problem,,True,True,True,minimization problem
+148,misclassification error,,True,True,True,misclassification error
+149,mixture model,mixture models,False,False,False,
+150,model complexity,,False,False,False,
+151,model parameters,,False,False,False,
+152,model selection,,True,True,True,model selection
+153,multi-class classification,multiclass classification,True,True,True,multiclass classification
+154,multivariate gaussian distribution,,True,True,True,multivariate Gaussian model
+155,multivariate gaussian model,,True,True,True,multivariate Gaussian model
+156,nearest neighbor search,,False,False,False,
+157,nearest neighbors,nearest neighbour,False,False,False,
+158,negative example,negative examples,True,True,True,negative example
+159,neural network,neural networks,True,True,True,neural network
+160,neural network learning,,True,True,True,neural network learning
+161,non-anomalous examples,,True,True,True,non-anomalous example
+162,nonlinear hypotheses,,True,True,True,nonlinear hypothesis
+163,normal equation,,True,True,True,normal equation
+164,normalized features,,False,False,False,
+165,normalized representation,,False,False,False,
+166,matrix,matrices,True,True,True,matrix
+167,ocr problem,,True,False,False,
+168,online learning,,True,True,True,online learning
+169,optimal solution,optimal value,True,False,False,
+170,optimization algorithms,optimization methods,True,True,True,optimization algorithm
+171,optimization objective,,True,True,True,optimization objective
+172,optimization problem,,True,True,True,optimization problem
+173,output label,,True,False,False,
+174,output layer,output wire,True,True,True,output layer
+175,output unit,output units,True,True,True,output unit
+176,parameter estimation,,True,True,True,parameter estimation
+177,parameter vector,,True,True,True,parameter vector
+178,partial derivative,partial derivatives,True,True,True,partial derivative
+179,pca algorithm,,True,False,False,
+180,pedestrian detection,,True,True,True,pedestrian detection
+181,photo ocr,,True,True,True,Photo OCR
+182,polynomial features,,True,True,True,complex polynomial feature | polynomial feature
+183,polynomial kernel,,True,True,True,polynomial kernel
+184,polynomial regression,,True,True,True,polynomial regression
+185,polynomial terms,,True,True,True,higher order polynomial term
+186,positive class,,True,True,True,positive class
+187,positive data,positive example | positive examples,True,True,True,positive example
+188,positive predictions,,False,False,False,
+189,positive training example,,False,False,False,
+190,precision recall curve,,False,False,False,
+191,predicted class,,True,False,False,
+192,predicted value,predicted values,True,False,False,
+193,prediction error,,False,False,True,error of a prediction | projection error
+194,principle components,,True,False,False,
+195,prior probability,,False,False,False,
+196,probabilistic model,,False,False,False,
+197,probability density,,True,False,False,
+198,random numbers,,True,False,False,
+199,random variable,random variables,True,True,True,random variable
+200,recommender system,recommender systems,True,True,True,recommender system
+201,regression coefficients,,False,False,False,
+202,regression function,,False,False,False,
+203,regression model,regression models,True,False,False,
+204,regression problem,,True,True,True,regression
+205,regularization,,True,True,True,regularization
+206,regularized linear regression,,True,True,True,regularized linear regression
+207,regularized logistic regression,,True,True,True,regularized logistic regression
+208,sentiment analysis,,False,False,False,
+209,sentiment classifier,,False,False,False,
+210,sigmoid function,,True,True,True,sigmoid function
+211,spam filtering,spam classifier,True,False,False,
+212,square distances,squared distance,True,True,True,squared distance
+213,square matrix,,True,True,True,square matrix
+214,square projection error,squared projection error,True,True,True,square projection error
+215,squared error,,True,True,True,squared error
+216,standard deviation,,True,True,True,standard deviation
+217,standard least squares,,False,False,False,
+218,stochastic gradient algorithm,stochastic gradient descent,True,True,True,stochastic gradient descent
+219,string kernel,,True,True,True,string kernel
+220,supervised learning,,True,True,True,supervised learning
+221,support vector,,True,False,False,
+222,support vector machine,support vector machines,True,False,False,
+223,svm optimization,,True,False,False,
+224,svm packages,,True,False,False,
+225,symmetric matrix,,True,True,True,symmetric matrix
+226,test data,test examples,True,True,True,test data
+227,test data set,test set | test sets,True,True,True,test set
+228,test error,test set error,True,True,True,test error
+229,training data,training example | training examples,True,True,True,training example | training data
+230,training data set,training data sets | training dataset | training set | training sets,True,True,True,training set
+231,training error,training set error | train error,True,True,True,training error | training set error
+232,transfer learning,,False,False,False,
+233,true negatives,,True,True,True,true negative
+234,true positives,,True,True,True,true positive
+235,tuning parameter,tuning parameters,False,False,True,unrolling parameters
+236,unnormalized features,,False,False,False,
+237,unsupervised learning,,True,True,True,unsupervised learning
+238,validation error,,True,False,False,
+239,validation set,validation sets,True,True,True,validation set
+240,variance problem,,True,False,False,
+241,vector multiplication,,True,False,True,matrix vector multiplication
+242,weak classifier,weak classifiers,False,False,False,
+243,overfitting,,True,True,True,overfitting
+244,underfitting,,True,True,True,underfitting

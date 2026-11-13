@@ -1,0 +1,26 @@
+{
+  "rule": "Unified Strict Match: concept must be present verbatim in that course text AND strictly matched (casefold, hyphen->space, English singularization, no fuzzy) in that course concepts.csv",
+  "stanford": {
+    "present": 179,
+    "matched": 114,
+    "recall_on_present": 0.6369,
+    "recall_on_244": 0.4672
+  },
+  "washington": {
+    "present": 178,
+    "matched": 138,
+    "recall_on_present": 0.7753,
+    "recall_on_244": 0.5656
+  },
+  "combined_union": {
+    "present_union": 244,
+    "present_intersection": 113,
+    "present_only_stanford": 66,
+    "present_only_washington": 65,
+    "matched_union": 188,
+    "matched_intersection": 64,
+    "matched_only_stanford": 50,
+    "matched_only_washington": 74,
+    "recall_on_244": 0.7705
+  }
+}

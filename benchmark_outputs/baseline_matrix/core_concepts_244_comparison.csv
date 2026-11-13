@@ -1,0 +1,245 @@
+﻿gold_id,gold_canonical,gold_aliases,keybert-default_matched,keybert-default_where,bge-m3_n12_matched,bge-m3_n12_where,bge-m3_n13_matched,bge-m3_n13_where,bge-m3_n14_matched,bge-m3_n14_where
+1,activation function,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+2,activation values,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+3,adaboost,,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+4,agglomerative clustering,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+5,anomalous example,anomalous examples,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+6,anomaly detection,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+7,back prop,back propagation,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+8,batch gradient descent,,0,MISSED,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY
+9,bayesian approach,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+10,bayesian inference,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+11,bias problem,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+12,bias unit,bias units,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+13,bias variance trade-off,bias variance tradeoff,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+14,big data sets,large data sets | large datasets,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+15,binary classification,,0,MISSED,1,BOTH,1,STANFORD_ONLY,0,MISSED
+16,boosting algorithm,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+17,character recognition,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+18,character segmentation,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+19,classification accuracy,,0,MISSED,1,BOTH,1,STANFORD_ONLY,0,MISSED
+20,classification approach,classification model | classification algorithm,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+21,classification error,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+22,classification problem,classification problems | classification task,0,MISSED,1,BOTH,1,BOTH,1,STANFORD_ONLY
+23,cluster center,cluster centers | cluster centroid | cluster centroids,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+24,cluster,clusters,1,BOTH,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+25,clustering algorithm,clustering model,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+26,collaborative filtering,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+27,features,feature,1,BOTH,0,MISSED,0,MISSED,0,MISSED
+28,computer vision,,0,MISSED,1,BOTH,1,BOTH,1,WASHINGTON_ONLY
+29,concave function,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+30,conditional distribution,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+31,conditional probabilities,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+32,confusion matrix,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+33,conjugate gradient,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+34,convergence test,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+35,convex function,convex functions,0,MISSED,1,BOTH,1,BOTH,1,WASHINGTON_ONLY
+36,coordinate descent,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+37,covariance matrix,,0,MISSED,1,BOTH,1,STANFORD_ONLY,1,STANFORD_ONLY
+38,cross validation,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+39,cross validation error,cross-validation error,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,0,MISSED
+40,cross validation sets,,0,MISSED,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY
+41,data representation,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+42,data set,data sets,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+43,decision boundaries,decision boundary,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+44,decision stamp,decision stumps,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+45,decision tree,decision trees,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+46,deep features,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+47,deep learning,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+48,deep neural network,deep neural networks,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,0,MISSED
+49,derivative term,derivative terms,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+50,design matrix,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+51,dimensionality reduction,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+52,document retrieval,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+53,early stopping,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+54,error analysis,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+55,error cost function,,0,MISSED,0,MISSED,1,STANFORD_ONLY,0,MISSED
+56,estimated parameters,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+57,evaluation metrics,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+58,expectation maximization,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+59,f1 score,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+60,face detection,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+61,false negative,false negatives,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+62,false positives,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+63,feature engineering,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+64,feature extraction,feature extractor,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+65,feature scaling,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+66,feature selection,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+67,feature space,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+68,feature vector,feature vectors,0,MISSED,1,BOTH,1,BOTH,0,MISSED
+69,forward propagation,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+70,gaussian density,gaussian probability density | gaussian distribution | normal distribution,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+71,gaussian kernel,,0,MISSED,1,BOTH,1,BOTH,0,MISSED
+72,gaussian model,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+73,gaussian random variable,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+74,generalization error,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+75,generalized linear models,,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+76,gibbs sampler,gibbs sampling,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+77,global minimum,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+78,global optimum,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+79,gradient algorithm,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+80,gradient ascent,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+81,gradient checking,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+82,gradient descent,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+83,greedy algorithm,greedy algorithms,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+84,hidden layer,hidden layers,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+85,hidden unit,hidden units,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+86,hierarchical clustering,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+87,high order polynomial,high order polynomials,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+88,precision,,1,BOTH,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+89,recall,,1,BOTH,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+90,hypothesis,,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED,0,MISSED
+91,identity matrics,identity matrix,0,MISSED,1,BOTH,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+92,image classification,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+93,image retrieval,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+94,inner product,inner products,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+95,input data,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+96,input layer,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+97,input space,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+98,input units,input wires,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+99,iterative algorithm,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+100,joint model probability,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+101,k means,k-means,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+102,k nearest neighbors,k-nearest neighbor | k-nearest neighbors,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+103,k-means objective,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+104,kernel function,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+105,kernel regression,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+106,l1 penalty,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+107,labeled data,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+108,large margin classifier,,0,MISSED,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY
+109,lasso regression,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+110,latent dirichlet allocation,lda model,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+111,learning curve,learning curves,0,MISSED,1,BOTH,1,BOTH,1,STANFORD_ONLY
+112,learning method,learning methods | learning model | learning algorithm | learning algorithms,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+113,learning problem,learning problems | learning task,0,MISSED,1,BOTH,1,WASHINGTON_ONLY,0,MISSED
+114,learning rate,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+115,learning system,,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+116,least squares,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+117,likelihood function,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+118,linear algebra,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+119,linear classifier,linear classifiers,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+120,linear kernel,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+121,linear model,linear models,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+122,linear regression,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+123,local minimum,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+124,local optima,local optimum,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+125,locality sensitive hashing,,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+126,log likelihood,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+127,logistic function,,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+128,logistic regression,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+129,loss function,loss functions | objective function | cost function | cost functions,0,MISSED,1,BOTH,1,STANFORD_ONLY,1,STANFORD_ONLY
+130,low rank matrix,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+131,machine learning,,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+132,machine learning algorithm,machine learning algorithms | machine learning method | machine learning methods | machine learning model,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+133,machine learning application,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+134,machine learning system,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+135,massive training set,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+136,matrix addition,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+137,matrix factorization,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+138,matrix multiplication,matrix-matrix multiplication,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+139,matrix transpose,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+140,matrix vector multiplication,matrix-vector multiplication,0,MISSED,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY
+141,maximum likelihood,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+142,maximum likelihood estimate,maximum likelihood estimation,0,MISSED,0,MISSED,1,BOTH,1,STANFORD_ONLY
+143,mean normalization,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+144,mean square error,mean squared error,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+145,mini-batch gradient descent,,0,MISSED,0,MISSED,0,MISSED,1,STANFORD_ONLY
+146,mini-batch size,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+147,minimization problem,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+148,misclassification error,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+149,mixture model,mixture models,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+150,model complexity,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+151,model parameters,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+152,model selection,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+153,multi-class classification,multiclass classification,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+154,multivariate gaussian distribution,,0,MISSED,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY
+155,multivariate gaussian model,,0,MISSED,0,MISSED,1,STANFORD_ONLY,0,MISSED
+156,nearest neighbor search,,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+157,nearest neighbors,nearest neighbour,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+158,negative example,negative examples,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+159,neural network,neural networks,0,MISSED,1,BOTH,1,WASHINGTON_ONLY,0,MISSED
+160,neural network learning,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+161,non-anomalous examples,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+162,nonlinear hypotheses,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+163,normal equation,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+164,normalized features,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+165,normalized representation,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+166,matrix,matrices,1,BOTH,1,STANFORD_ONLY,0,MISSED,0,MISSED
+167,ocr problem,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+168,online learning,,0,MISSED,1,BOTH,1,BOTH,1,WASHINGTON_ONLY
+169,optimal solution,optimal value,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+170,optimization algorithms,optimization methods,0,MISSED,1,BOTH,1,STANFORD_ONLY,0,MISSED
+171,optimization objective,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+172,optimization problem,,0,MISSED,1,BOTH,1,BOTH,0,MISSED
+173,output label,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+174,output layer,output wire,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+175,output unit,output units,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+176,parameter estimation,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+177,parameter vector,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+178,partial derivative,partial derivatives,0,MISSED,1,BOTH,1,WASHINGTON_ONLY,0,MISSED
+179,pca algorithm,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+180,pedestrian detection,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+181,photo ocr,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+182,polynomial features,,0,MISSED,1,BOTH,1,STANFORD_ONLY,0,MISSED
+183,polynomial kernel,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+184,polynomial regression,,0,MISSED,1,BOTH,1,BOTH,1,STANFORD_ONLY
+185,polynomial terms,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+186,positive class,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+187,positive data,positive example | positive examples,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+188,positive predictions,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+189,positive training example,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+190,precision recall curve,,0,MISSED,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+191,predicted class,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+192,predicted value,predicted values,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+193,prediction error,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+194,principle components,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+195,prior probability,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+196,probabilistic model,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+197,probability density,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+198,random numbers,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+199,random variable,random variables,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+200,recommender system,recommender systems,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+201,regression coefficients,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+202,regression function,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+203,regression model,regression models,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+204,regression problem,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+205,regularization,,1,BOTH,1,BOTH,0,MISSED,0,MISSED
+206,regularized linear regression,,0,MISSED,0,MISSED,1,STANFORD_ONLY,0,MISSED
+207,regularized logistic regression,,0,MISSED,0,MISSED,1,BOTH,1,BOTH
+208,sentiment analysis,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+209,sentiment classifier,,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+210,sigmoid function,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+211,spam filtering,spam classifier,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+212,square distances,squared distance,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+213,square matrix,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+214,square projection error,squared projection error,0,MISSED,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY
+215,squared error,,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+216,standard deviation,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+217,standard least squares,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+218,stochastic gradient algorithm,stochastic gradient descent,0,MISSED,0,MISSED,1,BOTH,1,BOTH
+219,string kernel,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+220,supervised learning,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+221,support vector,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,0,MISSED
+222,support vector machine,support vector machines,0,MISSED,0,MISSED,1,STANFORD_ONLY,0,MISSED
+223,svm optimization,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+224,svm packages,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+225,symmetric matrix,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+226,test data,test examples,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+227,test data set,test set | test sets,0,MISSED,1,BOTH,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+228,test error,test set error,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+229,training data,training example | training examples,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+230,training data set,training data sets | training dataset | training set | training sets,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,0,MISSED
+231,training error,training set error | train error,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+232,transfer learning,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+233,true negatives,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+234,true positives,,0,MISSED,0,MISSED,0,MISSED,0,MISSED
+235,tuning parameter,tuning parameters,0,MISSED,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+236,unnormalized features,,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+237,unsupervised learning,,0,MISSED,1,BOTH,1,BOTH,1,BOTH
+238,validation error,,0,MISSED,1,BOTH,0,MISSED,0,MISSED
+239,validation set,validation sets,0,MISSED,1,BOTH,1,WASHINGTON_ONLY,0,MISSED
+240,variance problem,,0,MISSED,1,STANFORD_ONLY,0,MISSED,0,MISSED
+241,vector multiplication,,0,MISSED,1,STANFORD_ONLY,1,STANFORD_ONLY,1,STANFORD_ONLY
+242,weak classifier,weak classifiers,0,MISSED,1,WASHINGTON_ONLY,0,MISSED,0,MISSED
+243,overfitting,,1,BOTH,1,BOTH,1,WASHINGTON_ONLY,1,WASHINGTON_ONLY
+244,underfitting,,1,STANFORD_ONLY,0,MISSED,0,MISSED,0,MISSED

@@ -1,0 +1,16 @@
+﻿config,course,total_sampled,count_1_strict,count_0_5_borderline,count_0_noise,strict_precision_pct,lenient_precision_pct
+bge-m3_n12,stanford,100,5,19,76,5.0,24.0
+bge-m3_n12,washington,100,7,11,82,7.0,18.0
+bge-m3_n13,stanford,100,8,12,80,8.0,20.0
+bge-m3_n13,washington,100,5,11,84,5.0,16.0
+bge-m3_n13_nostop,stanford,100,9,18,73,9.0,27.0
+bge-m3_n13_nostop,washington,100,2,22,76,2.0,24.0
+bge-m3_n14,stanford,100,5,9,86,5.0,14.0
+bge-m3_n14,washington,100,4,7,89,4.0,11.0
+pipeline_full,stanford,100,29,33,38,29.0,62.0
+pipeline_full,washington,100,27,29,44,27.0,56.0
+bge-m3_n12,pooled_all,200,12,30,158,6.0,21.0
+bge-m3_n13,pooled_all,200,13,23,164,6.5,18.0
+bge-m3_n13_nostop,pooled_all,200,11,40,149,5.5,25.5
+bge-m3_n14,pooled_all,200,9,16,175,4.5,12.5
+pipeline_full,pooled_all,200,56,62,82,28.0,59.0

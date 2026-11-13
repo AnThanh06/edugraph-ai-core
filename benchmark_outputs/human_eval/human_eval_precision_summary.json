@@ -1,0 +1,158 @@
+{
+  "per_course": [
+    {
+      "config": "bge-m3_n12",
+      "course": "stanford",
+      "total_sampled": 100,
+      "count_1_strict": 5,
+      "count_0_5_borderline": 19,
+      "count_0_noise": 76,
+      "strict_precision_pct": 5.0,
+      "lenient_precision_pct": 24.0
+    },
+    {
+      "config": "bge-m3_n12",
+      "course": "washington",
+      "total_sampled": 100,
+      "count_1_strict": 7,
+      "count_0_5_borderline": 11,
+      "count_0_noise": 82,
+      "strict_precision_pct": 7.0,
+      "lenient_precision_pct": 18.0
+    },
+    {
+      "config": "bge-m3_n13",
+      "course": "stanford",
+      "total_sampled": 100,
+      "count_1_strict": 8,
+      "count_0_5_borderline": 12,
+      "count_0_noise": 80,
+      "strict_precision_pct": 8.0,
+      "lenient_precision_pct": 20.0
+    },
+    {
+      "config": "bge-m3_n13",
+      "course": "washington",
+      "total_sampled": 100,
+      "count_1_strict": 5,
+      "count_0_5_borderline": 11,
+      "count_0_noise": 84,
+      "strict_precision_pct": 5.0,
+      "lenient_precision_pct": 16.0
+    },
+    {
+      "config": "bge-m3_n13_nostop",
+      "course": "stanford",
+      "total_sampled": 100,
+      "count_1_strict": 9,
+      "count_0_5_borderline": 18,
+      "count_0_noise": 73,
+      "strict_precision_pct": 9.0,
+      "lenient_precision_pct": 27.0
+    },
+    {
+      "config": "bge-m3_n13_nostop",
+      "course": "washington",
+      "total_sampled": 100,
+      "count_1_strict": 2,
+      "count_0_5_borderline": 22,
+      "count_0_noise": 76,
+      "strict_precision_pct": 2.0,
+      "lenient_precision_pct": 24.0
+    },
+    {
+      "config": "bge-m3_n14",
+      "course": "stanford",
+      "total_sampled": 100,
+      "count_1_strict": 5,
+      "count_0_5_borderline": 9,
+      "count_0_noise": 86,
+      "strict_precision_pct": 5.0,
+      "lenient_precision_pct": 14.0
+    },
+    {
+      "config": "bge-m3_n14",
+      "course": "washington",
+      "total_sampled": 100,
+      "count_1_strict": 4,
+      "count_0_5_borderline": 7,
+      "count_0_noise": 89,
+      "strict_precision_pct": 4.0,
+      "lenient_precision_pct": 11.0
+    },
+    {
+      "config": "pipeline_full",
+      "course": "stanford",
+      "total_sampled": 100,
+      "count_1_strict": 29,
+      "count_0_5_borderline": 33,
+      "count_0_noise": 38,
+      "strict_precision_pct": 29.0,
+      "lenient_precision_pct": 62.0
+    },
+    {
+      "config": "pipeline_full",
+      "course": "washington",
+      "total_sampled": 100,
+      "count_1_strict": 27,
+      "count_0_5_borderline": 29,
+      "count_0_noise": 44,
+      "strict_precision_pct": 27.0,
+      "lenient_precision_pct": 56.0
+    }
+  ],
+  "pooled": [
+    {
+      "config": "bge-m3_n12",
+      "course": "pooled_all",
+      "total_sampled": 200,
+      "count_1_strict": 12,
+      "count_0_5_borderline": 30,
+      "count_0_noise": 158,
+      "strict_precision_pct": 6.0,
+      "lenient_precision_pct": 21.0
+    },
+    {
+      "config": "bge-m3_n13",
+      "course": "pooled_all",
+      "total_sampled": 200,
+      "count_1_strict": 13,
+      "count_0_5_borderline": 23,
+      "count_0_noise": 164,
+      "strict_precision_pct": 6.5,
+      "lenient_precision_pct": 18.0
+    },
+    {
+      "config": "bge-m3_n13_nostop",
+      "course": "pooled_all",
+      "total_sampled": 200,
+      "count_1_strict": 11,
+      "count_0_5_borderline": 40,
+      "count_0_noise": 149,
+      "strict_precision_pct": 5.5,
+      "lenient_precision_pct": 25.5
+    },
+    {
+      "config": "bge-m3_n14",
+      "course": "pooled_all",
+      "total_sampled": 200,
+      "count_1_strict": 9,
+      "count_0_5_borderline": 16,
+      "count_0_noise": 175,
+      "strict_precision_pct": 4.5,
+      "lenient_precision_pct": 12.5
+    },
+    {
+      "config": "pipeline_full",
+      "course": "pooled_all",
+      "total_sampled": 200,
+      "count_1_strict": 56,
+      "count_0_5_borderline": 62,
+      "count_0_noise": 82,
+      "strict_precision_pct": 28.0,
+      "lenient_precision_pct": 59.0
+    }
+  ],
+  "total_evaluated_samples": 1000,
+  "unfilled_count": 0
+}

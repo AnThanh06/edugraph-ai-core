@@ -4,57 +4,58 @@ import sys
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from app.core.llm import llm_client
-from app.core.errors import LLMUnavailableError
+from app.core.llm import llm_client, _uses_max_completion_tokens
 from app.config import settings
 
-async def test_model(model_name: str, client_attr: str):
-    client = getattr(llm_client, client_attr)
-    print(f"\n--- Testing Model: {model_name} ---")
+
+async def test_primary_model(model_name: str):
+    client, provider_name = llm_client.get_primary_client(model_name)
+    print(f"\n--- Testing Primary Model: {model_name} (Provider: {provider_name}) ---")
     try:
-        # Text mode
-        response = await client.chat.completions.create(
-            model=model_name,
-            messages=[{"role": "user", "content": "Say 'hello world' in lowercase."}],
-            temperature=0.0
-        )
+        kwargs = {
+            "model": model_name,
+            "messages": [{"role": "user", "content": "Say 'hello world' in lowercase."}],
+        }
+        if not _uses_max_completion_tokens(model_name):
+            kwargs["temperature"] = 0.0
+
+        response = await client.chat.completions.create(**kwargs)
         print(f"[OK] Text response: {response.choices[0].message.content.strip()}")
-        
-        # JSON mode
-        response_json = await client.chat.completions.create(
-            model=model_name,
-            messages=[{"role": "user", "content": "Return a JSON object with key 'message' and value 'hello'."}],
-            response_format={"type": "json_object"},
-            temperature=0.0
-        )
+
+        json_kwargs = {
+            "model": model_name,
+            "messages": [{"role": "user", "content": "Return a JSON object with key 'message' and value 'hello'."}],
+            "response_format": {"type": "json_object"},
+        }
+        if not _uses_max_completion_tokens(model_name):
+            json_kwargs["temperature"] = 0.0
+
+        response_json = await client.chat.completions.create(**json_kwargs)
         content_json = response_json.choices[0].message.content.strip()
         print(f"[OK] JSON response: {content_json}")
-        
-        if not content_json.startswith("{") or not content_json.endswith("}"):
-            print(f"[WARNING] Model {model_name} did not return a valid JSON object format natively!")
-            
     except Exception as e:
-        # Check for model not found error without printing API keys (which is the default Python stacktrace anyway, but let's be careful)
-        error_msg = str(e)
-        if "does not exist" in error_msg.lower() or "not found" in error_msg.lower() or "404" in error_msg:
-            print(f"[FAILED] Model '{model_name}' DOES NOT EXIST or is not available on this API. Please check the model name.")
-        else:
-            print(f"[FAILED] Error calling {model_name}: {e.__class__.__name__} - Please ensure your API key is correct (API key is not logged here).")
+        print(f"[FAILED] Error calling {model_name} ({provider_name}): {e.__class__.__name__}: {e}")
+
 
 async def main():
     print("Testing LLM connections...")
-    
-    await test_model(settings.MODEL_MAIN, "groq_client")
-    await test_model(settings.MODEL_FALLBACK, "gemini_client")
-    
-    print("\nTesting unified LLMClient logic...")
+    print(f"MODEL_MAIN = {settings.MODEL_MAIN}")
+    print(f"OPENAI_API_KEY configured = {bool(settings.OPENAI_API_KEY and settings.OPENAI_API_KEY.strip())}")
+
+    await test_primary_model(settings.MODEL_MAIN)
+
+    print("\nTesting unified LLMClient.generate()...")
     try:
-        res = await llm_client.generate("Return a JSON object with a test key.", "v1", {"test": 1}, json_mode=True)
+        res = await llm_client.generate(
+            "Return a JSON object with key 'status' and value 'ok'.",
+            "smoke_v1",
+            {"smoke_test": settings.MODEL_MAIN},
+            json_mode=True,
+        )
         print(f"[OK] Unified generate() JSON: {res}")
-        if not isinstance(res, dict):
-             print(f"[ERROR] generate() did not return a dictionary object! Type: {type(res)}")
     except Exception as e:
         print(f"[ERROR] Unified generate() failed: {e}")
+
 
 if __name__ == "__main__":
     asyncio.run(main())

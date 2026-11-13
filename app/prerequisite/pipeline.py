@@ -81,7 +81,7 @@ async def run_prerequisite_pipeline(course_id: str):
     # 5. graph_cleaner
     surviving_edges, conflicts, cut_edges = await clean_graph_cycles(course_id, all_proposed_edges)
     
-    # 6. Ghi c\u1ea1nh
+    # 6. Ghi cạnh 
     rescored_ids = list(candidates_dict.keys())
     cut_edge_dicts = [{"source_id": u, "target_id": v} for u, v in cut_edges]
     await save_prerequisite_edges(course_id, surviving_edges, rescored_ids, cut_edge_dicts)

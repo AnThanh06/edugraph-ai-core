@@ -1,0 +1,12 @@
+﻿concept_id,canonical_name,aliases,first_chunk_index,first_video_ID,extraction_mode,max_keybert_score
+eb00b7ab-235b-4382-9b22-48c22b892423,feature,attribute,8,3,llm_only,
+9d2d27b1-a857-4828-adbf-f168df818adb,regression,regression problem,9,3,llm_only,
+82abfad8-0bf0-4fc6-ad65-dd285fa5f35f,classification,classification problem,9,3,llm_only,
+e73bb00e-540e-4800-a88a-cc6cc0255a4d,machine learning,,8,3,llm_only,
+6876da85-e469-4966-ba42-25948a24d40b,learning algorithm,,9,3,llm_only,
+bf817e58-afed-4f86-ba8f-3d164e538b02,supervised learning,,9,3,llm_only,
+1e9c5dfd-42b5-4d14-9773-b910980ba3c0,discrete value output,,9,3,llm_only,
+7e72fe35-355f-4a48-89d1-c12935244e2f,unsupervised learning,,11,3,llm_only,
+c875add1-8fde-491b-8b11-4c0d4f80c6ca,Support Vector Machine,,9,3,llm_only,
+4c38fc09-cc0b-4c6e-8e69-9c519c0664a9,continuous valued output,,9,3,llm_only,
+563b2be7-8f57-4edc-92b2-8a311d50e12d,infinite number of features,infinite number of attributes,9,3,llm_only,

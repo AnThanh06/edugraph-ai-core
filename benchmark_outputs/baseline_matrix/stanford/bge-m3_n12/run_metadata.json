@@ -1,0 +1,40 @@
+{
+  "preset": "bge-m3",
+  "embedding_model": "BAAI/bge-m3",
+  "versions": {
+    "keybert": "0.9.0",
+    "sentence_transformers": "3.4.1",
+    "torch": "2.5.1+cu121"
+  },
+  "device": "cuda:0",
+  "dtype": "float16",
+  "seed": 42,
+  "extract_keywords_params": {
+    "keyphrase_ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": "english",
+    "top_n": 5,
+    "use_mmr": false,
+    "use_maxsum": false
+  },
+  "counts": {
+    "n_chunks": 614,
+    "n_raw_candidates": 3068,
+    "n_unique_concepts": 1902
+  },
+  "timings_seconds": {
+    "extract_keywords_s": 55.48,
+    "total_duration_s": 64.7793
+  },
+  "git": {
+    "commit": "766d5f793305157b0176473603b8211baafc8047",
+    "dirty": true
+  },
+  "input_chunks_csv": {
+    "path": "benchmark_outputs/rq1_keybert_only/stanford/chunks.csv",
+    "sha256": "e153191830b335fec7465442b4611794e9097e10a75e2bb1bb1c4238a65a6a79"
+  },
+  "timestamp_utc": "2026-11-05T12:18:30.368174+00:00"
+}
