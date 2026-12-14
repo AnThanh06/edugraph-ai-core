@@ -18,18 +18,25 @@ def get_keybert_model():
 
 def load_stopwords() -> List[str]:
     import os
+    import re
+    from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+
     vi_path = os.path.join(os.path.dirname(__file__), "..", "resources", "stopwords_vi.txt")
-    stopwords = []
+    stopwords_raw = set(ENGLISH_STOP_WORDS)
     if os.path.exists(vi_path):
         with open(vi_path, "r", encoding="utf-8") as f:
             for line in f:
                 line = line.strip()
                 if line and not line.startswith("#"):
-                    stopwords.append(line)
-    # Lấy stopwords tiếng Anh từ sklearn
-    from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
-    stopwords.extend(list(ENGLISH_STOP_WORDS))
-    return stopwords
+                    stopwords_raw.add(line)
+
+    # Tokenize để tránh scikit-learn UserWarning về multi-word stop words
+    tokenized = set()
+    token_pattern = re.compile(r"(?u)\b\w+\b")
+    for item in stopwords_raw:
+        for tok in token_pattern.findall(item.lower()):
+            tokenized.add(tok)
+    return list(tokenized)
 
 def extract_candidates(chunks: List[Dict[str, Any]], doc_embeddings: List[List[float]]) -> List[List[str]]:
     """

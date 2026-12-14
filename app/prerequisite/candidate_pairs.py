@@ -12,16 +12,22 @@ async def get_all_concepts_for_prereq(course_id: str) -> List[Dict[str, Any]]:
         result = await session.run(query, course_id=course_id)
         return await result.data()
 
-async def get_chunk_cooccurrences(course_id: str) -> Dict[str, Set[str]]:
+async def get_chunk_cooccurrences(course_id: str) -> Dict[str, List[str]]:
+    """
+    Trả về danh sách ứng viên đồng xuất hiện cùng chunk với từng concept,
+    sắp xếp xác định (deterministic): theo số chunk đồng xuất hiện giảm dần, rồi theo id tăng dần.
+    """
     query = """
-    MATCH (c1:Concept {course_id: $course_id})<-[:MENTIONS]-(:Chunk)-[:MENTIONS]->(c2:Concept {course_id: $course_id})
+    MATCH (c1:Concept {course_id: $course_id})<-[:MENTIONS]-(ch:Chunk)-[:MENTIONS]->(c2:Concept {course_id: $course_id})
     WHERE c1 <> c2
-    RETURN c1.id AS id, collect(DISTINCT c2.id) AS neighbors
+    WITH c1.id AS id, c2.id AS neighbor_id, count(DISTINCT ch) AS cooc_chunks
+    ORDER BY id ASC, cooc_chunks DESC, neighbor_id ASC
+    RETURN id, collect(neighbor_id) AS neighbors
     """
     async with neo4j_client.driver.session() as session:
         result = await session.run(query, course_id=course_id)
         data = await result.data()
-        return {r["id"]: set(r["neighbors"]) for r in data}
+        return {r["id"]: list(r["neighbors"]) for r in data}
 
 async def get_existing_directed_edges(course_id: str) -> Dict[str, Dict[str, str]]:
     """
@@ -81,18 +87,16 @@ async def build_candidate_pairs(course_id: str) -> Dict[str, List[Dict[str, Any]
     
     for i, tgt_id in enumerate(valid_ids):
         tgt_edges = existing_edges.get(tgt_id, {})
-        tgt_cooc = cooccurrences.get(tgt_id, set())
+        # Danh sách đồng xuất hiện đã sắp xác định: (-cooc_chunks, cid)
+        tgt_cooc = cooccurrences.get(tgt_id, [])
         
         # Get similarities for tgt
         sims = sim_matrix[i]
         
-        # L\u1ea5y top 30 indices (bao g\u1ed3m c\u1ea3 b\u1ea3n th\u00e2n n\u00f3, s\u1ebd b\u1ecb lo\u1ea1i sau)
-        top_k = min(settings.PREREQ_TOPK_COSINE + 1, len(valid_ids))
-        top_indices = np.argpartition(sims, -top_k)[-top_k:]
-        # Sort top indices by similarity descending
-        top_indices = top_indices[np.argsort(-sims[top_indices])]
-        
-        cosine_cands = [valid_ids[idx] for idx in top_indices if valid_ids[idx] != tgt_id]
+        # Sắp xếp ứng viên theo cosine giảm dần, hòa thì theo id tăng dần; lấy top 30
+        other_indices = [idx for idx in range(len(valid_ids)) if valid_ids[idx] != tgt_id]
+        other_indices.sort(key=lambda idx: (-float(sims[idx]), valid_ids[idx]))
+        cosine_cands = [valid_ids[idx] for idx in other_indices[:settings.PREREQ_TOPK_COSINE]]
         
         final_cands = []
         added_ids = set()

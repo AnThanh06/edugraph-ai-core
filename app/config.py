@@ -53,7 +53,7 @@ class Settings(BaseSettings):
     JUDGE_CHUNK_CHARS: int = 800
     W_LLM: float = 0.8
     W_RULE: float = 0.2
-    EDGE_MIN_SCORE: float = 0.4
+    EDGE_MIN_SCORE: float = 0.5
 
     # Chat Constants
     GRAPH_VERSION_CHECK_INTERVAL: float = 10.0

@@ -89,7 +89,8 @@ async def clean_graph_cycles(course_id: str, proposed_edges: List[Dict[str, Any]
         # T\u00ecm AUTO c\u00f3 score th\u1ea5p nh\u1ea5t. N\u1ebfu b\u1eb1ng nhau, so s\u00e1nh chu\u1ed7i id u v
         def edge_sort_key(item):
             u, v, data = item
-            return (data['score'], u, v)
+            net_diff = (G.out_degree(u) - G.in_degree(u)) - (G.out_degree(v) - G.in_degree(v))
+            return (data['score'], net_diff, u, v)
             
         auto_edges.sort(key=edge_sort_key)
         weakest_u, weakest_v, weakest_data = auto_edges[0]

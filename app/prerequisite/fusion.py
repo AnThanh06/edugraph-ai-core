@@ -17,11 +17,11 @@ def fuse_scores(
         llm_score = float(item.get("confidence", 0.5))
         rule_score = float(rule_scores_dict.get(cand_id, 0.0))
         
-        # fuse
-        score = settings.W_LLM * llm_score + settings.W_RULE * rule_score
+        # fuse (Rules v3: S_rule_v3 centered around 0.5; >= 0.5 indicates structural/lexical support)
+        score = round(settings.W_LLM * llm_score + settings.W_RULE * rule_score, 6)
         
         if score >= settings.EDGE_MIN_SCORE:
-            if rule_score > 0:
+            if rule_score >= 0.5:
                 source = "HYBRID"
             else:
                 source = "LLM"

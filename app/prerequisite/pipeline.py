@@ -6,11 +6,30 @@ from app.config import settings
 
 from app.prerequisite.candidate_pairs import build_candidate_pairs
 from app.prerequisite.llm_judge import judge_prerequisites
-from app.prerequisite.rule_signals import evaluate_rule_signals
+from app.prerequisite.rule_signals import build_course_structural_index, evaluate_rule_signals
 from app.prerequisite.fusion import fuse_scores
 from app.prerequisite.graph_cleaner import clean_graph_cycles
 
 logger = logging.getLogger(__name__)
+
+
+async def get_course_chunks_with_mentions(course_id: str) -> List[Dict[str, Any]]:
+    """Fetch ordered course chunks with linked MENTIONS concept IDs for Rules v3 structural index."""
+    query = """
+    MATCH (ch:Chunk {course_id: $course_id})
+    OPTIONAL MATCH (ch)-[:MENTIONS]->(c:Concept {course_id: $course_id})
+    RETURN ch.id AS chunk_id,
+           ch.doc_id AS doc_id,
+           ch.index AS chunk_index,
+           ch.page AS page,
+           ch.heading_path AS heading_path,
+           ch.text AS text,
+           collect(DISTINCT c.id) AS mentioned_concept_ids
+    ORDER BY coalesce(ch.doc_id, ''), coalesce(ch.index, 0), ch.id
+    """
+    async with neo4j_client.driver.session() as session:
+        result = await session.run(query, course_id=course_id)
+        return await result.data()
 
 async def get_concept_evidence(course_id: str) -> Dict[str, List[str]]:
     query = """
@@ -46,6 +65,10 @@ async def run_prerequisite_pipeline(course_id: str):
         res = await session.run(query, course_id=course_id)
         concept_data = await res.data()
     concept_map = {c["id"]: c for c in concept_data}
+
+    # X\u00e2y d\u1ef1ng ch\u1ec9 m\u1ee5c c\u1ea5u tr\u00fac to\u00e0n kh\u00f3a h\u1ecdc 1 l\u1ea7n duy nh\u1ea5t cho Rules v3
+    course_chunks = await get_course_chunks_with_mentions(course_id)
+    structural_index = build_course_structural_index(course_chunks, concept_map=concept_map)
     
     all_proposed_edges = []
     
@@ -59,10 +82,19 @@ async def run_prerequisite_pipeline(course_id: str):
         # 2. llm_judge
         llm_results = await judge_prerequisites(tgt_obj, cands, tgt_evidences)
         
-        # 3. rule_signals
+        # 3. rule_signals (Rules v3: Curriculum-Aware Structural + Bilingual L1-L5 Lexical)
         rule_scores = {}
         for cand in cands:
-            score = evaluate_rule_signals(tgt_obj["name"], cand["name"], tgt_evidences)
+            score = evaluate_rule_signals(
+                tgt_obj["name"],
+                cand["name"],
+                tgt_evidences,
+                target_id=tgt_id,
+                candidate_id=cand["id"],
+                target_aliases=tgt_obj.get("aliases"),
+                candidate_aliases=cand.get("aliases"),
+                structural_index=structural_index,
+            )
             rule_scores[cand["id"]] = score
             
         # 4. fusion
